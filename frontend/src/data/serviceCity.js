@@ -32,6 +32,49 @@ export const SERVICE_CITY_NOTES = {
   'lawn-mowing/austin': {
     heading: 'Mowing Austin Lawns, Season by Season',
     body: 'Mowing in Austin is about more than a weekly cut \u2014 it is about matching the cut to the grass and the season. Bermuda, St. Augustine, and Zoysia each grow differently through the Central Texas heat, so most Austin lawns do best on a weekly schedule from April through September and shift to bi-weekly in the cooler months. Every visit includes precise edging along walkways, trimming around obstacles, and blowing hard surfaces clean, and we typically mulch clippings back into the lawn to return nutrients to the soil.',
+  },  'lawn-mowing/round-rock': {
+    heading: 'Mowing Round Rock Lawns on Blackland Prairie Clay',
+    body: 'Round Rock sits on Blackland Prairie clay, which holds water after rain and bakes hard in a dry summer, so mowing height and timing matter as much as the cut itself. Most Round Rock lawns are St. Augustine or Bermuda, and they do best on a weekly schedule from April through September, shifting to bi-weekly in the cooler months, with precise edging and a clean blow-off on every visit.',
+  },
+  'lawn-mowing/cedar-park': {
+    heading: 'Mowing Cedar Park Lawns in Hill Country Soil',
+    body: 'Cedar Park lawns grow in a Hill Country mix of limestone and clay that drains fast and dries out quickly in summer heat, so a steady mowing height helps the grass hold moisture. St. Augustine does well in the shade of the area\u2019s live oaks while Bermuda takes the full-sun spots, and both need a weekly cut through the growing season with careful trimming around rock borders and beds.',
+  },
+  'lawn-mowing/georgetown': {
+    heading: 'Mowing Georgetown Lawns, New and Established',
+    body: 'Georgetown has a mix of long-established lawns and newly laid turf in its fast-growing neighborhoods, and the two need different care \u2014 new grass needs a consistent schedule to root in, while older lawns need steady edging and weed control. Most Georgetown lawns are Bermuda or St. Augustine on clay and limestone soils, and they do best on a weekly cut from April through September and bi-weekly in the cooler months.',
+  },
+  'lawn-mowing/pflugerville': {
+    heading: 'Mowing Pflugerville Lawns on Clay and Sandy Loam',
+    body: 'Pflugerville lawns sit on a mix of Blackland Prairie clay and sandy loam, so one street can hold water while the next dries out \u2014 we cut to the grass and the conditions on each property rather than a fixed pattern. Bermuda and St. Augustine are the common grasses here, and both do best on a weekly schedule through the hot months, with clean edging and a full blow-off on every visit.',
+  },
+  'lawn-mowing/leander': {
+    heading: 'Mowing Leander Lawns on the Hill Country Edge',
+    body: 'Leander sits on the edge of the Hill Country, where thin, rocky soil over limestone dries fast and cedar shade changes what grows where \u2014 St. Augustine handles the shade while Bermuda takes the open sun. Weekly mowing from April through September keeps growth even, and careful trimming around rock, native plantings, and uneven ground is part of every visit.',
+  },
+  'lawn-mowing/bee-cave': {
+    heading: 'Mowing Bee Cave Lawns in Thin Hill Country Soil',
+    body: 'Bee Cave lawns grow in thin limestone soil that dries quickly in the summer heat, so holding a steady mowing height matters \u2014 cutting too short stresses the grass when water is scarce. St. Augustine thrives in the shade of the area\u2019s oaks while Bermuda covers the sunny slopes, and larger lots here often pair weekly mowing with careful edging along stone, granite paths, and native beds.',
+  },
+  'lawn-mowing/west-lake-hills': {
+    heading: 'Mowing West Lake Hills Lawns on Steep, Shaded Lots',
+    body: 'West Lake Hills lots are often steep and heavily shaded by mature oaks, so the grass here is usually St. Augustine or shade-tolerant Zoysia rather than sun-loving Bermuda. Mowing on slopes takes a careful touch and sharp edging, and oak leaf litter means a thorough blow-off matters as much as the cut itself.',
+  },
+  'lawn-mowing/lakeway': {
+    heading: 'Mowing Lakeway Lawns Around Oaks and Hill Country Terrain',
+    body: 'Lakeway properties often pair large lots with mature oaks and Hill Country terrain, so lawns here are a mix of sun and shade \u2014 Bermuda in the open, St. Augustine under the trees. Thin, rocky soil dries fast in summer, so we keep a steady mowing height and a weekly schedule through the growing season, with careful trimming around stone work and sloped ground.',
+  },
+  'lawn-mowing/dripping-springs': {
+    heading: 'Mowing Dripping Springs Lawns, Water-Wise by Nature',
+    body: 'Dripping Springs lots are often larger, with native plantings and natural areas alongside the lawn, and the thin Hill Country soil means water-wise care is part of every visit. Bermuda and native grasses handle the hot, dry summers best, and we mow to the season \u2014 weekly when growth is strong, easing off in drought and cooler months so the grass is never stressed by a short cut.',
+  },
+  'lawn-mowing/hutto': {
+    heading: 'Mowing Hutto Lawns as the City Grows',
+    body: 'Hutto is growing fast, and many of its lawns are freshly established turf that needs a consistent mowing schedule to root in properly on Williamson County clay. St. Augustine and Bermuda are the common grasses, and they do best on a weekly cut from April through September with clean edging along new sidewalks and driveways, shifting to bi-weekly when growth slows.',
+  },
+  'lawn-mowing/taylor': {
+    heading: 'Mowing Taylor Lawns on Blackland Prairie Clay',
+    body: 'Taylor sits on Blackland Prairie clay, which holds moisture after rain and turns hard in a dry spell, so mowing height and timing do real work for the lawn here. St. Augustine and Bermuda are the grasses we see most, and both do best on a weekly schedule through the hot months \u2014 with new lawns in the city\u2019s growing neighborhoods getting the steady routine they need to establish.',
   },
 };
 
