@@ -166,7 +166,7 @@ const About = () => (
           Proudly Serving Greater Austin TX
         </h2>
         <p className="text-gray-400 text-lg mb-8 max-w-2xl mx-auto">
-          From Austin and Round Rock to Hutto, Taylor, and beyond - Maintain It Bandits LLC is your local, family-owned home services team.
+          From Austin and Round Rock to Hutto, Taylor, and beyond — Maintain It Bandits LLC is your local, family-owned home services team, serving homes and rentals generally within about 50 miles of Austin.
         </p>
         <div className="flex flex-wrap justify-center gap-3">
           {['Austin', 'Round Rock', 'Cedar Park', 'Georgetown', 'Pflugerville', 'Leander', 'Bee Cave', 'West Lake Hills', 'Lakeway', 'Dripping Springs', 'Hutto', 'Taylor'].map(city => (
