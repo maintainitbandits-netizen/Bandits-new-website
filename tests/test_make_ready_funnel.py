@@ -2,6 +2,7 @@
 
 import json
 import os
+import re
 from html.parser import HTMLParser
 from pathlib import Path
 import shutil
@@ -114,6 +115,8 @@ class MakeReadyFunnelTests(unittest.TestCase):
             self.assertIn(f"{area['name']}, TX", text)
             self.assertEqual(f"/services/make-ready-services/{area['slug']}" in page.links, area['hasPage'])
         service = next(s for s in page.schemas if s.get('@id') == url + '#service')
+        company_email = re.search(r"email: '([^']+)'", (FRONTEND / 'src/mock.js').read_text()).group(1)
+        self.assertEqual(service['provider']['email'], company_email)
         self.assertNotIn('offers', service)
         self.assertEqual(len(service['areaServed']), len(CONTENT['areas']))
         faq_schema = next(s for s in page.schemas if s.get('@type') == 'FAQPage')

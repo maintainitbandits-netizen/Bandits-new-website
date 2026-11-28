@@ -17,6 +17,7 @@ const services = [
   ['lawn-mowing', 'Lawn Mowing & Maintenance'], ['landscaping', 'Landscaping & Design'],
   ['fertilization', 'Fertilization & Weed Control'], ['sod-installation', 'Sod Installation'],
   ['property-maintenance', 'Property Maintenance'], ['cleaning', 'Cleaning Services'],
+  ['interior-painting', 'Interior Painting'], ['exterior-painting', 'Exterior Painting'],
   ['mulching', 'Mulching'], ['shrub-trimming', 'Shrub & Hedge Trimming'],
   ['flower-bed-planting', 'Flower Bed Design & Planting'], ['seasonal-cleanup', 'Seasonal Yard Cleanups'],
   ['yard-work', 'Yard Work'], ['mulch-rock-installation', 'Mulch & Rock Installation'],

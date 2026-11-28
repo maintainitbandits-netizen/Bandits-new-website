@@ -33,6 +33,8 @@ const PROJECT_SERVICES = [
   { name: 'Landscape Design', slug: 'landscaping' },
   { name: 'Mulch Refresh', slug: 'mulching' },
   { name: 'Move-Out Cleaning', slug: 'cleaning' },
+  { name: 'Interior Painting', slug: 'interior-painting' },
+  { name: 'Exterior Painting', slug: 'exterior-painting' },
   { name: 'Fertilization', slug: 'fertilization' },
   { name: 'Rental Make Ready', slug: 'make-ready-services' },
   { name: 'Tenant Turnover', slug: 'tenant-turnover-services' },
@@ -42,9 +44,9 @@ const PROJECT_SERVICES = [
 const Pricing = () => (
   <div>
     <SEO
-      title="Lawn Care & Make Ready Pricing Austin TX | Custom Quotes | Maintain It Bandits LLC"
-      description="Request a custom quote for lawn care, landscaping, cleaning, rental make-readys and tenant turnovers in greater Austin."
-      keywords="lawn care pricing Austin TX, lawn mowing cost Austin, sod installation cost Austin, landscaping prices Austin, make ready cost Austin, turnover cost Austin TX"
+      title="Home Services & Painting Quotes Austin TX | Maintain It Bandits"
+      description="Request a free estimate for interior or exterior painting, lawn care, cleaning, make-readys and other property services in greater Austin."
+      keywords="painting quote Austin TX, interior painting estimate, exterior painting estimate, lawn care pricing Austin, make ready cost Austin"
       path="/pricing"
     />
     <Breadcrumbs items={[{ name: 'Pricing', path: '/pricing' }]}/>

@@ -40,7 +40,7 @@ const schemas = [
   {
     '@context': 'https://schema.org', '@type': 'Service', '@id': `${url}#service`,
     name: 'Rental Make Ready & Tenant Turnover Services', serviceType: 'Rental Make Ready & Tenant Turnover Services',
-    provider: { '@type': 'LocalBusiness', name: 'Maintain It Bandits LLC', telephone: '(512) 518-1558', email: 'info@maintainitbandits.com', address: { '@type': 'PostalAddress', addressLocality: 'Austin', addressRegion: 'TX', addressCountry: 'US' } },
+    provider: { '@type': 'LocalBusiness', name: 'Maintain It Bandits LLC', telephone: '(512) 518-1558', email: 'maintainitbandits@gmail.com', address: { '@type': 'PostalAddress', addressLocality: 'Austin', addressRegion: 'TX', addressCountry: 'US' } },
     areaServed: content.areas.map(area => ({ '@type': 'City', name: `${area.name}, TX` })), description: content.meta.description,
   },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: content.faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
@@ -71,7 +71,8 @@ const page = [
   '<section class="bg-[#080808] py-16"><div class="max-w-6xl mx-auto px-5"><h2 class="font-serif text-3xl text-white">Tell us what your rental needs</h2><p class="text-neutral-400 mt-4">Every property is different. These are examples of needs we can discuss; the work and price are confirmed for your project.</p>',
   cards(content.packages, item => `<h3 class="text-white text-xl font-semibold">${esc(item.name)}</h3><p class="text-neutral-400 mt-2">${esc(item.tagline)}</p>${list(item.features)}`), '</div></section>',
   '<section class="max-w-6xl mx-auto px-5 py-16"><h2 class="font-serif text-3xl text-white">A practical make-ready checklist</h2><p class="text-neutral-400 mt-4">Use your own checklist or tell us which items you need. Work is subject to the agreed scope.</p>',
-  cards(content.checklist, item => `<h3 class="text-white text-xl font-semibold">${esc(item.title)}</h3>${list(item.items)}`), '</section>',
+  cards(content.checklist, item => `<h3 class="text-white text-xl font-semibold">${esc(item.title)}</h3>${list(item.items)}`),
+  `<div class="mt-10 rounded-2xl border border-green-500/25 bg-[#0e1911] p-7"><h3 class="font-serif text-2xl text-white">${esc(content.paintingCallout.heading)}</h3><p class="text-neutral-300 mt-3">${esc(content.paintingCallout.description)}</p><p class="mt-5"><a href="/services/interior-painting" class="text-green-400">${esc(content.paintingCallout.interiorLabel)}</a> · <a href="/services/exterior-painting" class="text-green-400">${esc(content.paintingCallout.exteriorLabel)}</a></p></div>`, '</section>',
   '<section class="bg-[#080808] py-16"><div class="max-w-6xl mx-auto px-5"><h2 class="font-serif text-3xl text-white">A clear plan for your next turn</h2>',
   cards(content.timeline, item => `<h3 class="text-white text-xl font-semibold">${esc(item.step)}. ${esc(item.title)}</h3><p class="text-neutral-400 mt-3">${esc(item.text)}</p>`), '</div></section>',
   `<section class="max-w-6xl mx-auto px-5 py-16"><h2 class="font-serif text-3xl text-white">Make-readys across greater Austin</h2><p class="text-neutral-400 mt-4">${esc(content.areaIntro)}</p><div class="flex flex-wrap gap-3 mt-8">${content.areas.map(a => a.hasPage ? `<a href="/services/make-ready-services/${esc(a.slug)}" class="text-green-400">${esc(a.name)}, TX</a>` : `<span class="text-neutral-300">${esc(a.name)}, TX</span>`).join(' · ')}</div></section>`,

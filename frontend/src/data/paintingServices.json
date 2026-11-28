@@ -1,0 +1,114 @@
+{
+  "areaIntro": "We consider painting projects in Austin and nearby communities, generally within about 50 miles. Share your property's location so we can confirm service and availability.",
+  "interior-painting": {
+    "title": "Interior Painting",
+    "service": {
+      "short": "Refresh rooms, walls and other interior surfaces. Tell us about your home or rental for a free painting estimate.",
+      "image": "/gallery/interior-painting-kitchen-living.jpg",
+      "imageAlt": "Completed interior painting work in an open kitchen and living area",
+      "description": "Maintain It Bandits offers interior painting for homes and rental properties in the Austin area. Whether you are refreshing a room or planning work between tenants, tell us which surfaces need attention and what you have in mind. We will discuss the scope and a free estimate for your property.",
+      "included": [
+        "Rooms and walls you would like painted",
+        "Ceilings, doors and trim to discuss",
+        "Existing paint condition and preparation needs",
+        "Color and finish preferences",
+        "Touch-ups or painting for a rental turnover",
+        "Property access and preferred timing"
+      ],
+      "benefits": [
+        "A fresh look for your interior spaces",
+        "A scope based on your requested surfaces",
+        "Options to discuss for homes and rentals",
+        "Free estimates and custom service pricing",
+        "Response within 24 hours"
+      ],
+      "related": ["exterior-painting", "make-ready-services", "cleaning"]
+    },
+    "seo": {
+      "metaTitle": "Interior Painting Austin TX | Maintain It Bandits",
+      "metaDesc": "Interior painting for homes and rentals in greater Austin. Share your rooms, surfaces and timing for a free, custom estimate. Licensed and insured.",
+      "keywords": "interior painting Austin TX, house painting Austin, rental painting Austin, interior painters near Austin",
+      "longContent": [
+        {
+          "heading": "Interior Painting for Homes & Rentals",
+          "body": "A new color or a refresh can change how a room feels. Tell us whether you need painting in one room, several spaces or a rental between tenants. Your quote will reflect the surfaces and work discussed for your property."
+        },
+        {
+          "heading": "Discuss Surfaces & Preparation",
+          "body": "List the walls, ceilings, doors or trim you want included and mention scuffs, peeling areas or other surface conditions. Preparation and any repairs should be discussed and confirmed in the project scope rather than assumed."
+        },
+        {
+          "heading": "Colors, Finishes & Supplies",
+          "body": "Share your preferred colors or existing paint information if you have it. Ask about finish choices and who will provide the paint and supplies when you request your estimate."
+        },
+        {
+          "heading": "Plan Around Your Property",
+          "body": "Let us know whether the space is occupied, how we can access it and whether you have a preferred completion date. Scheduling and project duration depend on the work and availability."
+        }
+      ],
+      "faqs": [
+        { "q": "How much does interior painting cost?", "a": "Estimates are free. Service pricing depends on the surfaces, their condition, preparation and the work requested. Contact us for a custom quote." },
+        { "q": "Can you paint a rental between tenants?", "a": "Yes. Tell us about the rental, the surfaces you want painted and your desired date. Painting and any other make-ready work are confirmed in the agreed scope." },
+        { "q": "Do I need to provide the paint?", "a": "Share any paint or color preferences and ask about supplies when requesting a quote. We will discuss what is included for your project." },
+        { "q": "How long will an interior painting project take?", "a": "Timing depends on the surfaces, condition, preparation, requested work and availability. Share any deadline so it can be discussed before scheduling." },
+        { "q": "What if I suspect older paint contains lead?", "a": "Tell us before disturbing the coating. Testing or a qualified professional may be needed; confirm the requirements for the property before work begins." }
+      ]
+    }
+  },
+  "exterior-painting": {
+    "title": "Exterior Painting",
+    "service": {
+      "short": "Discuss exterior painting and touch-ups for your property. Share the surfaces, condition and preferred timing for a free estimate.",
+      "image": "/gallery/exterior-painting-illustration.jpg",
+      "imageAlt": "Illustration of a house and painting supplies, not a project photo",
+      "imageLabel": "Illustration, not a project photo",
+      "description": "Looking to refresh the outside of your home or rental? Maintain It Bandits offers exterior painting in the Austin area. Tell us which surfaces need attention, their condition and your goals so we can discuss the work and a free estimate.",
+      "included": [
+        "Siding, trim, doors or other exterior surfaces to discuss",
+        "Existing coating and surface condition",
+        "Preparation, access and repair needs",
+        "Color and finish preferences",
+        "Exterior touch-ups or a larger painting project",
+        "Property location and preferred timing"
+      ],
+      "benefits": [
+        "A fresh look for your property's exterior",
+        "Work tailored to the surfaces you request",
+        "Preparation and materials discussed up front",
+        "Free estimates and custom service pricing",
+        "Response within 24 hours"
+      ],
+      "related": ["interior-painting", "property-maintenance", "pressure-washing"]
+    },
+    "seo": {
+      "metaTitle": "Exterior Painting Austin TX | Maintain It Bandits",
+      "metaDesc": "Exterior painting for Austin-area homes and rentals. Discuss the surfaces, preparation and timing for a free, custom estimate. Licensed and insured.",
+      "keywords": "exterior painting Austin TX, house exterior painting Austin, exterior painters Austin, rental exterior painting",
+      "longContent": [
+        {
+          "heading": "Refresh Your Property's Exterior",
+          "body": "Exterior painting needs vary by property. Let us know whether you are considering a broader refresh or specific areas such as siding, trim or doors, and we can discuss the project and a custom quote."
+        },
+        {
+          "heading": "Start With the Surface Condition",
+          "body": "Mention peeling paint, weathered areas, damage and hard-to-reach surfaces when requesting an estimate. Preparation and any repairs depend on the property and should be confirmed in the agreed scope."
+        },
+        {
+          "heading": "Colors, Materials & Property Rules",
+          "body": "Share your preferred colors, any existing coating information and relevant property or association requirements. Ask about paint choices and supplies so the details can be discussed before work begins."
+        },
+        {
+          "heading": "Scheduling Exterior Work",
+          "body": "Tell us about access and your preferred timing. Weather, surface conditions, the requested scope and availability can all affect the schedule."
+        }
+      ],
+      "faqs": [
+        { "q": "How much does exterior painting cost?", "a": "Estimates are free. The service price depends on the surfaces, their condition, access, preparation and the work requested. Contact us for a custom quote." },
+        { "q": "Can I request painting for specific exterior areas?", "a": "Tell us which surfaces you have in mind, such as siding, trim or doors. We will discuss the requested work and confirm the scope for your property." },
+        { "q": "Does weather affect exterior painting schedules?", "a": "Yes. Weather and surface conditions can affect exterior work. Share your preferred timing so we can discuss availability and scheduling." },
+        { "q": "Are preparation and supplies included?", "a": "Preparation and supplies depend on the project. Discuss surface conditions, paint preferences and what is included when requesting your quote." },
+        { "q": "What if I suspect older paint contains lead?", "a": "Tell us before disturbing the coating. Testing or a qualified professional may be needed; confirm the requirements for the property before work begins." }
+      ]
+    }
+  }
+}

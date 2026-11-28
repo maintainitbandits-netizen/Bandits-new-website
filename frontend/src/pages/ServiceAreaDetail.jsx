@@ -6,6 +6,7 @@ import { SERVICE_AREAS_DETAIL } from '../seo';
 import { BUSINESS_SCHEMA_ID } from '../config/site';
 import SEO from '../components/SEO';
 import CTASection from '../components/CTASection';
+import ServiceImageDisclosure from '../components/ServiceImageDisclosure';
 
 const ServiceAreaDetail = () => {
   const { slug } = useParams();
@@ -14,7 +15,7 @@ const ServiceAreaDetail = () => {
   if (!meta || !area) return <Navigate to="/service-areas" replace />;
 
   const title = `Lawn Care & Home Services in ${meta.fullName} | ${COMPANY.name}`;
-  const description = `Explore lawn care, landscaping, cleaning, and property services in ${meta.fullName}. Tell us about your property and request an estimate.`;
+  const description = `Explore painting, lawn care, landscaping, cleaning, and property services in ${meta.fullName}. Tell us about your property and request an estimate.`;
   const quoteLink = `/contact?city=${slug}`;
 
   // This is a service area, not a separate business location in this city.
@@ -67,8 +68,9 @@ const ServiceAreaDetail = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {SERVICES.map(s => (
               <Link key={s.slug} to={`/services/${s.slug}/${slug}`} className="svc-card bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group">
-                <div className="aspect-[4/3] overflow-hidden">
+                <div className="relative aspect-[4/3] overflow-hidden">
                   <img src={s.image} alt={s.imageAlt || `${s.title} in ${meta.name} TX`} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+                  <ServiceImageDisclosure label={s.imageLabel} />
                 </div>
                 <div className="p-6">
                   <h3 className="text-white font-semibold text-lg">{s.title} in {meta.name}</h3>

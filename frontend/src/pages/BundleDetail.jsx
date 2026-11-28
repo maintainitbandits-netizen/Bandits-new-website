@@ -6,6 +6,7 @@ import { SERVICES, COMPANY } from '../mock';
 import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
 import CTASection from '../components/CTASection';
+import ServiceImageDisclosure from '../components/ServiceImageDisclosure';
 import { SITE_ORIGIN } from '../config/site';
 
 const BundleDetail = () => {
@@ -104,8 +105,9 @@ const BundleDetail = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-10">
             {includedServices.map(s => (
               <Link to={`/services/${s.slug}`} key={s.slug} className="svc-card bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group">
-                <div className="aspect-[4/3] overflow-hidden">
+                <div className="relative aspect-[4/3] overflow-hidden">
                   <img src={s.image} alt={s.imageAlt || s.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
+                  <ServiceImageDisclosure label={s.imageLabel} />
                 </div>
                 <div className="p-5">
                   <h3 className="text-white font-semibold">{s.title}</h3>

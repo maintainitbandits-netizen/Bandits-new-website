@@ -12,6 +12,7 @@ import ZipChecker from '../components/ZipChecker';
 import ComparisonTable from '../components/ComparisonTable';
 import LeadMagnet from '../components/LeadMagnet';
 import CredibilityStats from '../components/CredibilityStats';
+import ServiceImageDisclosure from '../components/ServiceImageDisclosure';
 
 const Badge = ({ children, icon: Icon }) => (
   <span className="chip inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs tracking-widest font-medium uppercase">
@@ -42,9 +43,9 @@ const Home = () => {
   return (
     <div>
       <SEO
-        title="Lawn Care, Landscaping, Make Ready & Home Services Austin TX | Maintain It Bandits LLC"
-        description="Lawn care, landscaping, cleaning, make-ready and tenant turnover services in greater Austin. Fully licensed and insured. Call (512) 518-1558."
-        keywords="lawn care Austin TX, landscaping Austin, home services Austin, lawn mowing Austin, Austin landscaper, make ready services Austin TX, tenant turnover services Austin, make ready cleaning Austin, rental make ready company Austin"
+        title="Lawn Care, Painting & Make Ready Austin TX | Maintain It Bandits"
+        description="Interior and exterior painting, lawn care, landscaping, cleaning and make-ready services in greater Austin. Free estimates. Licensed and insured."
+        keywords="interior painting Austin TX, exterior painting Austin, lawn care Austin TX, landscaping Austin, make ready services Austin TX, tenant turnover Austin"
         path="/"
         image={HERO_IMAGE}
         schema={homeSchema}
@@ -62,7 +63,7 @@ const Home = () => {
               <span className="text-green-400 italic">All Your Home Needs</span>
             </h1>
             <p className="text-neutral-300 max-w-2xl mt-7 text-base md:text-lg leading-relaxed">
-              From lawn care and landscaping to make readys, tenant turnovers, and deep cleaning — Maintain It Bandits LLC is your Austin TX one-stop shop for everything your home or rental property needs. Licensed, insured, and committed to making your property the best on the block.
+              From lawn care and landscaping to interior and exterior painting, make readys, tenant turnovers, and deep cleaning — Maintain It Bandits LLC helps care for your Austin-area home or rental. Licensed, insured, and ready to discuss your project.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 mt-9">
               <Link to="/contact" className="btn-green inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold">
@@ -101,6 +102,25 @@ const Home = () => {
       {/* CREDIBILITY STATS */}
       <CredibilityStats />
 
+      {/* PAINTING FEATURE */}
+      <section className="py-20 bg-[#080808] border-y border-[#161616]">
+        <div className="max-w-6xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+          <div className="relative">
+            <img src="/gallery/interior-painting-kitchen-living.jpg" alt="Completed interior painting work in an open kitchen and living area" loading="lazy" className="w-full aspect-[4/3] object-cover rounded-2xl border border-[#242a24]" />
+            <span className="absolute bottom-4 left-4 rounded-full bg-black/90 px-4 py-2 text-xs font-semibold text-white">Our interior painting work</span>
+          </div>
+          <div>
+            <Badge>Interior &amp; Exterior Painting</Badge>
+            <h2 className="font-serif text-3xl md:text-5xl text-white mt-5 leading-tight">A fresh look for your home or rental</h2>
+            <p className="text-neutral-300 mt-5 leading-relaxed">From an interior room refresh to exterior painting, tell us which surfaces need attention. We&apos;ll discuss the work, timing and a free estimate for your property.</p>
+            <div className="flex flex-col sm:flex-row gap-3 mt-8">
+              <Link to="/services/interior-painting" className="btn-green inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full font-semibold">Interior Painting <ArrowRight size={17}/></Link>
+              <Link to="/services/exterior-painting" className="btn-dark inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full font-semibold">Exterior Painting <ArrowRight size={17}/></Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* SERVICES */}
       <section className="py-24 bg-[#0a0a0a]">
         <div className="max-w-6xl mx-auto px-5 lg:px-8">
@@ -108,15 +128,16 @@ const Home = () => {
             <Badge>Our Services</Badge>
             <h2 className="font-serif text-4xl md:text-5xl text-white mt-5">Your One-Stop Shop for Home Services</h2>
             <p className="text-neutral-400 max-w-2xl mx-auto mt-5">
-              From weekly lawn mowing to deep cleaning services, Maintain It Bandits LLC handles it all. One company, one call, every service your Austin TX home needs.
+              Explore lawn care, painting, cleaning and more. Tell us about your home or rental and the work you need.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {SERVICES.map((s) => (
               <Link to={`/services/${s.slug}`} key={s.slug} className="svc-card group bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden flex flex-col">
-                <div className="aspect-[4/3] overflow-hidden bg-[#111]">
+                <div className="relative aspect-[4/3] overflow-hidden bg-[#111]">
                   <img src={s.image} alt={s.imageAlt || s.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                  <ServiceImageDisclosure label={s.imageLabel} />
                 </div>
                 <div className="p-6 flex-1 flex flex-col">
                   <h3 className="text-white font-semibold text-xl">{s.title}</h3>
