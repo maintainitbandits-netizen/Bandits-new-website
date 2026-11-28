@@ -40,7 +40,7 @@ const schemas = [
   {
     '@context': 'https://schema.org', '@type': 'Service', '@id': `${url}#service`,
     name: 'Rental Make Ready & Tenant Turnover Services', serviceType: 'Rental Make Ready & Tenant Turnover Services',
-    provider: { '@type': 'LocalBusiness', name: 'Maintain It Bandits LLC', telephone: '(512) 518-1558', email: 'info@maintainitbandits.com', address: { '@type': 'PostalAddress', addressLocality: 'Austin', addressRegion: 'TX', addressCountry: 'US' } },
+    provider: { '@type': 'LocalBusiness', name: 'Maintain It Bandits LLC', telephone: '(512) 518-1558', email: 'maintainitbandits@gmail.com', address: { '@type': 'PostalAddress', addressLocality: 'Austin', addressRegion: 'TX', addressCountry: 'US' } },
     areaServed: content.areas.map(area => ({ '@type': 'City', name: `${area.name}, TX` })), description: content.meta.description,
   },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: content.faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },

@@ -114,7 +114,8 @@ class ServiceCityReviewTests(unittest.TestCase):
         mock = (SRC / 'mock.js').read_text(encoding='utf-8')
         services = set(re.findall(r"^\s{4}slug: '([^']+)',", mock, flags=re.MULTILINE))
         guidance = (SRC / 'data/serviceCity.js').read_text(encoding='utf-8')
-        mapped = set(re.findall(r"^\s{2}'([^']+)':", guidance, flags=re.MULTILINE))
+        request_details = guidance.split('export const SERVICE_CITY_REQUEST_DETAILS = {', 1)[1].split('};', 1)[0]
+        mapped = set(re.findall(r"^\s{2}'([^']+)':", request_details, flags=re.MULTILINE))
         self.assertEqual(services - {'make-ready-services', 'tenant-turnover-services'}, mapped)
         self.assertEqual(len(mapped), 16)
         for slug, keyword in [('cleaning', 'rooms'), ('pressure-washing', 'surfaces'),
@@ -126,6 +127,8 @@ class ServiceCityReviewTests(unittest.TestCase):
     def test_template_preserves_rentals_quotes_and_correct_scope(self):
         page = (SRC / 'pages/ServiceCityDetail.jsx').read_text(encoding='utf-8')
         self.assertIn('serviceCityIntro(svc, cityMeta)', page)
+        self.assertIn('SERVICE_CITY_NOTES', page)
+        self.assertIn('seo.longContent.map', page)
         self.assertNotIn('cityMeta.intro', page)
         self.assertNotIn('cityMeta.landmarks', page)
         self.assertIn('<RentalCityDetail service={svc}', page)

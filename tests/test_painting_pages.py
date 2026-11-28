@@ -90,6 +90,18 @@ class PaintingPagesTests(unittest.TestCase):
                 self.assertNotRegex(text.lower(), r'guaranteed|warranty|same.day|same.week')
         self.assertIn('confirm service and availability', CONTENT['areaIntro'])
 
+    def test_recent_main_articles_are_preserved_with_conditional_turnover_timing(self):
+        blog = (SRC / 'data/blog.js').read_text()
+        for slug in ('winter-lawn-care-austin-texas-dormant-grass',
+                     'christmas-light-installation-austin-tx-guide',
+                     'holiday-rental-turnover-austin-december-january',
+                     'curb-appeal-before-listing-austin-tx'):
+            self.assertIn(f"slug: '{slug}'", blog)
+        holiday = blog.split("slug: 'holiday-rental-turnover-austin-december-january'", 1)[1].split("slug: 'curb-appeal-before-listing-austin-tx'", 1)[0]
+        self.assertIn('/gallery/make-ready-hero.jpg?v=privacy-1', holiday)
+        self.assertIn('Timing depends on the property, the agreed work and availability', holiday)
+        self.assertNotRegex(holiday, r'(?i)\b48[-\s–]*(?:hour|hr)')
+
     def test_sitemap_and_frontend_rewrites_cover_both_pages_and_cities(self):
         config = json.loads((FRONTEND / 'vercel.json').read_text())
         self.assertIn('node scripts/prerender-painting.cjs', config['buildCommand'])
@@ -134,6 +146,8 @@ class PaintingPagesTests(unittest.TestCase):
                     service = next(s for s in parser.schemas if s.get('@type') == 'Service')
                     self.assertEqual(service['serviceType'], page['title'])
                     self.assertEqual(service['description'], page['service']['description'])
+                    company_email = re.search(r"email: '([^']+)'", (SRC / 'mock.js').read_text()).group(1)
+                    self.assertEqual(service['provider']['email'], company_email)
                     faq = next(s for s in parser.schemas if s.get('@type') == 'FAQPage')
                     self.assertEqual([item['name'] for item in faq['mainEntity']], [item['q'] for item in page['seo']['faqs']])
                     self.assertEqual(sum(s.get('@type') == 'BreadcrumbList' for s in parser.schemas), 1)

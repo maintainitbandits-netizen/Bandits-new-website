@@ -8,6 +8,7 @@ This focused review records the service-city and lawn-calendar work and the foll
 - The homepage calendar is a direct PDF download with a mobile-readable version; neither asks for an email. The 12-month guide links to current Austin Water and Texas A&M resources instead of promising fixed watering days.
 - Fertilizer pet re-entry, new-sod watering, rodent cleanup and several older lawn-care articles now direct readers to product labels, current water rules or CDC guidance rather than using unsafe blanket instructions.
 - Removed selected unverified same-week scheduling, fixed completion-time and certified-partner claims. Actual timing and service scope should be confirmed for each quote.
+- Retained the newer articles and service-city content added on the main branch. The holiday turnover article now treats timing and work as project-specific and uses the privacy-versioned photo; the painting and make-ready snapshots use the updated business email.
 
 ## Owner verification still needed
 

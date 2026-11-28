@@ -81,7 +81,7 @@ async function assertClean(state) {
   assert.deepEqual(state.errors, []);
 }
 
-test('both painting pages are responsive, truthful, indexed and route to preselected estimates', { ...skip, timeout: 120000 }, async () => {
+test('both painting pages are responsive, truthful, indexable and route to preselected estimates', { ...skip, timeout: 120000 }, async () => {
   const browser = await makeBrowser();
   try {
     for (const width of [320, 390, 768, 1280]) {
