@@ -79,7 +79,7 @@ export const GALLERY = [
     category: 'Property Maintenance',
     location: 'Austin Metro, TX',
     featured: true,
-    image: '/gallery/lush-lawn-after.jpg',
+    image: '/gallery/side-yard-landscaping.jpg',
     description: 'Lush, freshly mowed backyard with crisp edges and a clean fence line. Ongoing weekly maintenance keeps this property the best on the block.',
   },
   {
@@ -88,7 +88,7 @@ export const GALLERY = [
     title: 'Fresh Mow Stripes – Lawn Mowing Service',
     category: 'Lawn Mowing',
     location: 'Round Rock, TX',
-    image: '/gallery/longwood-lawn-mow-2.jpg',
+    image: '/gallery/fresh-mow-stripes-after.jpg',
     description: 'Professional striping pattern with perfectly straight lines. Every cut finishes with detailed edging and full debris cleanup.',
   },
   {
@@ -197,8 +197,26 @@ export const GALLERY = [
     title: 'Move-Out Deep Clean',
     category: 'Cleaning',
     location: 'Austin Metro, TX',
-    image: '/gallery/orlando-house-cleaning-1.jpg',
+    image: '/gallery/interior-room-cleanup-before-after.jpg',
     description: 'Full move-out deep clean — floors mopped to a shine, baseboards wiped, kitchen and bathrooms fully sanitized. Ready for the next tenant.',
+  },
+  {
+    id: 112,
+    type: 'showcase',
+    title: 'Garage Cleanout - Before Haul-Off',
+    category: 'Property Maintenance',
+    location: 'Austin Metro, TX',
+    image: '/gallery/garage-cleanout-junk-hauloff.jpg',
+    description: 'A garage piled with junk, furniture and boxes before haul-off - cleared out and ready for a fresh start.',
+  },
+  {
+    id: 113,
+    type: 'showcase',
+    title: 'Rent-Ready Kitchen - Make Ready',
+    category: 'Make Ready',
+    location: 'Austin Metro, TX',
+    image: '/gallery/kitchen-remodel-white-cabinets.jpg',
+    description: 'A bright, clean kitchen with white cabinets and wood floors, ready for the next tenant after a make-ready clean.',
   },
 ];
 
