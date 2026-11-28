@@ -13,7 +13,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '4 min read',
     category: 'Seasonal',
-    image: '/gallery/longwood-lawn-mow-2.jpg',
+    image: '/gallery/fresh-mow-stripes-after.jpg',
     imageAlt: 'Freshly mowed lawn with clean stripes',
     keywords: 'winter lawn care Austin, dormant grass Austin TX, winter lawn tips Central Texas, Bermuda dormant winter',
     content: [
@@ -131,8 +131,8 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '4 min read',
     category: 'Home Services',
-    image: '/gallery/longwood-lawn-mow-3.jpg',
-    imageAlt: 'Lush green lawn in front of a home',
+    image: '/gallery/house-exterior-fresh-mulch-beds.jpg',
+    imageAlt: 'Fresh mulch beds and a green lawn in front of a home',
     keywords: 'curb appeal Austin, sell home Austin curb appeal, listing prep Austin TX, exterior cleaning before listing',
     content: [
       { type: 'p', text: 'A buyer forms an opinion before they reach the front door — and listing photos carry the same judgment online. The outside of the house is the cheapest place to make a listing look expensive. This checklist covers the work that shows up in photos and at showings.' },
@@ -199,7 +199,8 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '4 min read',
     category: 'Make Ready & Turnovers',
-    image: '/gallery/orlando-house-cleaning-1.jpg',
+    image: '/gallery/service-cleaning.jpg',
+    imageAlt: 'Empty open-plan living room and kitchen with gleaming wood floors',
     keywords: 'make ready cost Austin, how much does a make ready cost, turnover cost Austin TX, make ready pricing, rental turnover cost Austin',
     content: [
       { type: 'p', text: 'There is no single price for a rental make-ready. An apartment needing a light clean and a house needing haul-off, repairs and exterior work present different scopes. A quote should reflect the property and the work requested.' },
@@ -255,7 +256,8 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '6 min read',
     category: 'Lawn Care',
-    image: '/gallery/when-to-plant-st-augustine-grass-austin.jpg',
+    image: '/gallery/side-yard-landscaping.jpg',
+    imageAlt: 'Lush green St. Augustine lawn in a backyard',
     keywords: 'St Augustine grass Austin, when to plant St Augustine Texas, Austin lawn grass installation',
     content: [
       { type: 'p', text: 'St. Augustine is the most common grass in Austin lawns \u2014 and for good reason. It\u2019s shade-tolerant, dense, and gives you that classic Southern lawn look. But if you plant it at the wrong time of year, you can lose a whole pallet of sod overnight.' },
@@ -281,7 +283,8 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: "4 min read",
     category: 'Lawn Care',
-    image: '/gallery/austin-lawn-watering-schedule-monthly-guide.jpg',
+    image: '/gallery/mower-action.jpg',
+    imageAlt: 'Freshly mowed green backyard with a brick home',
     keywords: 'Austin lawn watering schedule, when to water lawn Austin TX, Austin watering restrictions',
     content: [
       { type: "p", text: "A healthy lawn does not need a fixed watering schedule all year. Grass type, weather, rainfall, soil, irrigation method and local restrictions all affect what is appropriate." },
@@ -306,7 +309,8 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '8 min read',
     category: 'Landscaping',
-    image: '/gallery/best-native-texas-plants-low-maintenance-landscape.jpg',
+    image: '/gallery/patchy-backyard-before.jpg',
+    imageAlt: 'Landscape bed with a blooming crepe myrtle, seasonal color, and fresh mulch',
     keywords: 'native Texas plants Austin, drought tolerant plants Austin, low maintenance landscaping Austin',
     content: [
       { type: 'p', text: 'If you\u2019re tired of replacing thirsty, fussy plants every year, native Texas species are the answer. They evolved here, they handle our heat, and they look incredible. Here are our top 10 picks for Austin landscapes. For help designing and planting a native landscape, see our [landscaping services](/services/landscaping).' },
@@ -342,7 +346,8 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '6 min read',
     category: 'Lawn Care',
-    image: '/gallery/bermuda-vs-st-augustine-vs-zoysia-austin.jpg',
+    image: '/gallery/crepe-myrtle-landscaping.jpg',
+    imageAlt: 'Green lawn and trees in a landscaped backyard',
     keywords: 'best grass Austin TX, Bermuda vs St Augustine, Zoysia grass Austin, sod variety Austin',
     content: [
       { type: 'p', text: 'When customers ask us \u201cwhich grass should I install?\u201d the answer always depends on three things: how much sun the yard gets, how much foot traffic, and how much maintenance you\u2019re willing to do.' },
@@ -366,7 +371,8 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: "3 min read",
     category: 'Seasonal',
-    image: '/gallery/fall-lawn-care-checklist-central-texas.jpg',
+    image: '/gallery/service-shrub-trimming.jpg',
+    imageAlt: 'Freshly trimmed hedge along a fence',
     keywords: 'fall lawn care Austin, autumn lawn checklist Texas, winterize lawn Austin',
     content: [
       { type: "p", text: "Fall is a good time to adjust lawn care as warm-season grass slows down. Your grass, weather, local watering rules and site conditions determine the right timing." },
@@ -419,7 +425,8 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: "4 min read",
     category: 'Seasonal',
-    image: '/gallery/spring-lawn-care-guide-austin-texas.jpg',
+    image: '/gallery/service-mulching-agave.jpg',
+    imageAlt: 'Fresh mulch bed with agave and stone edging',
     keywords: 'spring lawn care Austin TX, spring lawn treatment Austin, Austin lawn care March April',
     content: [
       { type: "p", text: "Spring lawn care should follow the weather and your grass, not a single date. The suggestions below are a starting point for Central Texas warm-season lawns." },
@@ -505,7 +512,8 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '7 min read',
     category: 'Cleaning',
-    image: '/gallery/orlando-house-cleaning-1.jpg',
+    image: '/gallery/service-cleaning.jpg',
+    imageAlt: 'Empty open-plan living room and kitchen with gleaming wood floors',
     keywords: 'move out cleaning Austin TX, move out cleaning checklist Texas, security deposit cleaning Austin',
     content: [
       { type: 'p', text: 'When moving out, review your lease or handover requirements and the condition of the property. This room-by-room list offers areas to consider; discuss the work you need before booking a cleaning.' },
@@ -581,7 +589,8 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '5 min read',
     category: 'Cleaning',
-    image: '/gallery/deep-cleaning-vs-regular-cleaning-austin-tx.jpg',
+    image: '/gallery/interior-room-cleanup-before-after.jpg',
+    imageAlt: 'Before-and-after room comparison showing a cleaned floor',
     keywords: 'deep cleaning Austin TX, house deep clean service Austin, regular vs deep cleaning Texas',
     content: [
       { type: 'p', text: 'One of the most common questions we get from Austin homeowners is: "Do I need a deep clean or a regular clean?" The answer depends on how long it\'s been since the last thorough cleaning and what you\'re trying to accomplish. Here\'s how to tell the difference.' },
