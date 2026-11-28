@@ -5,7 +5,7 @@ import { SITE_ORIGIN as ORIGIN } from '../config/site';
 const SITE = 'Maintain It Bandits LLC';
 const DEFAULT_OG_IMAGE = `${ORIGIN}/gallery/lush-lawn-after.jpg`;
 
-const SEO = ({ title, description, keywords, path = '/', image, imageAlt, type = 'website', schema }) => {
+const SEO = ({ title, description, keywords, path = '/', image, imageAlt, type = 'website', schema, robots = 'index, follow' }) => {
   const fullTitle = title ? `${title}` : `${SITE} | Lawn Care & Home Services Austin TX`;
   const desc = description || 'Home and property services in greater Austin. Fully licensed and insured.';
   const url = `${ORIGIN}${path}`;
@@ -14,6 +14,7 @@ const SEO = ({ title, description, keywords, path = '/', image, imageAlt, type =
     <Helmet>
       <title>{fullTitle}</title>
       <meta name="description" content={desc} />
+      <meta name="robots" content={robots} />
       {keywords && <meta name="keywords" content={keywords} />}
       <link rel="canonical" href={url} />
       {/* Open Graph */}
