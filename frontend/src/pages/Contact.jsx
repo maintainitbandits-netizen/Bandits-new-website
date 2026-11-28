@@ -7,7 +7,7 @@ import { useToast } from '../hooks/use-toast';
 import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
 import MultiStepQuote from '../components/MultiStepQuote';
-import { FORMSPREE_ENDPOINT, RENTAL_CITIES, RENTAL_PROPERTY_TYPES, initialQuote, isRentalService, quotePayload, updateQuoteField } from '../data/quote';
+import { FORMSPREE_ENDPOINT, RENTAL_CITIES, RENTAL_PROPERTY_TYPES, initialQuote, isRentalService, isPaintingService, quotePayload, updateQuoteField } from '../data/quote';
 
 const Contact = () => {
   const { toast } = useToast();
@@ -19,6 +19,8 @@ const Contact = () => {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const rental = isRentalService(form.service);
+  const painting = isPaintingService(form.service);
+  const expanded = rental || painting;
 
   // A new service/city link should preselect that request even when Contact is
   // already mounted. Preserve contact details if the visitor has started typing.
@@ -35,7 +37,7 @@ const Contact = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    if (rental && form.city === 'Other' && !form.customCity.trim()) {
+    if (expanded && form.city === 'Other' && !form.customCity.trim()) {
       setError('Please enter your city, or choose a listed city.');
       return;
     }
@@ -70,7 +72,7 @@ const Contact = () => {
     <div>
       <SEO
         title="Contact Maintain It Bandits LLC | Free Estimates Austin TX"
-        description="Request a free estimate for lawn care, landscaping, cleaning, make-ready and turnover services in greater Austin. Call (512) 518-1558."
+        description="Request a free estimate for interior or exterior painting, lawn care, cleaning and make-ready services in greater Austin. Call (512) 518-1558."
         keywords="contact lawn care Austin TX, quote Austin, Maintain It Bandits contact"
         path="/contact"
       />
@@ -122,21 +124,23 @@ const Contact = () => {
                   </select>
                 </div>
               </div>
-              {rental && <div className="space-y-4 border-t border-[#222] pt-5">
-                <p className="text-neutral-400 text-sm">Rental details are optional. Availability depends on your property and the work requested.</p>
+              {expanded && <div className="space-y-4 border-t border-[#222] pt-5">
+                <p className="text-neutral-400 text-sm">{rental ? 'Rental details are optional.' : 'Painting project details are optional.'} Availability depends on your property and the work requested.</p>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                   <label className="block text-sm text-neutral-300">Property city <select name="city" value={form.city} onChange={handleChange} className="mt-2 w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60"><option value="">Select a city</option>{RENTAL_CITIES.map(a => <option key={a.slug} value={a.name}>{a.name}</option>)}<option value="Other">Other nearby city</option></select></label>
                   {form.city === 'Other' && <label className="block text-sm text-neutral-300">Your city *<input name="customCity" maxLength={100} required value={form.customCity} onChange={handleChange} className="mt-2 w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60" /></label>}
                   <label className="block text-sm text-neutral-300">Property address or name <input name="propertyAddress" autoComplete="street-address" maxLength={200} value={form.propertyAddress} onChange={handleChange} placeholder="Address or property name" className="mt-2 w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60" /></label>
                   <label className="block text-sm text-neutral-300">Property type <select name="propertyType" value={form.propertyType} onChange={handleChange} className="mt-2 w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60"><option value="">Select one</option>{RENTAL_PROPERTY_TYPES.map(type => <option key={type}>{type}</option>)}</select></label>
-                  <label className="block text-sm text-neutral-300">I&apos;m a... <select name="customerRole" value={form.customerRole} onChange={handleChange} className="mt-2 w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60"><option value="">Select one</option><option>Property manager</option><option>Landlord / rental owner</option><option>Other</option></select></label>
-                  <label className="block text-sm text-neutral-300">Number of units <input type="number" min="1" step="1" inputMode="numeric" name="units" value={form.units} onChange={e => setField('units', e.target.value.replace(/[^0-9]/g, '').slice(0, 5))} placeholder="e.g. 1" className="mt-2 w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60" /></label>
+                  {rental && <>
+                    <label className="block text-sm text-neutral-300">I&apos;m a... <select name="customerRole" value={form.customerRole} onChange={handleChange} className="mt-2 w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60"><option value="">Select one</option><option>Property manager</option><option>Landlord / rental owner</option><option>Other</option></select></label>
+                    <label className="block text-sm text-neutral-300">Number of units <input type="number" min="1" step="1" inputMode="numeric" name="units" value={form.units} onChange={e => setField('units', e.target.value.replace(/[^0-9]/g, '').slice(0, 5))} placeholder="e.g. 1" className="mt-2 w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60" /></label>
+                  </>}
                   <label className="block text-sm text-neutral-300">Desired completion date <span className="text-neutral-500">(subject to availability)</span><input type="date" name="desiredDate" value={form.desiredDate} onChange={handleChange} className="mt-2 w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60" /></label>
                 </div>
               </div>}
               <div>
                 <label className="block text-sm text-neutral-300 mb-2" htmlFor="contact-message">Message</label>
-                <textarea id="contact-message" name="message" rows={5} value={form.message} onChange={handleChange} className="w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60" placeholder={rental ? 'Tell us what the rental needs or include your checklist...' : 'Tell us about your project...'}/>
+                <textarea id="contact-message" name="message" rows={5} value={form.message} onChange={handleChange} className="w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60" placeholder={rental ? 'Tell us what the rental needs or include your checklist...' : painting ? 'Share the surfaces, condition, colors and timing you have in mind.' : 'Tell us about your project...'}/>
               </div>
               <button type="submit" disabled={loading} className="btn-green inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-semibold disabled:opacity-70 disabled:cursor-not-allowed">
                 {loading ? (<>Sending... <Loader2 size={16} className="animate-spin"/></>) : (<>Send Request <Send size={16}/></>)}

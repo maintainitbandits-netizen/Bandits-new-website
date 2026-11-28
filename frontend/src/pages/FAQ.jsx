@@ -1,6 +1,7 @@
 import React from 'react';
 import { HelpCircle } from 'lucide-react';
 import { MAKE_READY_FAQS } from '../data/makeReady';
+import paintingServices from '../data/paintingServices.json';
 import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
 import CTASection from '../components/CTASection';
@@ -44,6 +45,13 @@ const FAQ_GROUPS = [
     ],
   },
   {
+    title: 'Painting',
+    faqs: [
+      ...paintingServices['interior-painting'].seo.faqs,
+      ...paintingServices['exterior-painting'].seo.faqs.filter(faq => faq.q !== 'What if I suspect older paint contains lead?'),
+    ],
+  },
+  {
     title: 'Make Readys & Tenant Turnovers',
     faqs: MAKE_READY_FAQS,
   },
@@ -65,7 +73,7 @@ const FAQ = () => {
     <div>
       <SEO
         title="FAQ | Lawn Care & Home Services Questions | Maintain It Bandits LLC Austin TX"
-        description="Frequently asked questions about lawn care, landscaping, sod installation, fertilization, and cleaning services in Austin TX. Get answers fast."
+        description="Answers to common questions about interior and exterior painting, lawn care, cleaning and make-ready services in the Austin area."
         keywords="lawn care faq Austin, landscaping questions Austin, home services faq Texas"
         path="/faq"
         schema={schema}

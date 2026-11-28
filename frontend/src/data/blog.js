@@ -27,7 +27,7 @@ export const BLOG_POSTS = [
         '**Debris:** identify items for removal and follow applicable rules for any tenant belongings before authorizing disposal.',
       ] },
       { type: 'h2', text: 'Touch-Ups, Repairs and Safety' },
-      { type: 'p', text: 'List scuffs, holes, damaged trim and minor repairs. Note paint colors or materials if you have them. Separately identify safety or specialized trade work and arrange qualified professionals where required. Do not assume every item is included in a cleaning quote.' },
+      { type: 'p', text: 'List scuffs, holes, damaged trim and minor repairs. Note paint colors or materials if you have them. Explore [interior painting](/services/interior-painting) or [exterior painting](/services/exterior-painting), and discuss the surfaces and preparation needed for your rental. Separately identify safety or specialized trade work and arrange qualified professionals where required. Do not assume every item is included in a cleaning quote.' },
       { type: 'h2', text: 'Exterior and Yard' },
       { type: 'p', text: 'Check walkways, entrances, lawn, beds and accessible outdoor areas. Depending on the property, a request might include mowing, yard debris removal or pressure washing. Check community rules and the property’s needs before setting the scope.' },
       { type: 'h2', text: 'Share Your Checklist' },

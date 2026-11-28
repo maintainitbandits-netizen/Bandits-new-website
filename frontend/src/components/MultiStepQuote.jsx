@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { ArrowRight, ArrowLeft, Check, Send, Loader2 } from 'lucide-react';
 import { SERVICES, SERVICE_AREAS, COMPANY } from '../mock';
-import { FORMSPREE_ENDPOINT, RENTAL_CITIES, PROPERTY_TYPES, RENTAL_PROPERTY_TYPES, isRentalService, quotePayload } from '../data/quote';
+import { FORMSPREE_ENDPOINT, RENTAL_CITIES, PROPERTY_TYPES, RENTAL_PROPERTY_TYPES, isRentalService, isPaintingService, quotePayload } from '../data/quote';
 import { useToast } from '../hooks/use-toast';
 
 const inputClass = 'w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60';
@@ -12,7 +12,9 @@ const MultiStepQuote = ({ form, setField }) => {
   const [loading, setLoading] = useState(false);
   const [done, setDone] = useState(false);
   const rental = isRentalService(form.service);
-  const cities = rental ? RENTAL_CITIES : SERVICE_AREAS;
+  const painting = isPaintingService(form.service);
+  const expanded = rental || painting;
+  const cities = expanded ? RENTAL_CITIES : SERVICE_AREAS;
   const totalSteps = 4;
   const progress = (step / totalSteps) * 100;
 
@@ -69,23 +71,25 @@ const MultiStepQuote = ({ form, setField }) => {
         </div>}
         {step === 2 && <div>
           <h3 className="font-serif text-2xl text-white">Where is your property?</h3>
-          <p className="text-neutral-400 text-sm mt-2">{rental ? 'Choose a city or enter another nearby location. Availability depends on the property and project.' : 'Select your city in the Austin metro area.'}</p>
+          <p className="text-neutral-400 text-sm mt-2">{expanded ? 'Choose a city or enter another nearby location. Availability depends on the property and project.' : 'Select your city in the Austin metro area.'}</p>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mt-5">
             {cities.map(a => <button type="button" key={a.slug} aria-pressed={form.city === a.name} onClick={() => setField('city', a.name)} className={`p-3 rounded-xl border transition-colors text-sm ${form.city === a.name ? 'border-green-500/60 bg-green-500/5 text-white' : 'border-[#222] bg-[#0a0a0a] text-neutral-300 hover:border-green-500/40'}`}>{a.name}</button>)}
-            {rental && <button type="button" aria-pressed={form.city === 'Other'} onClick={() => setField('city', 'Other')} className={`p-3 rounded-xl border transition-colors text-sm ${form.city === 'Other' ? 'border-green-500/60 bg-green-500/5 text-white' : 'border-[#222] bg-[#0a0a0a] text-neutral-300 hover:border-green-500/40'}`}>Other nearby city</button>}
+            {expanded && <button type="button" aria-pressed={form.city === 'Other'} onClick={() => setField('city', 'Other')} className={`p-3 rounded-xl border transition-colors text-sm ${form.city === 'Other' ? 'border-green-500/60 bg-green-500/5 text-white' : 'border-[#222] bg-[#0a0a0a] text-neutral-300 hover:border-green-500/40'}`}>Other nearby city</button>}
           </div>
-          {rental && form.city === 'Other' && <label className="block text-sm text-neutral-300 mt-5">Your city <span className="text-green-400">*</span><input autoComplete="address-level2" maxLength={100} value={form.customCity} onChange={e => setField('customCity', e.target.value)} className={`${inputClass} mt-2`} placeholder="Enter your city" /></label>}
+          {expanded && form.city === 'Other' && <label className="block text-sm text-neutral-300 mt-5">Your city <span className="text-green-400">*</span><input autoComplete="address-level2" maxLength={100} value={form.customCity} onChange={e => setField('customCity', e.target.value)} className={`${inputClass} mt-2`} placeholder="Enter your city" /></label>}
         </div>}
         {step === 3 && <div>
           <h3 className="font-serif text-2xl text-white">Property type?</h3>
           <p className="text-neutral-400 text-sm mt-2">This helps us understand your project.</p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-5">
-            {(rental ? RENTAL_PROPERTY_TYPES : PROPERTY_TYPES).map(t => <button type="button" key={t} aria-pressed={form.propertyType === t} onClick={() => setField('propertyType', t)} className={`p-4 rounded-xl border transition-colors ${form.propertyType === t ? 'border-green-500/60 bg-green-500/5 text-white' : 'border-[#222] bg-[#0a0a0a] text-neutral-300 hover:border-green-500/40'}`}>{t}</button>)}
+            {(expanded ? RENTAL_PROPERTY_TYPES : PROPERTY_TYPES).map(t => <button type="button" key={t} aria-pressed={form.propertyType === t} onClick={() => setField('propertyType', t)} className={`p-4 rounded-xl border transition-colors ${form.propertyType === t ? 'border-green-500/60 bg-green-500/5 text-white' : 'border-[#222] bg-[#0a0a0a] text-neutral-300 hover:border-green-500/40'}`}>{t}</button>)}
           </div>
-          {rental && <div className="grid sm:grid-cols-2 gap-4 mt-7">
+          {expanded && <div className="grid sm:grid-cols-2 gap-4 mt-7">
             <label className="block text-sm text-neutral-300 sm:col-span-2">Property address or name <span className="text-neutral-500">(optional)</span><input autoComplete="street-address" maxLength={200} value={form.propertyAddress} onChange={e => setField('propertyAddress', e.target.value)} className={`${inputClass} mt-2`} placeholder="Address or property name" /></label>
-            <label className="block text-sm text-neutral-300">I&apos;m a... <span className="text-neutral-500">(optional)</span><select value={form.customerRole} onChange={e => setField('customerRole', e.target.value)} className={`${inputClass} mt-2`}><option value="">Select one</option><option>Property manager</option><option>Landlord / rental owner</option><option>Other</option></select></label>
-            <label className="block text-sm text-neutral-300">Number of units <span className="text-neutral-500">(optional)</span><input type="number" min="1" step="1" inputMode="numeric" value={form.units} onChange={e => setField('units', e.target.value.replace(/[^0-9]/g, '').slice(0, 5))} className={`${inputClass} mt-2`} placeholder="e.g. 1" /></label>
+            {rental && <>
+              <label className="block text-sm text-neutral-300">I&apos;m a... <span className="text-neutral-500">(optional)</span><select value={form.customerRole} onChange={e => setField('customerRole', e.target.value)} className={`${inputClass} mt-2`}><option value="">Select one</option><option>Property manager</option><option>Landlord / rental owner</option><option>Other</option></select></label>
+              <label className="block text-sm text-neutral-300">Number of units <span className="text-neutral-500">(optional)</span><input type="number" min="1" step="1" inputMode="numeric" value={form.units} onChange={e => setField('units', e.target.value.replace(/[^0-9]/g, '').slice(0, 5))} className={`${inputClass} mt-2`} placeholder="e.g. 1" /></label>
+            </>}
             <label className="block text-sm text-neutral-300 sm:col-span-2">Desired completion date <span className="text-neutral-500">(optional; subject to availability)</span><input type="date" value={form.desiredDate} onChange={e => setField('desiredDate', e.target.value)} className={`${inputClass} mt-2`} /></label>
           </div>}
         </div>}
@@ -96,7 +100,7 @@ const MultiStepQuote = ({ form, setField }) => {
             <label className="text-sm text-neutral-300">Full name *<input autoComplete="name" value={form.name} onChange={e => setField('name', e.target.value)} className={`${inputClass} mt-2`} /></label>
             <label className="text-sm text-neutral-300">Email *<input type="email" autoComplete="email" value={form.email} onChange={e => setField('email', e.target.value)} className={`${inputClass} mt-2`} /></label>
             <label className="text-sm text-neutral-300 sm:col-span-2">Phone *<input type="tel" autoComplete="tel" value={form.phone} onChange={e => setField('phone', e.target.value)} className={`${inputClass} mt-2`} /></label>
-            <label className="text-sm text-neutral-300 sm:col-span-2">What work is needed? <span className="text-neutral-500">(optional; you can include your checklist)</span><textarea rows={3} value={form.message} onChange={e => setField('message', e.target.value)} className={`${inputClass} mt-2`} /></label>
+            <label className="text-sm text-neutral-300 sm:col-span-2">What work is needed? <span className="text-neutral-500">(optional; you can include your checklist)</span><textarea rows={3} value={form.message} onChange={e => setField('message', e.target.value)} placeholder={painting ? 'Share the surfaces, condition, colors and timing you have in mind.' : undefined} className={`${inputClass} mt-2`} /></label>
           </div>
         </div>}
       </div>

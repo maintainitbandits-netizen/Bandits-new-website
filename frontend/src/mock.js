@@ -1,4 +1,5 @@
 // Mock data for Maintain It Bandits LLC clone
+import paintingServices from './data/paintingServices.json';
 
 export const COMPANY = {
   name: 'Maintain It Bandits LLC',
@@ -171,6 +172,16 @@ export const SERVICES = [
     ],
   },
   {
+    slug: 'interior-painting',
+    title: 'Interior Painting',
+    ...paintingServices['interior-painting'].service,
+  },
+  {
+    slug: 'exterior-painting',
+    title: 'Exterior Painting',
+    ...paintingServices['exterior-painting'].service,
+  },
+  {
     slug: 'make-ready-services',
     title: 'Rental Make Ready Services',
     short: 'Make-ready work for Austin-area landlords and property managers, with a scope tailored to the rental.',
@@ -190,7 +201,7 @@ export const SERVICES = [
       'Response within 24 hours',
       'Serving Austin and nearby communities',
     ],
-    related: ['tenant-turnover-services', 'cleaning', 'junk-haul-off', 'pressure-washing'],
+    related: ['tenant-turnover-services', 'interior-painting', 'cleaning', 'junk-haul-off', 'pressure-washing'],
   },
   {
     slug: 'tenant-turnover-services',
@@ -212,7 +223,7 @@ export const SERVICES = [
       'Fully licensed and insured',
       'Response within 24 hours',
     ],
-    related: ['make-ready-services', 'cleaning', 'property-maintenance', 'junk-haul-off'],
+    related: ['make-ready-services', 'interior-painting', 'cleaning', 'property-maintenance', 'junk-haul-off'],
   },
   {
     slug: 'mulching',

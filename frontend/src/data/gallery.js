@@ -3,6 +3,7 @@
 // Entries without "type" default to the before/after slider.
 
 import roomCleanupPost from './roomCleanupPost.json';
+import paintingProjects from './paintingProjects.json';
 
 export const GALLERY = [
   {
@@ -53,6 +54,9 @@ export const GALLERY = [
     badge: 'Project Photo',
     description: 'A planted flower bed finished with mulch and stone edging.',
   },
+  // Owner-supplied photos of completed interior painting work.
+  ...paintingProjects,
+
   // ===== REAL BEFORE / AFTER SLIDER (Mulch refresh) =====
   {
     id: 200,
@@ -196,4 +200,4 @@ export const GALLERY = [
   },
 ];
 
-export const GALLERY_CATEGORIES = ['All', 'Make Ready', 'Lawn Mowing', 'Landscaping', 'Sod Installation', 'Property Maintenance', 'Cleaning'];
+export const GALLERY_CATEGORIES = ['All', 'Painting', 'Make Ready', 'Lawn Mowing', 'Landscaping', 'Sod Installation', 'Property Maintenance', 'Cleaning'];

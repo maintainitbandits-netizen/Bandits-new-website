@@ -17,7 +17,7 @@ const Footer = () => {
               <div className="text-[10px] tracking-[0.25em] text-orange-400/90 font-semibold">{COMPANY.tagline}</div>
             </div>
           </div>
-          <p className="text-neutral-400 text-sm leading-relaxed">Austin TX&apos;s one-stop shop for lawn care, landscaping, cleaning, and home services. Licensed &amp; insured.</p>
+          <p className="text-neutral-400 text-sm leading-relaxed">Austin TX&apos;s one-stop shop for lawn care, landscaping, interior and exterior painting, cleaning, and home services. Licensed &amp; insured.</p>
           <ul className="mt-5 space-y-3 text-sm">
             <li className="flex items-start gap-2 text-neutral-400"><Phone size={16} className="text-green-400 mt-0.5" /> <a href={`tel:${COMPANY.phoneRaw}`} className="hover:text-green-400">{COMPANY.phone}</a></li>
             <li className="flex items-start gap-2 text-neutral-400"><Mail size={16} className="text-green-400 mt-0.5" /> <a href={`mailto:${COMPANY.email}`} className="hover:text-green-400">{COMPANY.email}</a></li>

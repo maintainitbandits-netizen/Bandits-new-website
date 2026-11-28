@@ -1,0 +1,69 @@
+[
+  {
+    "id": 216,
+    "type": "showcase",
+    "title": "Interior Painting: Kitchen & Living Area",
+    "category": "Painting",
+    "image": "/gallery/interior-painting-kitchen-living.jpg",
+    "imageAlt": "Completed interior painting work in an open kitchen and living area",
+    "fullFrame": true,
+    "badge": "Project Photo",
+    "description": "A completed interior painting project shown in an open kitchen and living area.",
+    "featured": true
+  },
+  {
+    "id": 217,
+    "type": "showcase",
+    "title": "Interior Painting: Hallway & Entry",
+    "category": "Painting",
+    "image": "/gallery/interior-painting-hallway.jpg",
+    "imageAlt": "Completed interior painting work in a hallway and entry",
+    "fullFrame": true,
+    "badge": "Project Photo",
+    "description": "A hallway and entry shown after interior painting work."
+  },
+  {
+    "id": 218,
+    "type": "showcase",
+    "title": "Interior Painting: Bathroom",
+    "category": "Painting",
+    "image": "/gallery/interior-painting-bathroom.jpg",
+    "imageAlt": "Completed interior painting work in a bathroom",
+    "fullFrame": true,
+    "badge": "Project Photo",
+    "description": "A bathroom shown after interior painting work."
+  },
+  {
+    "id": 219,
+    "type": "showcase",
+    "title": "Interior Painting: Living Room",
+    "category": "Painting",
+    "image": "/gallery/interior-painting-living-room.jpg",
+    "imageAlt": "Completed interior painting work in a living room",
+    "fullFrame": true,
+    "badge": "Project Photo",
+    "description": "A living room shown after interior painting work."
+  },
+  {
+    "id": 220,
+    "type": "showcase",
+    "title": "Interior Painting: Bedroom",
+    "category": "Painting",
+    "image": "/gallery/interior-painting-bedroom.jpg",
+    "imageAlt": "Completed interior painting work in a bedroom",
+    "fullFrame": true,
+    "badge": "Project Photo",
+    "description": "A bedroom shown after interior painting work."
+  },
+  {
+    "id": 221,
+    "type": "showcase",
+    "title": "Interior Painting: Living Room View",
+    "category": "Painting",
+    "image": "/gallery/interior-painting-living-view.jpg",
+    "imageAlt": "Completed interior painting work in a living room with a view toward a doorway",
+    "fullFrame": true,
+    "badge": "Project Photo",
+    "description": "A living room view showing completed interior painting work."
+  }
+]

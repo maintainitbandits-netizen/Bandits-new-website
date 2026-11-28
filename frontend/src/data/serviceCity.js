@@ -7,6 +7,8 @@ export const SERVICE_CITY_REQUEST_DETAILS = {
   'sod-installation': 'Describe the lawn size, current condition, sun and shade, and the grass you are considering.',
   'property-maintenance': 'Tell us what needs attention around the property and whether you are considering one-time or ongoing work.',
   'cleaning': 'Share the rooms, property condition, and whether you need move-in, move-out, or deep cleaning.',
+  'interior-painting': 'Tell us about the rooms, surfaces, existing paint condition, color preferences and preferred timing.',
+  'exterior-painting': 'Describe the exterior surfaces, condition, access, color preferences and preferred timing.',
   'mulching': 'Describe your garden beds, their approximate size, and the type of mulch you have in mind.',
   'shrub-trimming': 'Tell us about the shrubs or hedges, their approximate size, and whether you need trimmings removed.',
   'flower-bed-planting': 'Share the bed size, sun exposure, and your planting or design goals.',

@@ -8,7 +8,10 @@ import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
 import CTASection from '../components/CTASection';
 import BeforeAfterSlider from '../components/BeforeAfterSlider';
+import ServiceImageDisclosure from '../components/ServiceImageDisclosure';
 import { GALLERY } from '../data/gallery';
+import paintingServices from '../data/paintingServices.json';
+import interiorPaintingProjects from '../data/paintingProjects.json';
 
 const ServiceDetail = () => {
   const { slug } = useParams();
@@ -16,7 +19,8 @@ const ServiceDetail = () => {
   if (!svc) return <Navigate to="/services" replace />;
   const seo = SERVICE_SEO[slug] || {};
   const isRental = slug === 'make-ready-services' || slug === 'tenant-turnover-services';
-  const quoteLink = isRental ? `/contact?service=${slug}` : '/contact';
+  const isPainting = slug === 'interior-painting' || slug === 'exterior-painting';
+  const quoteLink = isRental || isPainting ? `/contact?service=${slug}` : '/contact';
   const sodProject = slug === 'sod-installation' ? GALLERY.find(project => project.id === 213) : null;
 
   const serviceSchema = {
@@ -31,7 +35,7 @@ const ServiceDetail = () => {
       'areaServed': 'Austin TX',
     },
     'description': svc.description,
-    'areaServed': (isRental ? MAKE_READY_AREAS : SERVICE_AREAS).map(a => a.name),
+    'areaServed': (isRental || isPainting ? MAKE_READY_AREAS : SERVICE_AREAS).map(a => a.name),
   };
 
   // FAQ structured data → rich results in Google
@@ -96,6 +100,7 @@ const ServiceDetail = () => {
           </div>
           <div className="relative">
             <img src={svc.image} alt={svc.imageAlt || `${svc.title} in Austin TX`} className="w-full rounded-2xl border border-[#1a1a1a] aspect-[4/3] object-cover" />
+            <ServiceImageDisclosure label={svc.imageLabel} />
           </div>
         </div>
       </section>
@@ -110,6 +115,29 @@ const ServiceDetail = () => {
               <p className="text-neutral-300 mt-4 leading-relaxed">See the front yard before and after sod installation. Move the slider to compare the two views, or use the arrow keys when the slider is focused.</p>
               <Link to="/gallery" className="mt-6 inline-flex items-center gap-2 text-green-400 font-medium hover:underline">Explore the project gallery <ArrowRight size={18}/></Link>
             </div>
+          </div>
+        </section>
+      )}
+
+      {slug === 'interior-painting' && (
+        <section id="interior-painting-photos" className="py-20 bg-[#080808] border-b border-[#161616]">
+          <div className="max-w-6xl mx-auto px-5 lg:px-8">
+            <div className="max-w-2xl">
+              <span className="chip inline-flex px-4 py-1.5 rounded-full text-xs tracking-widest font-medium uppercase">Our Project Photos</span>
+              <h2 className="font-serif text-3xl md:text-4xl text-white mt-5">See our interior painting work</h2>
+              <p className="text-neutral-300 mt-4 leading-relaxed">These photos show completed interior painting work by Maintain It Bandits. Every property is different; tell us what you would like painted.</p>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-10">
+              {interiorPaintingProjects.map(project => (
+                <figure key={project.id} className="overflow-hidden rounded-2xl border border-[#252525] bg-[#0f0f0f]">
+                  <div className="aspect-[4/3] bg-[#111]">
+                    <img src={project.image} alt={project.imageAlt} loading="lazy" className="w-full h-full object-contain" />
+                  </div>
+                  <figcaption className="px-5 py-4 text-sm font-medium text-neutral-200">{project.title.replace('Interior Painting: ', '')}</figcaption>
+                </figure>
+              ))}
+            </div>
+            <Link to="/gallery" className="mt-7 inline-flex items-center gap-2 text-green-400 font-medium hover:underline">Explore the project gallery <ArrowRight size={18}/></Link>
           </div>
         </section>
       )}
@@ -160,9 +188,9 @@ const ServiceDetail = () => {
       <section className="py-20">
         <div className="max-w-6xl mx-auto px-5 lg:px-8">
           <h2 className="font-serif text-3xl md:text-4xl text-white text-center">{svc.title} Across Greater Austin</h2>
-          <p className="text-neutral-400 mt-4 max-w-2xl mx-auto text-center">{isRental ? MAKE_READY_AREA_INTRO : `We provide ${svc.title.toLowerCase()} services throughout the Austin metro area:`}</p>
+          <p className="text-neutral-400 mt-4 max-w-2xl mx-auto text-center">{isRental ? MAKE_READY_AREA_INTRO : isPainting ? paintingServices.areaIntro : `We provide ${svc.title.toLowerCase()} services throughout the Austin metro area:`}</p>
           <div className="flex flex-wrap justify-center gap-3 mt-9">
-            {isRental ? MAKE_READY_AREAS.map(a => a.hasPage ? (
+            {isRental || isPainting ? MAKE_READY_AREAS.map(a => a.hasPage ? (
               <Link key={a.slug} to={`/services/${slug}/${a.slug}`} className="px-5 py-2.5 rounded-full bg-[#0f0f0f] border border-[#1f1f1f] text-neutral-300 hover:text-green-400 hover:border-green-500/40 transition-colors text-sm inline-flex items-center gap-2"><MapPin size={14}/> {a.name}, TX</Link>
             ) : <span key={a.slug} className="px-5 py-2.5 rounded-full bg-[#0f0f0f] border border-[#1f1f1f] text-neutral-300 text-sm inline-flex items-center gap-2"><MapPin size={14}/> {a.name}, TX</span>) : SERVICE_AREAS.map(a => (
               <Link key={a.slug} to={`/service-areas/${a.slug}`} className="px-5 py-2.5 rounded-full bg-[#0f0f0f] border border-[#1f1f1f] text-neutral-300 hover:text-green-400 hover:border-green-500/40 transition-colors text-sm inline-flex items-center gap-2">
@@ -198,7 +226,7 @@ const ServiceDetail = () => {
         <div className="max-w-6xl mx-auto px-5 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="font-serif text-3xl md:text-4xl text-white">Why Choose Maintain It Bandits?</h2>
-            <p className="text-neutral-400 mt-4 max-w-2xl mx-auto">{isRental ? 'A clear conversation about your property, scope and timing.' : 'Experience the difference of working with Austin’s trusted lawn care and home services company.'}</p>
+            <p className="text-neutral-400 mt-4 max-w-2xl mx-auto">{isRental || isPainting ? 'A clear conversation about your property, scope and timing.' : 'Experience the difference of working with Austin’s trusted lawn care and home services company.'}</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {(isRental ? [
@@ -229,8 +257,9 @@ const ServiceDetail = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
             {relatedServices.map(s => (
               <Link to={`/services/${s.slug}`} key={s.slug} className="svc-card bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group">
-                <div className="aspect-[4/3] overflow-hidden">
+                <div className="relative aspect-[4/3] overflow-hidden">
                   <img src={s.image} alt={s.imageAlt || s.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                  <ServiceImageDisclosure label={s.imageLabel} />
                 </div>
                 <div className="p-6">
                   <h3 className="text-white font-semibold text-lg">{s.title}</h3>
@@ -251,7 +280,7 @@ const ServiceDetail = () => {
             <Link to="/make-ready-turnovers" className="btn-dark inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold">Explore Make-Ready Services</Link>
           </div>
         </div></section>
-      ) : <CTASection />}
+      ) : <CTASection quoteLink={quoteLink} />}
     </div>
   );
 };

@@ -9,6 +9,7 @@ import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
 import RentalCityDetail from './RentalCityDetail';
 import CTASection from '../components/CTASection';
+import ServiceImageDisclosure from '../components/ServiceImageDisclosure';
 
 // Combined Service x City page — e.g. /services/lawn-mowing/round-rock
 const ServiceCityDetail = () => {
@@ -67,8 +68,9 @@ const ServiceCityDetail = () => {
               <a href={`tel:${COMPANY.phoneRaw}`} className="btn-dark inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold"><Phone size={18} className="text-green-400"/> {COMPANY.phone}</a>
             </div>
           </div>
-          <div>
+          <div className="relative">
             <img src={svc.image} alt={svc.imageAlt || `${svc.title} in ${cityMeta.fullName}`} className="w-full aspect-[4/3] object-cover rounded-2xl border border-[#1a1a1a]"/>
+            <ServiceImageDisclosure label={svc.imageLabel} />
           </div>
         </div>
       </section>

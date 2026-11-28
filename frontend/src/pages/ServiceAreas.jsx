@@ -10,7 +10,7 @@ const ServiceAreas = () => (
   <div>
     <SEO
       title="Service Areas | Lawn Care & Home Services Austin TX | Maintain It Bandits LLC"
-      description="Maintain It Bandits LLC proudly serves Austin, Round Rock, Cedar Park, Georgetown, Pflugerville, Leander, Bee Cave, West Lake Hills, Lakeway, and Dripping Springs with professional lawn care and home services."
+      description="Discuss interior and exterior painting, lawn care and home services in Austin and nearby communities. Contact us to confirm availability for your property."
       keywords="lawn care service areas Austin TX, Round Rock lawn care, Cedar Park landscaping, Georgetown lawn service, Austin metro lawn care"
       path="/service-areas"
     />
@@ -18,7 +18,7 @@ const ServiceAreas = () => (
       <div className="max-w-5xl mx-auto px-5 lg:px-8 text-center">
         <span className="chip inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs tracking-widest font-medium uppercase"><MapPin size={14}/> Service Areas</span>
         <h1 className="font-serif text-5xl md:text-6xl text-white mt-5">Serving Greater Austin TX</h1>
-        <p className="text-neutral-400 mt-6 max-w-2xl mx-auto leading-relaxed">Maintain It Bandits LLC proudly provides lawn care, landscaping, cleaning and home services across the Austin metro area. Click any city below to see the ZIP codes and neighborhoods we serve.</p>
+        <p className="text-neutral-400 mt-6 max-w-2xl mx-auto leading-relaxed">Tell us about lawn care, landscaping, interior or exterior painting, cleaning and other home services in the Austin area. Select a city below and contact us to confirm availability for your property.</p>
       </div>
     </section>
 

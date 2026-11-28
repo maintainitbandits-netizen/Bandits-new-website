@@ -116,8 +116,9 @@ class ServiceCityReviewTests(unittest.TestCase):
         guidance = (SRC / 'data/serviceCity.js').read_text(encoding='utf-8')
         mapped = set(re.findall(r"^\s{2}'([^']+)':", guidance, flags=re.MULTILINE))
         self.assertEqual(services - {'make-ready-services', 'tenant-turnover-services'}, mapped)
-        self.assertEqual(len(mapped), 14)
+        self.assertEqual(len(mapped), 16)
         for slug, keyword in [('cleaning', 'rooms'), ('pressure-washing', 'surfaces'),
+                              ('interior-painting', 'rooms'), ('exterior-painting', 'surfaces'),
                               ('junk-haul-off', 'items'), ('fertilization', 'product')]:
             line = next(line for line in guidance.splitlines() if line.startswith(f"  '{slug}':"))
             self.assertIn(keyword, line.lower())

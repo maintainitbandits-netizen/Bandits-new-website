@@ -6,7 +6,7 @@ import {
 } from 'lucide-react';
 import { COMPANY } from '../mock';
 import {
-  MAKE_READY_META, MAKE_READY_HEADLINE, MAKE_READY_INTRO, MAKE_READY_AREAS,
+  MAKE_READY_META, MAKE_READY_HEADLINE, MAKE_READY_INTRO, MAKE_READY_PAINTING_CALLOUT, MAKE_READY_AREAS,
   MAKE_READY_AREA_INTRO, MAKE_READY_PACKAGES, MAKE_READY_CHECKLIST,
   TURN_TIMELINE, MAKE_READY_AUDIENCES, MAKE_READY_FAQS, MAKE_READY_SPOTLIGHT,
 } from '../data/makeReady';
@@ -156,6 +156,14 @@ const MakeReadyHub = () => {
             ))}
           </div>
           <p className="text-neutral-500 text-sm mt-6 text-center">Have specialized or licensed-trade work? Include it in your request so the requirements can be discussed.</p>
+          <div className="mt-10 rounded-2xl border border-green-500/25 bg-[#0e1911] p-7 md:p-9">
+            <h3 className="font-serif text-2xl text-white">{MAKE_READY_PAINTING_CALLOUT.heading}</h3>
+            <p className="text-neutral-300 mt-3 leading-relaxed">{MAKE_READY_PAINTING_CALLOUT.description}</p>
+            <div className="flex flex-wrap gap-x-6 gap-y-3 mt-5 text-sm font-semibold">
+              <Link to="/services/interior-painting" className="inline-flex items-center gap-2 text-green-400 hover:underline">{MAKE_READY_PAINTING_CALLOUT.interiorLabel} <ArrowRight size={15}/></Link>
+              <Link to="/services/exterior-painting" className="inline-flex items-center gap-2 text-green-400 hover:underline">{MAKE_READY_PAINTING_CALLOUT.exteriorLabel} <ArrowRight size={15}/></Link>
+            </div>
+          </div>
         </div>
       </section>
 

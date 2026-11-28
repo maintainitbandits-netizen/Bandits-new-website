@@ -1,4 +1,5 @@
 // SEO-rich content: service area zip codes & detailed service content
+import paintingServices from './data/paintingServices.json';
 
 export const SERVICE_AREAS_DETAIL = {
   'austin': {
@@ -106,6 +107,8 @@ export const SERVICE_AREAS_DETAIL = {
 };
 
 export const SERVICE_SEO = {
+  'interior-painting': paintingServices['interior-painting'].seo,
+  'exterior-painting': paintingServices['exterior-painting'].seo,
   'lawn-mowing': {
     metaTitle: 'Lawn Mowing Austin TX | Weekly & Bi-Weekly Service | Maintain It Bandits LLC',
     metaDesc: 'Professional lawn mowing services in Austin TX. Weekly & bi-weekly schedules, precise edging, premium equipment. Licensed & insured. Free estimates. Call (512) 518-1558.',

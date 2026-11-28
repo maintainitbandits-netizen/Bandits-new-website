@@ -1,5 +1,5 @@
 {
-  "buildCommand": "npm run build && node scripts/prerender-fall-cleanup.cjs && node scripts/prerender-make-ready.cjs && node scripts/prerender-room-cleanup.cjs",
+  "buildCommand": "npm run build && node scripts/prerender-fall-cleanup.cjs && node scripts/prerender-make-ready.cjs && node scripts/prerender-room-cleanup.cjs && node scripts/prerender-painting.cjs",
   "functions": {
     "api/crm-quote.js": { "maxDuration": 150 }
   },
@@ -186,6 +186,22 @@
     {
       "source": "/make-ready-turnovers/",
       "destination": "/_prerendered/make-ready-turnovers.html"
+    },
+    {
+      "source": "/services/interior-painting",
+      "destination": "/_prerendered/interior-painting.html"
+    },
+    {
+      "source": "/services/interior-painting/",
+      "destination": "/_prerendered/interior-painting.html"
+    },
+    {
+      "source": "/services/exterior-painting",
+      "destination": "/_prerendered/exterior-painting.html"
+    },
+    {
+      "source": "/services/exterior-painting/",
+      "destination": "/_prerendered/exterior-painting.html"
     },
     {
       "source": "/(.*)",

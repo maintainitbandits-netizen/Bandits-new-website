@@ -25,13 +25,13 @@ const Navbar = () => {
         <nav className="hidden xl:flex items-center gap-0">
           {NAV_LINKS.map((l) => (
             l.hasDropdown === 'services' ? (
-              <div key={l.path} className="relative" onMouseEnter={() => setSvcOpen(true)} onMouseLeave={() => setSvcOpen(false)}>
+              <div key={l.path} className="relative" onMouseEnter={() => setSvcOpen(true)} onMouseLeave={event => { if (!event.currentTarget.contains(document.activeElement)) setSvcOpen(false); }} onFocus={() => setSvcOpen(true)} onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) setSvcOpen(false); }} onKeyDown={event => { if (event.key === 'Escape') setSvcOpen(false); }}>
                 <NavLink to={l.path} className={({ isActive }) => `px-2 py-2 rounded-full text-sm flex items-center gap-1 whitespace-nowrap ${isActive ? 'bg-[#161616] text-white' : 'text-neutral-300 hover:text-white'}`}>
                   {l.label} <ChevronDown size={14} />
                 </NavLink>
                 {svcOpen && (
                   <div className="absolute top-full left-0 pt-2 w-72">
-                    <div className="bg-[#0f0f0f] border border-[#222] rounded-xl shadow-2xl overflow-hidden">
+                    <div className="bg-[#0f0f0f] border border-[#222] rounded-xl shadow-2xl max-h-[70vh] overflow-y-auto">
                       <Link to="/make-ready-turnovers" className="block px-4 py-3 text-sm font-semibold text-green-400 bg-[#101a12] hover:bg-[#142016] border-b border-green-500/20">
                         ★ Make Ready & Turnover Services
                       </Link>
@@ -78,12 +78,19 @@ const Navbar = () => {
       </div>
 
       {open && (
-        <div className="xl:hidden bg-[#0c0c0c] border-t border-[#1a1a1a]">
+        <div className="xl:hidden bg-[#0c0c0c] border-t border-[#1a1a1a] max-h-[calc(100vh-5rem)] overflow-y-auto">
           <div className="px-5 py-4 flex flex-col gap-1">
             {NAV_LINKS.map(l => (
-              <NavLink key={l.path} to={l.path} end={l.path === '/'} className={({isActive}) => `px-4 py-3 rounded-lg ${isActive ? 'bg-[#161616] text-green-400' : l.highlight ? 'text-green-400 font-semibold' : 'text-neutral-300'}`}>
-                {l.label}
-              </NavLink>
+              <React.Fragment key={l.path}>
+                <NavLink to={l.path} end={l.path === '/'} className={({isActive}) => `px-4 py-3 rounded-lg ${isActive ? 'bg-[#161616] text-green-400' : l.highlight ? 'text-green-400 font-semibold' : 'text-neutral-300'}`}>
+                  {l.label}
+                </NavLink>
+                {l.hasDropdown === 'services' && <div className="flex flex-wrap gap-x-5 gap-y-2 px-4 pb-3 text-sm">
+                  {SERVICES.filter(s => s.slug === 'interior-painting' || s.slug === 'exterior-painting').map(s => (
+                    <Link key={s.slug} to={`/services/${s.slug}`} className="text-neutral-400 hover:text-green-400">{s.title}</Link>
+                  ))}
+                </div>}
+              </React.Fragment>
             ))}
             <a href={`tel:${COMPANY.phoneRaw}`} className="px-4 py-3 text-green-400 flex items-center gap-2"><Phone size={16} /> {COMPANY.phone}</a>
             <Link to="/contact" className="btn-green text-center px-5 py-3 rounded-full font-semibold mt-2">Request a Quote</Link>

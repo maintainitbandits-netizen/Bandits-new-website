@@ -8,6 +8,12 @@
   },
   "headline": "Make Ready & Tenant Turnover Services in Austin, TX",
   "intro": "Getting a rental ready for its next tenant? Tell us what the property needs. We work with landlords and property managers on make-ready projects across Austin and nearby communities.",
+  "paintingCallout": {
+    "heading": "Need painting at your rental?",
+    "description": "Discuss interior or exterior painting on its own or as part of a larger make-ready request. Tell us which surfaces need attention and when you would like the work done.",
+    "interiorLabel": "Explore interior painting",
+    "exteriorLabel": "Explore exterior painting"
+  },
   "spotlight": {
     "eyebrow": "Before & After",
     "heading": "See what a clear room can look like",
