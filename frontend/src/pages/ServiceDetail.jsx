@@ -54,18 +54,9 @@ const ServiceDetail = () => {
     })),
   } : null;
 
-  const breadcrumbSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.maintainitbandits.com/' },
-      { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.maintainitbandits.com/services' },
-      { '@type': 'ListItem', position: 3, name: svc.title, item: `https://www.maintainitbandits.com/services/${slug}` },
-    ],
-  };
-
-  // Rental pages use the shared Breadcrumbs component's structured data.
-  const schemas = [serviceSchema, faqSchema, !isRental && breadcrumbSchema].filter(Boolean);
+  // Breadcrumb structured data comes from the shared Breadcrumbs component
+  // (single emitter) — no per-page BreadcrumbList here.
+  const schemas = [serviceSchema, faqSchema].filter(Boolean);
 
   // Prefer editorially-chosen related services when available
   const relatedServices = svc.related
