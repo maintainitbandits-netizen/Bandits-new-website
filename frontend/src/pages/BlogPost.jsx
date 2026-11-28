@@ -46,6 +46,28 @@ const BlogPost = () => {
   const post = BLOG_POSTS.find(p => p.slug === slug);
   if (!post) return <Navigate to="/blog" replace />;
   const rentalPost = post.category === 'Make Ready & Turnovers';
+
+  // Related service page for this post, by category with per-post overrides.
+  // Posts with no matching service (e.g. the Christmas-lights guide, which
+  // is advice only) get no link rather than a forced one.
+  const CATEGORY_SERVICE = {
+    'Lawn Care': { path: '/services/lawn-mowing', label: 'Lawn Mowing Services' },
+    'Landscaping': { path: '/services/landscaping', label: 'Landscaping Services' },
+    'Make Ready & Turnovers': { path: '/make-ready-turnovers', label: 'Make-Ready & Turnover Services' },
+    'Cleaning': { path: '/services/cleaning', label: 'Cleaning Services' },
+    'Seasonal': { path: '/services/seasonal-cleanup', label: 'Seasonal Cleanup Services' },
+    'Pricing': { path: '/services/lawn-mowing', label: 'Lawn Mowing Services' },
+  };
+  const POST_SERVICE = {
+    'spring-lawn-care-guide-austin-texas': { path: '/services/lawn-mowing', label: 'Lawn Mowing Services' },
+    'mulching-guide-austin-texas-when-how-much': { path: '/services/mulching', label: 'Mulching Services' },
+    'holiday-rental-turnover-austin-december-january': { path: '/make-ready-turnovers', label: 'Make-Ready & Turnover Services' },
+    'curb-appeal-before-listing-austin-tx': { path: '/services/landscaping', label: 'Landscaping Services' },
+    'pressure-washing-austin-tx-what-to-know': { path: '/services/pressure-washing', label: 'Pressure Washing Services' },
+    'rodent-feces-cleanup-austin-tx-what-to-know': { path: '/services/cleaning', label: 'Cleaning Services' },
+    'christmas-light-installation-austin-tx-guide': null,
+  };
+  const relatedService = slug in POST_SERVICE ? POST_SERVICE[slug] : CATEGORY_SERVICE[post.category];
   const related = [...BLOG_POSTS.filter(p => p.slug !== slug && p.category === post.category), ...BLOG_POSTS.filter(p => p.slug !== slug && p.category !== post.category)].slice(0, 3);
   const quoteLink = rentalPost ? `/contact?service=${slug === 'tenant-turnover-timeline-austin-tx' ? 'tenant-turnover-services' : 'make-ready-services'}` : '/contact';
   const imageUrl = new URL(post.image, 'https://www.maintainitbandits.com').href;
@@ -96,6 +118,7 @@ const BlogPost = () => {
           <h3 className="font-serif text-2xl text-white">{rentalPost ? 'Planning your next rental turn?' : 'Need help with your Austin property?'}</h3>
           <p className="text-neutral-400 mt-2 text-sm">{rentalPost ? 'Share your checklist, property location and desired date. We’ll respond within 24 hours.' : 'Tell us what your property needs and request an estimate.'}</p>
           <Link to={quoteLink} className="btn-green inline-flex items-center gap-2 px-6 py-3 rounded-full font-semibold mt-5 text-sm">Request a Quote</Link>
+          {relatedService && <Link to={relatedService.path} className="mt-4 inline-flex items-center gap-2 text-green-400 font-medium hover:underline text-sm">Learn more about {relatedService.label}</Link>}
         </div>
       </article>
 
