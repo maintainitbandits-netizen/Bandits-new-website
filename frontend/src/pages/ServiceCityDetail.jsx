@@ -4,6 +4,7 @@ import { ArrowRight, Phone, Check } from 'lucide-react';
 import { SERVICES, COMPANY } from '../mock';
 import { SERVICE_AREAS_DETAIL, SERVICE_SEO } from '../seo';
 import { serviceCityIntro, SERVICE_CITY_NOTES } from '../data/serviceCity';
+import { BLOG_POSTS } from '../data/blog';
 import { BUSINESS_SCHEMA_ID } from '../config/site';
 import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
@@ -31,6 +32,29 @@ const ServiceCityDetail = () => {
   const title = withCity(seo.metaTitle) || `${svc.title} in ${cityMeta.fullName} | ${COMPANY.name}`;
   const description = withCity(seo.metaDesc) || `Explore ${svc.title.toLowerCase()} in ${cityMeta.fullName}. Fully licensed and insured. Request an estimate and confirm availability for your property.`;
   const quoteLink = `/contact?service=${slug}&city=${city}`;
+
+  // Blog guides genuinely related to this service — looked up by slug so
+  // titles stay in sync with blog.js. Services with no matching post get
+  // no section rather than a forced link.
+  const RELATED_GUIDES = {
+    'lawn-mowing': ['winter-lawn-care-austin-texas-dormant-grass', 'when-to-plant-st-augustine-grass-austin', 'bermuda-vs-st-augustine-vs-zoysia-austin'],
+    'landscaping': ['best-native-texas-plants-low-maintenance-landscape', 'curb-appeal-before-listing-austin-tx'],
+    'fertilization': ['fall-lawn-care-checklist-central-texas', 'spring-lawn-care-guide-austin-texas'],
+    'sod-installation': ['when-to-plant-st-augustine-grass-austin', 'bermuda-vs-st-augustine-vs-zoysia-austin'],
+    'property-maintenance': ['austin-rental-make-ready-checklist-landlords', 'curb-appeal-before-listing-austin-tx'],
+    'cleaning': ['move-out-cleaning-checklist-austin-tx', 'deep-cleaning-vs-regular-cleaning-austin-tx', 'how-much-does-house-cleaning-cost-austin-tx'],
+    'mulching': ['mulching-guide-austin-texas-when-how-much'],
+    'mulch-rock-installation': ['mulching-guide-austin-texas-when-how-much', 'best-native-texas-plants-low-maintenance-landscape'],
+    'seasonal-cleanup': ['fall-lawn-care-checklist-central-texas', 'winter-lawn-care-austin-texas-dormant-grass'],
+    'pressure-washing': ['pressure-washing-austin-tx-what-to-know'],
+    'junk-haul-off': ['move-out-cleaning-checklist-austin-tx'],
+    'yard-work': ['spring-lawn-care-guide-austin-texas', 'fall-lawn-care-checklist-central-texas'],
+    'shrub-trimming': ['best-native-texas-plants-low-maintenance-landscape'],
+    'flower-bed-planting': ['best-native-texas-plants-low-maintenance-landscape', 'mulching-guide-austin-texas-when-how-much'],
+  };
+  const relatedGuides = (RELATED_GUIDES[slug] || [])
+    .map(blogSlug => BLOG_POSTS.find(post => post.slug === blogSlug))
+    .filter(Boolean);
 
   const schema = {
     '@context': 'https://schema.org',
@@ -85,7 +109,7 @@ const ServiceCityDetail = () => {
       <section className="py-16">
         <div className="max-w-5xl mx-auto px-5 lg:px-8">
           <h2 className="font-serif text-3xl md:text-4xl text-white">{svc.title} — Done Right for {cityMeta.name}</h2>
-          <p className="text-neutral-300 mt-5 leading-relaxed text-lg">{svc.description}</p>
+          <p className="text-neutral-300 mt-5 leading-relaxed text-lg">{withCity(svc.description)}</p>
           {cityNote && (
             <>
               <h3 className="font-serif text-2xl md:text-3xl text-white mt-8">{cityNote.heading}</h3>
@@ -124,8 +148,8 @@ const ServiceCityDetail = () => {
           <div className="max-w-4xl mx-auto px-5 lg:px-8 space-y-12">
             {seo.longContent.map((block, i) => (
               <article key={i} className="prose-invert">
-                <h2 className="font-serif text-3xl md:text-4xl text-white">{block.heading}</h2>
-                <p className="text-neutral-300 mt-4 leading-relaxed text-lg">{block.body}</p>
+                <h2 className="font-serif text-3xl md:text-4xl text-white">{withCity(block.heading)}</h2>
+                <p className="text-neutral-300 mt-4 leading-relaxed text-lg">{withCity(block.body)}</p>
               </article>
             ))}
           </div>
@@ -169,11 +193,33 @@ const ServiceCityDetail = () => {
               {seo.faqs.map((f, i) => (
                 <details key={i} className="bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl p-5 group">
                   <summary className="cursor-pointer text-white font-medium flex justify-between items-start gap-4 list-none">
-                    <span>{f.q}</span>
+                    <span>{withCity(f.q)}</span>
                     <span className="text-green-400 group-open:rotate-45 transition-transform text-xl leading-none">+</span>
                   </summary>
-                  <p className="mt-3 text-neutral-300 leading-relaxed text-sm">{f.a}</p>
+                  <p className="mt-3 text-neutral-300 leading-relaxed text-sm">{withCity(f.a)}</p>
                 </details>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* RELATED GUIDES */}
+      {relatedGuides.length > 0 && (
+        <section className="py-16">
+          <div className="max-w-6xl mx-auto px-5 lg:px-8">
+            <h2 className="font-serif text-3xl md:text-4xl text-white text-center">Guides for {cityMeta.name} Homeowners</h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-10">
+              {relatedGuides.map(post => (
+                <Link to={`/blog/${post.slug}`} key={post.slug} className="bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group hover:border-green-500/30 transition-colors">
+                  <div className="aspect-[16/10] overflow-hidden">
+                    <img src={post.image} alt={post.imageAlt || post.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
+                  </div>
+                  <div className="p-5">
+                    <h3 className="text-white font-semibold group-hover:text-green-400 transition-colors">{post.title}</h3>
+                    <span className="mt-3 inline-flex items-center gap-2 text-green-400 text-sm">Read Guide <ArrowRight size={14}/></span>
+                  </div>
+                </Link>
               ))}
             </div>
           </div>
