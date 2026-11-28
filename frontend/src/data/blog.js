@@ -37,7 +37,7 @@ export const BLOG_POSTS = [
       { type: 'h2', text: 'Should You Overseed With Ryegrass?' },
       { type: 'p', text: 'Overseeding with annual ryegrass keeps a lawn green through winter, but it is a commitment: the ryegrass needs regular mowing and water all winter, and it can slow your warm-season grass from greening up in spring. It is a choice, not a requirement — and it is not right for every yard. Talk it through before deciding.' },
       { type: 'h2', text: 'What to Plan for Spring' },
-      { type: 'p', text: 'Your grass will green up when soil temperatures rise, usually in March or April. Mowing, watering, and feeding resume with growth — not on a calendar date. See our [spring lawn care guide](/blog/spring-lawn-care-guide-austin-texas) and [year-round lawn calendar](/guides/austin-lawn-care-calendar.html) for the seasonal sequence. For help with winter cleanup or spring prep, [request a quote](/contact) or call (512) 518-1558.' },
+      { type: 'p', text: 'Your grass will green up when soil temperatures rise, usually in March or April. Mowing, watering, and feeding resume with growth — not on a calendar date. See our [spring lawn care guide](/blog/spring-lawn-care-guide-austin-texas) and [year-round lawn calendar](/guides/austin-lawn-care-calendar.html) for the seasonal sequence. For help with winter cleanup or spring prep, see our [lawn mowing services](/services/lawn-mowing/austin) or [request a quote](/contact) or call (512) 518-1558.' },
     ],
   },
   {
@@ -118,7 +118,7 @@ export const BLOG_POSTS = [
         'Whether the unit is part of a larger portfolio, so recurring work can be scheduled together.',
       ] },
       { type: 'h2', text: 'Request Your Turnover' },
-      { type: 'p', text: 'Tell Maintain It Bandits LLC about the property and the dates you need. Explore our [make-ready services](/make-ready-turnovers) or [request a make-ready quote](/contact?service=make-ready-services). We respond within 24 hours; work timing depends on scope and availability.' },
+      { type: 'p', text: 'Tell Maintain It Bandits LLC about the property and the dates you need. Explore our [make-ready services](/make-ready-turnovers) and [tenant turnover services](/services/tenant-turnover-services), or [request a make-ready quote](/contact?service=make-ready-services). We respond within 24 hours; work timing depends on scope and availability.' },
     ],
   },
   {
@@ -145,7 +145,7 @@ export const BLOG_POSTS = [
         'Remove dead plants and debris so nothing distracts from the house.',
       ] },
       { type: 'h2', text: 'Wash What Shows' },
-      { type: 'p', text: 'Driveways, walkways, and siding collect algae and grime in Austin humidity. A wash can make concrete look years newer. Read our [pressure washing guide](/blog/pressure-washing-austin-tx-what-to-know) for what can be washed — and what should not be.' },
+      { type: 'p', text: 'Driveways, walkways, and siding collect algae and grime in Austin humidity. A wash can make concrete look years newer. Read our [pressure washing guide](/blog/pressure-washing-austin-tx-what-to-know) for what can be washed — and what should not be. See our [pressure washing services](/services/pressure-washing) for driveways, walkways, and siding.' },
       { type: 'h2', text: 'Clear the Clutter' },
       { type: 'list', items: [
         'Haul off anything that does not belong in a listing photo: broken items, old planters, spare lumber, and junk.',
@@ -242,7 +242,7 @@ export const BLOG_POSTS = [
       { type: 'h2', text: '4. Review the Property' },
       { type: 'p', text: 'Allow time for a final walkthrough, any follow-up items and your own showing or move-in preparations. If photos or reports are important to you, request and confirm them as part of the scope.' },
       { type: 'h2', text: 'Discuss Your Next Turn' },
-      { type: 'p', text: 'Landlords and property managers can [request a turnover quote](/contact?service=tenant-turnover-services) or explore [make-ready and turnover services](/make-ready-turnovers). We respond within 24 hours; project timing depends on the work and availability.' },
+      { type: 'p', text: 'Landlords and property managers can [request a turnover quote](/contact?service=tenant-turnover-services) or explore [tenant turnover services](/services/tenant-turnover-services) and [make-ready services](/make-ready-turnovers). We respond within 24 hours; project timing depends on the work and availability.' },
     ],
   },
   {
@@ -268,7 +268,7 @@ export const BLOG_POSTS = [
       { type: 'h2', text: 'St. Augustine Varieties for Austin' },
       { type: 'list', items: ['**Raleigh** \u2014 the standard, cold-tolerant variety most Austin yards use', '**Palmetto** \u2014 more shade and drought tolerant', '**Floratam** \u2014 wider blade, prefers full sun, less cold hardy'] },
       { type: 'h2', text: 'Ready to Install St. Augustine?' },
-      { type: 'p', text: 'If you\u2019re ready to replace a dead lawn or start fresh, Maintain It Bandits LLC installs premium St. Augustine sod across Austin, Round Rock, Cedar Park, and the surrounding metro. Get a free estimate today.' },
+      { type: 'p', text: 'If you\u2019re ready to replace a dead lawn or start fresh, Maintain It Bandits LLC installs premium St. Augustine sod across Austin, Round Rock, Cedar Park, and the surrounding metro. See our [sod installation services](/services/sod-installation) and get a free estimate today.' },
     ],
   },
   {
@@ -292,7 +292,7 @@ export const BLOG_POSTS = [
       { type: "h2", text: "Avoid Runoff and Waste" },
       { type: "p", text: "Check soil moisture and recent rainfall before irrigating. Adjust sprinklers that spray sidewalks or create runoff. The permitted day and time depend on your property and watering method, so confirm them before changing a timer." },
       { type: "h2", text: "What About New Sod?" },
-      { type: "p", text: "New sod needs an establishment plan suited to the grass, weather and site. Ask the installer for guidance and check with your water provider about applicable restrictions and whether a variance is needed or available. Follow current restrictions until any required variance is approved." },
+      { type: "p", text: "New [sod installation](/services/sod-installation) needs an establishment plan suited to the grass, weather and site. Ask the installer for guidance and check with your water provider about applicable restrictions and whether a variance is needed or available. Follow current restrictions until any required variance is approved." },
       { type: "p", text: "For more seasonal tips, see our free [Austin lawn care calendar](/guides/austin-lawn-care-calendar.html) and the [Texas A&M Bermudagrass management guide](https://agrilifeextension.tamu.edu/library/landscaping/bermudagrass-home-lawn-management-calendar/)." },
     ],
   },
@@ -309,7 +309,7 @@ export const BLOG_POSTS = [
     image: '/gallery/best-native-texas-plants-low-maintenance-landscape.jpg',
     keywords: 'native Texas plants Austin, drought tolerant plants Austin, low maintenance landscaping Austin',
     content: [
-      { type: 'p', text: 'If you\u2019re tired of replacing thirsty, fussy plants every year, native Texas species are the answer. They evolved here, they handle our heat, and they look incredible. Here are our top 10 picks for Austin landscapes.' },
+      { type: 'p', text: 'If you\u2019re tired of replacing thirsty, fussy plants every year, native Texas species are the answer. They evolved here, they handle our heat, and they look incredible. Here are our top 10 picks for Austin landscapes. For help designing and planting a native landscape, see our [landscaping services](/services/landscaping).' },
       { type: 'h2', text: '1. Texas Sage (Cenizo)' },
       { type: 'p', text: 'Silvery foliage with purple blooms that explode after summer rain. Almost zero maintenance.' },
       { type: 'h2', text: '2. Mountain Laurel' },
@@ -353,7 +353,7 @@ export const BLOG_POSTS = [
       { type: 'h2', text: 'Zoysia Grass' },
       { type: 'list', items: ['Best drought tolerance of the three', 'Fine-bladed, soft underfoot', 'Slow grower \u2014 less mowing', 'Tolerates light shade', 'Most expensive option upfront'] },
       { type: 'h2', text: 'Our Recommendation' },
-      { type: 'p', text: 'For most Austin yards: **St. Augustine (Raleigh)** is the safe pick. For full-sun yards with kids: **Bermuda**. For homeowners who want premium, low-mow turf and don\u2019t mind paying more: **Zoysia**.' },
+      { type: 'p', text: 'For most Austin yards: **St. Augustine (Raleigh)** is the safe pick. For full-sun yards with kids: **Bermuda**. For homeowners who want premium, low-mow turf and don\u2019t mind paying more: **Zoysia**. See our [sod installation services](/services/sod-installation) to discuss varieties and timing for your yard.' },
     ],
   },
   {
@@ -376,7 +376,7 @@ export const BLOG_POSTS = [
       { type: "list", items: ["Adjust mowing and irrigation as temperatures and rainfall change.", "Continue removing heavy leaf buildup.", "Avoid pushing late growth as warm-season turf approaches dormancy."] },
       { type: "h2", text: "November–December" },
       { type: "list", items: ["Clear leaves and debris when practical.", "Review irrigation settings, local restrictions and freeze-protection guidance.", "Clean tools and plan repairs or soil testing for the next growing season."] },
-      { type: "p", text: "See [Texas A&M AgriLife lawn guidance](https://agrilifeextension.tamu.edu/library/landscaping/bermudagrass-home-lawn-management-calendar/) and our [year-round lawn calendar](/guides/austin-lawn-care-calendar.html) for more information." },
+      { type: "p", text: "See [Texas A&M AgriLife lawn guidance](https://agrilifeextension.tamu.edu/library/landscaping/bermudagrass-home-lawn-management-calendar/) and our [year-round lawn calendar](/guides/austin-lawn-care-calendar.html) for more information. For help with fall mowing and leaf cleanup, see our [lawn mowing services](/services/lawn-mowing/austin)." },
     ],
   },
 
@@ -406,7 +406,7 @@ export const BLOG_POSTS = [
       { type: 'h2', text: 'Questions to Discuss' },
       { type: 'list', items: ['What work and materials are included in the quote?', 'What preparation or cleanup is needed?', 'What schedule or frequency do you prefer?', 'Are there access, parking or other property requirements?'] },
       { type: 'h2', text: 'Request a Custom Quote' },
-      { type: 'p', text: 'Tell Maintain It Bandits LLC your property location, the work needed and your preferred timing. [Request a quote](/contact) or call (512) 518-1558 to discuss the project and availability.' },
+      { type: 'p', text: 'Tell Maintain It Bandits LLC your property location, the work needed and your preferred timing. See our [lawn mowing services](/services/lawn-mowing/austin) or [request a quote](/contact) or call (512) 518-1558 to discuss the project and availability.' },
     ],
   },
   {
@@ -432,7 +432,7 @@ export const BLOG_POSTS = [
       { type: "h2", text: "Use Local Guidance" },
       { type: "p", text: "Treatment timing and product suitability vary. Read the label and consult [Texas A&M AgriLife lawn guidance](https://agrilifeextension.tamu.edu/library/landscaping/bermudagrass-home-lawn-management-calendar/) or a qualified professional. Our [free lawn calendar](/guides/austin-lawn-care-calendar.html) has reminders for the rest of the year." },
       { type: "h2", text: "Discuss Your Spring Project" },
-      { type: "p", text: "Tell Maintain It Bandits LLC about your property, the work you need and your preferred date. Request an estimate at (512) 518-1558." },
+      { type: "p", text: "Tell Maintain It Bandits LLC about your property, the work you need and your preferred date. See our [lawn mowing services](/services/lawn-mowing/austin) or request an estimate at (512) 518-1558." },
     ],
   },
   {
@@ -460,7 +460,7 @@ export const BLOG_POSTS = [
       { type: 'h2', text: 'DIY vs. Professional Pressure Washing' },
       { type: 'list', items: ['Rental washers are often underpowered for concrete \u2014 results disappoint', 'Too much pressure on wrong surfaces causes permanent damage', 'Pros know which nozzle, pressure, and detergent to use on each surface', 'Professional equipment removes stains DIY gear leaves behind'] },
       { type: 'h2', text: 'Book Pressure Washing in Austin Today' },
-      { type: 'p', text: 'Maintain It Bandits LLC offers professional pressure washing throughout Austin, Round Rock, Cedar Park, Bee Cave, Lakeway, and surrounding areas. Call (512) 518-1558 for an estimate and to discuss availability.' },
+      { type: 'p', text: 'Maintain It Bandits LLC offers professional [pressure washing services](/services/pressure-washing) throughout Austin, Round Rock, Cedar Park, Bee Cave, Lakeway, and surrounding areas. Call (512) 518-1558 for an estimate and to discuss availability.' },
     ],
   },
   {
@@ -489,7 +489,7 @@ export const BLOG_POSTS = [
       { type: 'h2', text: 'Mulch vs. Rock: Which Is Better for Austin?' },
       { type: 'p', text: 'Both have a place. Organic mulch (wood) is better for plant health because it breaks down and feeds the soil. Rock and gravel are better for areas where you want permanent, zero-maintenance groundcover. Many Austin homeowners use rock around the perimeter and in high-traffic areas, and organic mulch in planted garden beds.' },
       { type: 'h2', text: 'Professional Mulch Installation in Austin' },
-      { type: 'p', text: 'Maintain It Bandits LLC supplies and installs mulch throughout Austin, Round Rock, Cedar Park, Georgetown, Pflugerville, and surrounding areas. We deliver, spread, and edge your beds for a clean finished look. Get a free mulching estimate at (512) 518-1558.' },
+      { type: 'p', text: 'Maintain It Bandits LLC supplies and installs [mulch](/services/mulching) throughout Austin, Round Rock, Cedar Park, Georgetown, Pflugerville, and surrounding areas. We deliver, spread, and edge your beds for a clean finished look. Get a free mulching estimate at (512) 518-1558.' },
     ],
   },
 
@@ -520,7 +520,7 @@ export const BLOG_POSTS = [
       { type: 'h2', text: 'DIY vs. Hiring a Professional Move-Out Cleaner' },
       { type: 'p', text: 'A professional cleaning quote depends on the property condition and the work requested. Review your lease or move-out checklist, then discuss the scope, timing and any documentation you need before booking. Cleaning alone does not guarantee the return of a deposit.' },
       { type: 'h2', text: 'Book Your Move-Out Cleaning in Austin' },
-      { type: 'p', text: 'Maintain It Bandits LLC provides thorough move-out cleaning services across Austin, Round Rock, Cedar Park, Pflugerville, and surrounding areas. Call (512) 518-1558 to discuss an estimate and availability.' },
+      { type: 'p', text: 'Maintain It Bandits LLC provides thorough [move-out cleaning services](/services/cleaning) across Austin, Round Rock, Cedar Park, Pflugerville, and surrounding areas. Call (512) 518-1558 to discuss an estimate and availability.' },
     ],
   },
   {
@@ -546,7 +546,7 @@ export const BLOG_POSTS = [
       { type: 'h2', text: 'New Construction Homes Need Cleaning Too' },
       { type: 'p', text: 'New builds aren\'t as clean as they look. Construction dust, drywall particles, adhesive residue, and paint overspray settle on every surface. Our post-construction cleaning service removes all of it before you move in, protecting your health and your new finishes.' },
       { type: 'h2', text: 'Move-In Cleaning Service in Austin TX' },
-      { type: 'p', text: 'Maintain It Bandits LLC provides professional move-in cleaning for homes throughout Austin, Round Rock, Cedar Park, Georgetown, Leander, and surrounding areas. Discuss supplies, timing and the work you need when requesting an estimate at (512) 518-1558.' },
+      { type: 'p', text: 'Maintain It Bandits LLC provides professional [move-in cleaning](/services/cleaning) for homes throughout Austin, Round Rock, Cedar Park, Georgetown, Leander, and surrounding areas. Discuss supplies, timing and the work you need when requesting an estimate at (512) 518-1558.' },
     ],
   },
   {
@@ -568,7 +568,7 @@ export const BLOG_POSTS = [
       { type: "h2", text: "Consider the Conditions" },
       { type: "p", text: "Heavy infestations, contaminated insulation, ventilation systems or hard-to-access spaces can require additional precautions or specialized help. Contact your local health department if you have questions, and consult qualified professionals when appropriate." },
       { type: "h2", text: "Discuss a Cleanup Request" },
-      { type: "p", text: "If you have a cleanup request, describe the affected space and its condition. We can discuss the appropriate scope, safety requirements and whether the work is suitable for us. Call (512) 518-1558 to request an estimate." },
+      { type: "p", text: "If you have a cleanup request, describe the affected space and its condition. See our [cleaning services](/services/cleaning) — we can discuss the appropriate scope, safety requirements and whether the work is suitable for us. Call (512) 518-1558 to request an estimate." },
     ],
   },
   {
@@ -596,7 +596,7 @@ export const BLOG_POSTS = [
       { type: 'h2', text: 'How Often Should Austin Homes Get Deep Cleaned?' },
       { type: 'p', text: 'Most Austin homeowners benefit from a deep clean every 3-6 months, with regular maintenance cleanings in between. Homes with pets, kids, or high traffic may need deep cleaning quarterly. First-time clients always start with a deep clean so our team has a clean baseline to maintain going forward.' },
       { type: 'h2', text: 'Book a Deep Clean in Austin TX' },
-      { type: 'p', text: 'Maintain It Bandits LLC offers professional deep cleaning and regular maintenance cleaning throughout Austin, Round Rock, Cedar Park, Leander, and surrounding areas. All supplies included. Call (512) 518-1558 for a free estimate.' },
+      { type: 'p', text: 'Maintain It Bandits LLC offers professional [deep cleaning and regular maintenance cleaning](/services/cleaning) throughout Austin, Round Rock, Cedar Park, Leander, and surrounding areas. All supplies included. Call (512) 518-1558 for a free estimate.' },
     ],
   },
   {
@@ -622,7 +622,7 @@ export const BLOG_POSTS = [
       { type: 'h2', text: 'What to Include in Your Request' },
       { type: 'list', items: ['Property location, size and number of rooms', 'Type of clean and current condition', 'Specific rooms, appliances or other work needed', 'Access, product preferences and desired date'] },
       { type: 'h2', text: 'Request a Cleaning Quote' },
-      { type: 'p', text: 'Share your checklist and property details with Maintain It Bandits LLC to discuss a custom quote and availability. [Request a quote](/contact?service=cleaning) or call (512) 518-1558.' },
+      { type: 'p', text: 'Share your checklist and property details with Maintain It Bandits LLC to discuss a custom quote and availability. See our [cleaning services](/services/cleaning) or [request a quote](/contact?service=cleaning) or call (512) 518-1558.' },
     ],
   },
 ];
