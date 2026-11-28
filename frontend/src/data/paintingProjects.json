@@ -65,5 +65,27 @@
     "fullFrame": true,
     "badge": "Project Photo",
     "description": "A living room view showing completed interior painting work."
+  },
+  {
+    "id": 222,
+    "type": "showcase",
+    "title": "Interior Painting: Open Living Room and Kitchen",
+    "category": "Painting",
+    "image": "/gallery/atlanta-painting-empty-room.jpg",
+    "imageAlt": "Completed interior painting work in an open living room and kitchen with dark wood floors",
+    "fullFrame": true,
+    "badge": "Project Photo",
+    "description": "An open living room and kitchen shown after interior painting work."
+  },
+  {
+    "id": 223,
+    "type": "showcase",
+    "title": "Interior Painting: Kitchen with Painted Island",
+    "category": "Painting",
+    "image": "/gallery/atlanta-painting-kitchen.jpg",
+    "imageAlt": "Completed interior painting work on a kitchen island in dark blue",
+    "fullFrame": true,
+    "badge": "Project Photo",
+    "description": "A kitchen island painted dark blue as part of interior painting work."
   }
 ]
