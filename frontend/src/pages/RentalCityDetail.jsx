@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Check, Clock, MapPin, Phone, ShieldCheck } from 'lucide-react';
 import { COMPANY } from '../mock';
 import { MAKE_READY_CHECKLIST } from '../data/makeReady';
+import { SERVICE_SEO } from '../seo';
+import { BLOG_POSTS } from '../data/blog';
 import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
 
@@ -15,6 +17,21 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
   const quote = `/contact?service=${service.slug}&city=${citySlug}`;
   const title = `${isTurnover ? 'Tenant Turnover' : 'Make Ready'} Services ${cityMeta.name}, TX | Maintain It Bandits`;
   const description = `Rental ${isTurnover ? 'turnover' : 'make-ready'} services in ${cityMeta.fullName} for property managers and landlords. Discuss your checklist, location and desired date.`;
+
+  const seo = SERVICE_SEO[service.slug] || {};
+  // Swap "Austin" for this city in the shared SEO copy, same as ServiceCityDetail.
+  const withCity = (text) => text
+    ? text.replace(/Austin TX/g, `${cityMeta.name} TX`).replace(/Austin/g, cityMeta.name)
+    : text;
+  const faqs = seo.faqs && seo.faqs.length ? seo.faqs : null;
+
+  const RELATED_GUIDES = {
+    'make-ready-services': ['austin-rental-make-ready-checklist-landlords', 'how-much-does-a-make-ready-cost-austin-tx', 'holiday-rental-turnover-austin-december-january'],
+    'tenant-turnover-services': ['tenant-turnover-timeline-austin-tx', 'holiday-rental-turnover-austin-december-january', 'austin-rental-make-ready-checklist-landlords'],
+  };
+  const relatedGuides = (RELATED_GUIDES[service.slug] || [])
+    .map(blogSlug => BLOG_POSTS.find(post => post.slug === blogSlug))
+    .filter(Boolean);
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'Service',
@@ -69,18 +86,52 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
           <p className="text-neutral-500 text-sm mt-5">The items above are examples to discuss, not a fixed package. Work is subject to the agreed scope.</p>
         </div>
       </section>
+      {/* SEO LONG-FORM CONTENT */}
+      {seo.longContent && (
+        <section className="py-16 bg-[#080808]">
+          <div className="max-w-4xl mx-auto px-5 lg:px-8 space-y-12">
+            {seo.longContent.map((block, i) => (
+              <article key={i} className="prose-invert">
+                <h2 className="font-serif text-3xl md:text-4xl text-white">{withCity(block.heading)}</h2>
+                <p className="text-neutral-300 mt-4 leading-relaxed text-lg">{withCity(block.body)}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
       <section className="py-16 bg-[#080808] border-y border-[#161616]">
         <div className="max-w-4xl mx-auto px-5 lg:px-8">
           <h2 className="font-serif text-3xl md:text-4xl text-white">Questions about a {cityMeta.name} make-ready?</h2>
           <div className="space-y-3 mt-8">
-            {[
+            {(faqs || [
               { q: 'What information should I send?', a: 'Share the property location, type, number of units, work needed and your desired completion date. Your own checklist is welcome.' },
               { q: 'How much will it cost?', a: 'Pricing depends on the location, condition and requested scope. Contact us to discuss a custom quote.' },
               { q: 'How soon can you start?', a: 'Tell us your desired dates. We respond within 24 hours; the work schedule depends on scope and availability.' },
-            ].map(f => <details key={f.q} className="bg-[#0f0f0f] border border-[#222] rounded-2xl p-6 group"><summary className="text-white font-semibold cursor-pointer flex justify-between gap-4 list-none">{f.q}<span className="text-green-400 text-xl group-open:rotate-45">+</span></summary><p className="text-neutral-400 mt-4 leading-relaxed">{f.a}</p></details>)}
+            ]).map(f => <details key={f.q} className="bg-[#0f0f0f] border border-[#222] rounded-2xl p-6 group"><summary className="text-white font-semibold cursor-pointer flex justify-between gap-4 list-none">{withCity(f.q)}<span className="text-green-400 text-xl group-open:rotate-45">+</span></summary><p className="text-neutral-400 mt-4 leading-relaxed">{withCity(f.a)}</p></details>)}
           </div>
         </div>
       </section>
+      {/* RELATED GUIDES */}
+      {relatedGuides.length > 0 && (
+        <section className="py-16 bg-[#080808]">
+          <div className="max-w-6xl mx-auto px-5 lg:px-8">
+            <h2 className="font-serif text-3xl md:text-4xl text-white text-center">Guides for {cityMeta.name} Landlords</h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-10">
+              {relatedGuides.map(post => (
+                <Link to={`/blog/${post.slug}`} key={post.slug} className="bg-[#0f0f0f] border border-[#222] rounded-2xl overflow-hidden group hover:border-green-500/30 transition-colors">
+                  <div className="aspect-[16/10] overflow-hidden">
+                    <img src={post.image} alt={post.imageAlt || post.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
+                  </div>
+                  <div className="p-5">
+                    <h3 className="text-white font-semibold group-hover:text-green-400 transition-colors">{post.title}</h3>
+                    <span className="mt-3 inline-flex items-center gap-2 text-green-400 text-sm">Read Guide <ArrowRight size={14}/></span>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
       <section className="py-20">
         <div className="max-w-4xl mx-auto px-5 lg:px-8 text-center">
           <h2 className="font-serif text-3xl md:text-4xl text-white">Ready to discuss your rental?</h2>
