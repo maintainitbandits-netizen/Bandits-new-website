@@ -32,7 +32,10 @@ const About = () => (
           About Maintain It Bandits
         </h1>
         <p className="text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed">
-          We are not a franchise. We are not a call center. We are a family that has been doing this work for three generations and we treat your property like our own.
+          We are not a franchise. We are not a call center. We are a family that has been doing this work for three generations and we treat your property like our own. We are fully licensed and insured, and every estimate is free.
+        </p>
+        <p className="text-gray-400 mt-4">
+          Open {COMPANY.hours}. Call {COMPANY.phone} to request an estimate.
         </p>
       </div>
     </section>
