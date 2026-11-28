@@ -128,7 +128,7 @@ export const SERVICE_SEO = {
       },
       {
         heading: 'Service Areas for Lawn Mowing',
-        body: 'We provide weekly and bi-weekly lawn mowing throughout the Austin metro area, including Austin ({CITY_ZIPS}), {OTHER_CITIES}, and nearby communities.',
+        body: 'We provide weekly and bi-weekly lawn mowing throughout the Austin metro area, including Austin ({CITY_ZIPS}), {OTHER_CITIES}, and nearby communities, generally within about 50 miles of Austin.',
       },
     ],
     faqs: [
