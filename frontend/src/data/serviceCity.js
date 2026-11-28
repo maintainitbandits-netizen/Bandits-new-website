@@ -23,3 +23,12 @@ export const serviceCityIntro = (service, city) => {
   const details = SERVICE_CITY_REQUEST_DETAILS[service.slug] || 'Tell us about your property and the work you have in mind.';
   return `Looking for ${service.title.toLowerCase()} in ${city.fullName}? ${details} We can discuss the work, a quote, and availability.`;
 };
+
+// City-specific notes that render on one service x city page only.
+// Keyed by `${serviceSlug}/${citySlug}` — e.g. 'lawn-mowing/austin'.
+export const SERVICE_CITY_NOTES = {
+  'lawn-mowing/austin': {
+    heading: 'Mowing Austin Lawns, Season by Season',
+    body: 'Mowing in Austin is about more than a weekly cut \u2014 it is about matching the cut to the grass and the season. Bermuda, St. Augustine, and Zoysia each grow differently through the Central Texas heat, so most Austin lawns do best on a weekly schedule from April through September and shift to bi-weekly in the cooler months. Every visit includes precise edging along walkways, trimming around obstacles, and blowing hard surfaces clean, and we typically mulch clippings back into the lawn to return nutrients to the soil.',
+  },
+};
