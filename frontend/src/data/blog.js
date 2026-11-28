@@ -199,8 +199,8 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '4 min read',
     category: 'Make Ready & Turnovers',
-    image: '/gallery/service-cleaning.jpg',
-    imageAlt: 'Empty open-plan living room and kitchen with gleaming wood floors',
+    image: '/gallery/atlanta-cleaning-bedroom.jpg',
+    imageAlt: 'Empty clean bedroom with vacuumed carpet after a make-ready clean',
     keywords: 'make ready cost Austin, how much does a make ready cost, turnover cost Austin TX, make ready pricing, rental turnover cost Austin',
     content: [
       { type: 'p', text: 'There is no single price for a rental make-ready. An apartment needing a light clean and a house needing haul-off, repairs and exterior work present different scopes. A quote should reflect the property and the work requested.' },
@@ -480,7 +480,8 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '7 min read',
     category: 'Landscaping',
-    image: '/gallery/flower-bed-planting.jpg',
+    image: '/gallery/atlanta-mulch-shrubs.jpg',
+    imageAlt: 'Fresh black mulch bed with burgundy shrubs and stone edging',
     imageAlt: 'A planted flower bed with dark mulch and a stone border',
     keywords: 'mulching Austin TX, best mulch for Texas, how much mulch Austin, mulch installation Cedar Park Round Rock',
     content: [
