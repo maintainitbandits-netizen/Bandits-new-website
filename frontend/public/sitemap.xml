@@ -4,6 +4,7 @@
   <!-- HOMEPAGE -->
   <url>
     <loc>https://www.maintainitbandits.com/</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -11,51 +12,97 @@
   <!-- MAIN PAGES -->
   <url>
     <loc>https://www.maintainitbandits.com/services</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/service-areas</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/about</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/contact</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/blog</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/gallery</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/pricing</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/reviews</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/faq</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/bundles</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.maintainitbandits.com/bundles/healthy-lawn</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.maintainitbandits.com/bundles/complete-yard</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.maintainitbandits.com/bundles/full-yard-makeover</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.maintainitbandits.com/bundles/property-refresh</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.maintainitbandits.com/bundles/spring-starter</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.maintainitbandits.com/bundles/rapid-turnover</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -63,6 +110,7 @@
   <!-- FREE RESOURCE -->
   <url>
     <loc>https://www.maintainitbandits.com/guides/austin-lawn-care-calendar.html</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -70,81 +118,97 @@
   <!-- SERVICE PAGES -->
   <url>
     <loc>https://www.maintainitbandits.com/services/interior-painting</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/services/exterior-painting</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/services/lawn-mowing</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/services/landscaping</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/services/fertilization</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/services/sod-installation</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/services/property-maintenance</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/services/cleaning</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/services/mulching</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/services/shrub-trimming</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/services/flower-bed-planting</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/services/seasonal-cleanup</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/services/yard-work</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/services/mulch-rock-installation</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/services/junk-haul-off</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/services/pressure-washing</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -152,212 +216,298 @@
   <!-- SERVICE AREA PAGES -->
   <url>
     <loc>https://www.maintainitbandits.com/service-areas/austin</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/service-areas/round-rock</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/service-areas/cedar-park</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/service-areas/georgetown</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/service-areas/pflugerville</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/service-areas/leander</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/service-areas/bee-cave</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/service-areas/west-lake-hills</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/service-areas/lakeway</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/service-areas/dripping-springs</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/service-areas/hutto</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/service-areas/taylor</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <!-- SERVICE x CITY PAGES — AUSTIN -->
-  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/austin</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/landscaping/austin</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/fertilization/austin</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/sod-installation/austin</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/property-maintenance/austin</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/cleaning/austin</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/mulching/austin</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/shrub-trimming/austin</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/flower-bed-planting/austin</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/seasonal-cleanup/austin</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/yard-work/austin</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/mulch-rock-installation/austin</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/austin</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/austin</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/austin</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/landscaping/austin</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/fertilization/austin</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/sod-installation/austin</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/property-maintenance/austin</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/cleaning/austin</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulching/austin</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/shrub-trimming/austin</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/flower-bed-planting/austin</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/seasonal-cleanup/austin</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/yard-work/austin</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulch-rock-installation/austin</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/austin</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/austin</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 
   <!-- SERVICE x CITY PAGES — ROUND ROCK -->
-  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/round-rock</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/landscaping/round-rock</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/fertilization/round-rock</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/sod-installation/round-rock</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/property-maintenance/round-rock</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/cleaning/round-rock</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/mulching/round-rock</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/shrub-trimming/round-rock</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/flower-bed-planting/round-rock</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/seasonal-cleanup/round-rock</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/yard-work/round-rock</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/mulch-rock-installation/round-rock</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/round-rock</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/round-rock</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/round-rock</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/landscaping/round-rock</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/fertilization/round-rock</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/sod-installation/round-rock</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/property-maintenance/round-rock</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/cleaning/round-rock</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulching/round-rock</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/shrub-trimming/round-rock</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/flower-bed-planting/round-rock</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/seasonal-cleanup/round-rock</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/yard-work/round-rock</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulch-rock-installation/round-rock</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/round-rock</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/round-rock</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 
   <!-- SERVICE x CITY PAGES — CEDAR PARK -->
-  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/cedar-park</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/landscaping/cedar-park</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/fertilization/cedar-park</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/sod-installation/cedar-park</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/property-maintenance/cedar-park</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/cleaning/cedar-park</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/mulching/cedar-park</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/shrub-trimming/cedar-park</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/flower-bed-planting/cedar-park</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/seasonal-cleanup/cedar-park</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/yard-work/cedar-park</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/mulch-rock-installation/cedar-park</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/cedar-park</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/cedar-park</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/cedar-park</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/landscaping/cedar-park</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/fertilization/cedar-park</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/sod-installation/cedar-park</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/property-maintenance/cedar-park</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/cleaning/cedar-park</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulching/cedar-park</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/shrub-trimming/cedar-park</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/flower-bed-planting/cedar-park</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/seasonal-cleanup/cedar-park</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/yard-work/cedar-park</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulch-rock-installation/cedar-park</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/cedar-park</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/cedar-park</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <!-- SERVICE x CITY PAGES — GEORGETOWN -->
-  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/georgetown</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/landscaping/georgetown</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/fertilization/georgetown</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/sod-installation/georgetown</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/property-maintenance/georgetown</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/cleaning/georgetown</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/mulching/georgetown</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/shrub-trimming/georgetown</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/georgetown</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/georgetown</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/georgetown</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/landscaping/georgetown</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/fertilization/georgetown</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/sod-installation/georgetown</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/property-maintenance/georgetown</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/cleaning/georgetown</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulching/georgetown</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/shrub-trimming/georgetown</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/georgetown</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/georgetown</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/flower-bed-planting/georgetown</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/seasonal-cleanup/georgetown</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/yard-work/georgetown</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulch-rock-installation/georgetown</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <!-- SERVICE x CITY PAGES — PFLUGERVILLE -->
-  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/pflugerville</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/landscaping/pflugerville</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/fertilization/pflugerville</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/sod-installation/pflugerville</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/cleaning/pflugerville</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/mulching/pflugerville</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/pflugerville</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/pflugerville</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/pflugerville</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/landscaping/pflugerville</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/fertilization/pflugerville</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/sod-installation/pflugerville</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/cleaning/pflugerville</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulching/pflugerville</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/pflugerville</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/pflugerville</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/property-maintenance/pflugerville</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/shrub-trimming/pflugerville</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/flower-bed-planting/pflugerville</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/seasonal-cleanup/pflugerville</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/yard-work/pflugerville</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulch-rock-installation/pflugerville</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <!-- SERVICE x CITY PAGES — LEANDER -->
-  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/leander</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/landscaping/leander</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/fertilization/leander</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/sod-installation/leander</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/cleaning/leander</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/mulching/leander</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/leander</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/leander</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/leander</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/landscaping/leander</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/fertilization/leander</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/sod-installation/leander</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/cleaning/leander</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulching/leander</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/leander</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/leander</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/property-maintenance/leander</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/shrub-trimming/leander</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/flower-bed-planting/leander</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/seasonal-cleanup/leander</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/yard-work/leander</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulch-rock-installation/leander</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <!-- SERVICE x CITY PAGES — BEE CAVE -->
-  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/bee-cave</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/landscaping/bee-cave</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/sod-installation/bee-cave</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/mulching/bee-cave</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/bee-cave</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/bee-cave</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/landscaping/bee-cave</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/sod-installation/bee-cave</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulching/bee-cave</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/bee-cave</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/fertilization/bee-cave</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/property-maintenance/bee-cave</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/cleaning/bee-cave</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/shrub-trimming/bee-cave</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/flower-bed-planting/bee-cave</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/seasonal-cleanup/bee-cave</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/yard-work/bee-cave</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulch-rock-installation/bee-cave</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/bee-cave</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <!-- SERVICE x CITY PAGES — WEST LAKE HILLS -->
-  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/west-lake-hills</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/landscaping/west-lake-hills</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/property-maintenance/west-lake-hills</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/west-lake-hills</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/west-lake-hills</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/landscaping/west-lake-hills</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/property-maintenance/west-lake-hills</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/west-lake-hills</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/fertilization/west-lake-hills</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/sod-installation/west-lake-hills</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/cleaning/west-lake-hills</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulching/west-lake-hills</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/shrub-trimming/west-lake-hills</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/flower-bed-planting/west-lake-hills</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/seasonal-cleanup/west-lake-hills</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/yard-work/west-lake-hills</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulch-rock-installation/west-lake-hills</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/west-lake-hills</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <!-- SERVICE x CITY PAGES — LAKEWAY -->
-  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/lakeway</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/landscaping/lakeway</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/sod-installation/lakeway</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/lakeway</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/lakeway</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/landscaping/lakeway</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/sod-installation/lakeway</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/lakeway</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/fertilization/lakeway</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/property-maintenance/lakeway</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/cleaning/lakeway</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulching/lakeway</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/shrub-trimming/lakeway</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/flower-bed-planting/lakeway</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/seasonal-cleanup/lakeway</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/yard-work/lakeway</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulch-rock-installation/lakeway</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/lakeway</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <!-- SERVICE x CITY PAGES — DRIPPING SPRINGS -->
-  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/dripping-springs</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/landscaping/dripping-springs</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/mulching/dripping-springs</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/dripping-springs</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/dripping-springs</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/landscaping/dripping-springs</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulching/dripping-springs</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/dripping-springs</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/fertilization/dripping-springs</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/sod-installation/dripping-springs</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/property-maintenance/dripping-springs</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/cleaning/dripping-springs</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/shrub-trimming/dripping-springs</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/flower-bed-planting/dripping-springs</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/seasonal-cleanup/dripping-springs</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/yard-work/dripping-springs</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulch-rock-installation/dripping-springs</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/dripping-springs</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <!-- SERVICE x CITY PAGES — HUTTO -->
-  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/hutto</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/landscaping/hutto</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/sod-installation/hutto</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/hutto</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/hutto</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/hutto</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/landscaping/hutto</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/sod-installation/hutto</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/hutto</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/hutto</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/fertilization/hutto</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/property-maintenance/hutto</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/cleaning/hutto</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulching/hutto</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/shrub-trimming/hutto</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/flower-bed-planting/hutto</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/seasonal-cleanup/hutto</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/yard-work/hutto</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulch-rock-installation/hutto</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <!-- SERVICE x CITY PAGES — TAYLOR -->
-  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/taylor</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/landscaping/taylor</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/sod-installation/taylor</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/taylor</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/taylor</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/lawn-mowing/taylor</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/landscaping/taylor</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/sod-installation/taylor</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/pressure-washing/taylor</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/junk-haul-off/taylor</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/fertilization/taylor</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/property-maintenance/taylor</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/cleaning/taylor</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulching/taylor</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/shrub-trimming/taylor</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/flower-bed-planting/taylor</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/seasonal-cleanup/taylor</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/yard-work/taylor</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/mulch-rock-installation/taylor</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <!-- BLOG POSTS -->
-  <url><loc>https://www.maintainitbandits.com/blog/room-cleanup-before-after-make-ready-guide</loc><changefreq>yearly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/when-to-plant-st-augustine-grass-austin</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/austin-lawn-watering-schedule-monthly-guide</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/best-native-texas-plants-low-maintenance-landscape</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/bermuda-vs-st-augustine-vs-zoysia-austin</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/fall-lawn-care-checklist-central-texas</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/how-much-does-lawn-care-cost-austin-tx</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/spring-lawn-care-guide-austin-texas</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/pressure-washing-austin-tx-what-to-know</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/mulching-guide-austin-texas-when-how-much</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/move-out-cleaning-checklist-austin-tx</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/move-in-cleaning-service-austin-tx</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/rodent-feces-cleanup-austin-tx-what-to-know</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/deep-cleaning-vs-regular-cleaning-austin-tx</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/how-much-does-house-cleaning-cost-austin-tx</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/fall-cleanup-austin-rental-properties</loc><changefreq>yearly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/austin-rental-make-ready-checklist-landlords</loc><changefreq>yearly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/how-much-does-a-make-ready-cost-austin-tx</loc><changefreq>yearly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/tenant-turnover-timeline-austin-tx</loc><changefreq>yearly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/winter-lawn-care-austin-texas-dormant-grass</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/christmas-light-installation-austin-tx-guide</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/holiday-rental-turnover-austin-december-january</loc><changefreq>yearly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/blog/curb-appeal-before-listing-austin-tx</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/room-cleanup-before-after-make-ready-guide</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/when-to-plant-st-augustine-grass-austin</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/austin-lawn-watering-schedule-monthly-guide</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/best-native-texas-plants-low-maintenance-landscape</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/bermuda-vs-st-augustine-vs-zoysia-austin</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/fall-lawn-care-checklist-central-texas</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/how-much-does-lawn-care-cost-austin-tx</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/spring-lawn-care-guide-austin-texas</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/pressure-washing-austin-tx-what-to-know</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/mulching-guide-austin-texas-when-how-much</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/move-out-cleaning-checklist-austin-tx</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/move-in-cleaning-service-austin-tx</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/rodent-feces-cleanup-austin-tx-what-to-know</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/deep-cleaning-vs-regular-cleaning-austin-tx</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/how-much-does-house-cleaning-cost-austin-tx</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/fall-cleanup-austin-rental-properties</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/austin-rental-make-ready-checklist-landlords</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/how-much-does-a-make-ready-cost-austin-tx</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/tenant-turnover-timeline-austin-tx</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/winter-lawn-care-austin-texas-dormant-grass</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/christmas-light-installation-austin-tx-guide</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/holiday-rental-turnover-austin-december-january</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/blog/curb-appeal-before-listing-austin-tx</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
 
   <!-- MAKE READY & TURNOVER HUB -->
   <url>
     <loc>https://www.maintainitbandits.com/make-ready-turnovers</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -365,66 +515,68 @@
   <!-- MAKE READY & TURNOVER SERVICE PAGES -->
   <url>
     <loc>https://www.maintainitbandits.com/services/make-ready-services</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.maintainitbandits.com/services/tenant-turnover-services</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <!-- MAKE READY x CITY PAGES -->
-  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/austin</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/round-rock</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/cedar-park</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/georgetown</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/pflugerville</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/leander</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/bee-cave</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/west-lake-hills</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/lakeway</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/dripping-springs</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/hutto</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/taylor</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/austin</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/round-rock</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/cedar-park</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/georgetown</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/pflugerville</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/leander</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/bee-cave</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/west-lake-hills</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/lakeway</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/dripping-springs</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/hutto</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/make-ready-services/taylor</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <!-- TENANT TURNOVER x CITY PAGES -->
-  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/austin</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/round-rock</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/cedar-park</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/georgetown</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/pflugerville</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/leander</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/bee-cave</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/west-lake-hills</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/lakeway</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/dripping-springs</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/hutto</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/taylor</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/austin</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/round-rock</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/cedar-park</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/georgetown</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/pflugerville</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/leander</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/bee-cave</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/west-lake-hills</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/lakeway</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/dripping-springs</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/hutto</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/tenant-turnover-services/taylor</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <!-- PAINTING SERVICE x CITY PAGES -->
-  <url><loc>https://www.maintainitbandits.com/services/interior-painting/austin</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/austin</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/interior-painting/hutto</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/hutto</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/interior-painting/taylor</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/taylor</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/interior-painting/round-rock</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/round-rock</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/interior-painting/pflugerville</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/pflugerville</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/interior-painting/cedar-park</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/cedar-park</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/interior-painting/georgetown</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/georgetown</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/interior-painting/leander</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/leander</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/interior-painting/bee-cave</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/bee-cave</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/interior-painting/west-lake-hills</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/west-lake-hills</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/interior-painting/lakeway</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/lakeway</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/interior-painting/dripping-springs</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/dripping-springs</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/interior-painting/austin</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/austin</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/interior-painting/hutto</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/hutto</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/interior-painting/taylor</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/taylor</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/interior-painting/round-rock</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/round-rock</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/interior-painting/pflugerville</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/pflugerville</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/interior-painting/cedar-park</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/cedar-park</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/interior-painting/georgetown</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/georgetown</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/interior-painting/leander</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/leander</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/interior-painting/bee-cave</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/bee-cave</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/interior-painting/west-lake-hills</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/west-lake-hills</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/interior-painting/lakeway</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/lakeway</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/interior-painting/dripping-springs</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.maintainitbandits.com/services/exterior-painting/dripping-springs</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
