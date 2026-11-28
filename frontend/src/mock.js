@@ -42,7 +42,7 @@ export const SERVICES = [
     slug: 'lawn-mowing',
     title: 'Lawn Mowing & Maintenance',
     short: 'Weekly & bi-weekly lawn mowing, edging, blowing, and trimming to keep your Austin TX property looking pristine year-round.',
-    image: '/gallery/longwood-lawn-mow-2.jpg',
+    image: '/gallery/mower-action.jpg',
     description: 'Our lawn mowing and maintenance services are designed to keep your property looking its best year-round. We use professional-grade equipment and proven techniques to deliver a clean, even cut every time. Our team pays attention to the details - from precise edging along walkways to careful trimming around obstacles.',
     included: [
       'Weekly or bi-weekly mowing schedules',
@@ -86,7 +86,7 @@ export const SERVICES = [
     slug: 'fertilization',
     title: 'Fertilization & Weed Control',
     short: 'Discuss seasonal lawn fertilization and weed control for your Austin property.',
-    image: '/gallery/longwood-lawn-mow-3.jpg',
+    image: '/gallery/fresh-mow-stripes-after.jpg',
     description: 'Lawn nutrition and weed management depend on grass type, growing conditions and the products used. Share your lawn concerns so we can discuss the work and a quote.',
     included: [
       'Custom fertilization programs',
@@ -131,7 +131,7 @@ export const SERVICES = [
     slug: 'property-maintenance',
     title: 'Property Maintenance',
     short: 'Comprehensive residential and commercial property maintenance for Austin TX \u2014 keeping your entire property in top shape.',
-    image: '/gallery/lush-lawn-after.jpg',
+    image: '/gallery/side-yard-landscaping.jpg',
     description: 'From residential homes to commercial properties, we provide comprehensive maintenance services that keep every part of your property looking great and functioning properly.',
     included: [
       'Residential maintenance',
@@ -153,7 +153,7 @@ export const SERVICES = [
     slug: 'cleaning',
     title: 'Cleaning Services',
     short: 'Discuss move-in, move-out and specialty cleanup for your Austin-area property.',
-    image: '/gallery/orlando-house-cleaning-1.jpg',
+    image: '/gallery/service-cleaning.jpg',
     description: 'Our professional cleaning services are perfect for move-in/move-out situations and specialty cleanups. We handle the dirty work so you can focus on what matters.',
     included: [
       'Move-in cleaning',
@@ -185,7 +185,7 @@ export const SERVICES = [
     slug: 'make-ready-services',
     title: 'Rental Make Ready Services',
     short: 'Make-ready work for Austin-area landlords and property managers, with a scope tailored to the rental.',
-    image: '/gallery/miami-house-cleaning-1.jpg',
+    image: '/gallery/service-make-ready.jpg',
     description: 'Preparing a rental for its next tenant? Maintain It Bandits LLC works with landlords and property managers on make-ready projects in Austin and nearby communities. Tell us about the property, your checklist and the date you have in mind.',
     included: [
       'Move-out cleaning and appliance cleaning',
@@ -296,7 +296,7 @@ export const SERVICES = [
     slug: 'seasonal-cleanup',
     title: 'Seasonal Yard Cleanups',
     short: 'Spring and fall yard cleanup services in Austin TX. We clear leaves, debris, dead growth, and overgrowth so your property looks great every season.',
-    image: '/gallery/lush-lawn-after.jpg',
+    image: '/gallery/mulch-before.jpg',
     description: 'Austin yards need attention at the start and end of every growing season. Our seasonal cleanup crews clear out the buildup of leaves, dead plant material, winter debris, and overgrown areas, leaving your property fresh, clean, and ready for the season ahead.',
     included: [
       'Leaf removal and bagging',
@@ -420,8 +420,7 @@ export const SERVICE_AREAS = [
   { slug: 'taylor', name: 'Taylor TX' },
 ];
 
-export const HERO_IMAGE = '/gallery/longwood-lawn-mow-2.jpg';
-export const AUSTIN_SKYLINE = 'https://images.unsplash.com/photo-1666969565832-b55bf42a900d?w=1200&q=80';
+export const HERO_IMAGE = '/gallery/house-exterior-fresh-mulch-beds.jpg';
 export const TEAM_IMAGE = '/gallery/longwood-lawn-mow-1.jpg';
 
 export const WHY_CHOOSE = [
