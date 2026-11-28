@@ -255,7 +255,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '6 min read',
     category: 'Lawn Care',
-    image: 'https://images.unsplash.com/photo-1533460004989-cef01064af7e?w=1600&q=80',
+    image: '/gallery/when-to-plant-st-augustine-grass-austin.jpg',
     keywords: 'St Augustine grass Austin, when to plant St Augustine Texas, Austin lawn grass installation',
     content: [
       { type: 'p', text: 'St. Augustine is the most common grass in Austin lawns \u2014 and for good reason. It\u2019s shade-tolerant, dense, and gives you that classic Southern lawn look. But if you plant it at the wrong time of year, you can lose a whole pallet of sod overnight.' },
@@ -281,7 +281,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: "4 min read",
     category: 'Lawn Care',
-    image: 'https://images.unsplash.com/photo-1458245201577-fc8a130b8829?w=1600&q=80',
+    image: '/gallery/austin-lawn-watering-schedule-monthly-guide.jpg',
     keywords: 'Austin lawn watering schedule, when to water lawn Austin TX, Austin watering restrictions',
     content: [
       { type: "p", text: "A healthy lawn does not need a fixed watering schedule all year. Grass type, weather, rainfall, soil, irrigation method and local restrictions all affect what is appropriate." },
@@ -306,7 +306,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '8 min read',
     category: 'Landscaping',
-    image: 'https://images.unsplash.com/photo-1738193830098-2d92352a1856?w=1600&q=80',
+    image: '/gallery/best-native-texas-plants-low-maintenance-landscape.jpg',
     keywords: 'native Texas plants Austin, drought tolerant plants Austin, low maintenance landscaping Austin',
     content: [
       { type: 'p', text: 'If you\u2019re tired of replacing thirsty, fussy plants every year, native Texas species are the answer. They evolved here, they handle our heat, and they look incredible. Here are our top 10 picks for Austin landscapes.' },
@@ -342,7 +342,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '6 min read',
     category: 'Lawn Care',
-    image: 'https://images.unsplash.com/photo-1734079692079-aae7e24a7035?w=1600&q=80',
+    image: '/gallery/bermuda-vs-st-augustine-vs-zoysia-austin.jpg',
     keywords: 'best grass Austin TX, Bermuda vs St Augustine, Zoysia grass Austin, sod variety Austin',
     content: [
       { type: 'p', text: 'When customers ask us \u201cwhich grass should I install?\u201d the answer always depends on three things: how much sun the yard gets, how much foot traffic, and how much maintenance you\u2019re willing to do.' },
@@ -366,7 +366,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: "3 min read",
     category: 'Seasonal',
-    image: 'https://images.pexels.com/photos/28463539/pexels-photo-28463539.jpeg?w=1600&q=80',
+    image: '/gallery/fall-lawn-care-checklist-central-texas.jpg',
     keywords: 'fall lawn care Austin, autumn lawn checklist Texas, winterize lawn Austin',
     content: [
       { type: "p", text: "Fall is a good time to adjust lawn care as warm-season grass slows down. Your grass, weather, local watering rules and site conditions determine the right timing." },
@@ -419,7 +419,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: "4 min read",
     category: 'Seasonal',
-    image: 'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1600&q=80',
+    image: '/gallery/spring-lawn-care-guide-austin-texas.jpg',
     keywords: 'spring lawn care Austin TX, spring lawn treatment Austin, Austin lawn care March April',
     content: [
       { type: "p", text: "Spring lawn care should follow the weather and your grass, not a single date. The suggestions below are a starting point for Central Texas warm-season lawns." },
@@ -505,7 +505,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '7 min read',
     category: 'Cleaning',
-    image: 'https://images.pexels.com/photos/6197116/pexels-photo-6197116.jpeg?w=1600&q=80',
+    image: '/gallery/move-out-cleaning-checklist-austin-tx.jpg',
     keywords: 'move out cleaning Austin TX, move out cleaning checklist Texas, security deposit cleaning Austin',
     content: [
       { type: 'p', text: 'When moving out, review your lease or handover requirements and the condition of the property. This room-by-room list offers areas to consider; discuss the work you need before booking a cleaning.' },
@@ -533,7 +533,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '6 min read',
     category: 'Cleaning',
-    image: 'https://images.pexels.com/photos/4107120/pexels-photo-4107120.jpeg?w=1600&q=80',
+    image: '/gallery/move-in-cleaning-service-austin-tx.jpg',
     keywords: 'move in cleaning Austin TX, professional move in clean Austin, new home cleaning service Austin',
     content: [
       { type: 'p', text: 'You\'ve closed on your new home in Austin. The previous owners have moved out, and the house looks decent. But decent isn\'t the same as clean. Before your furniture goes in and boxes get unpacked, a professional move-in cleaning ensures your new home is truly fresh, sanitized, and yours.' },
@@ -559,7 +559,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: "3 min read",
     category: 'Cleaning',
-    image: 'https://images.pexels.com/photos/6195276/pexels-photo-6195276.jpeg?w=1600&q=80',
+    image: '/gallery/rodent-feces-cleanup-austin-tx-what-to-know.jpg',
     keywords: 'rodent feces cleanup Austin TX, mouse droppings cleanup Austin, rat cleanup service Texas, rodent sanitation Austin',
     content: [
       { type: "p", text: "Rodent droppings, urine and nesting materials can carry health risks. Avoid disturbing affected areas and review current public-health guidance before deciding how to proceed." },
@@ -581,7 +581,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '5 min read',
     category: 'Cleaning',
-    image: 'https://images.pexels.com/photos/4108715/pexels-photo-4108715.jpeg?w=1600&q=80',
+    image: '/gallery/deep-cleaning-vs-regular-cleaning-austin-tx.jpg',
     keywords: 'deep cleaning Austin TX, house deep clean service Austin, regular vs deep cleaning Texas',
     content: [
       { type: 'p', text: 'One of the most common questions we get from Austin homeowners is: "Do I need a deep clean or a regular clean?" The answer depends on how long it\'s been since the last thorough cleaning and what you\'re trying to accomplish. Here\'s how to tell the difference.' },
@@ -609,7 +609,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '3 min read',
     category: 'Cleaning',
-    image: 'https://images.pexels.com/photos/6197116/pexels-photo-6197116.jpeg?w=1600&q=80',
+    image: '/gallery/move-out-cleaning-checklist-austin-tx.jpg',
     keywords: 'house cleaning cost Austin TX, move out cleaning quote Austin, deep cleaning quote Austin',
     content: [
       { type: 'p', text: 'Cleaning quotes depend on the property, its condition and the work requested. Share your priorities and the details of the space rather than relying on a fixed price by bedroom count.' },
