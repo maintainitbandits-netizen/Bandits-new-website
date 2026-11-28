@@ -385,7 +385,7 @@ export const SERVICES = [
     slug: 'pressure-washing',
     title: 'Pressure Washing',
     short: 'Discuss pressure washing for driveways, patios, fences and siding in the Austin area.',
-    image: 'https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=1200&q=80',
+    image: '/gallery/pressure-washing-austin-tx-what-to-know.jpg',
     description: 'Tell us which outdoor surfaces need cleaning, such as driveways, patios, walkways, fences or siding. We can discuss the material, condition and requested work before quoting.',
     included: [
       'Concrete driveways and walkways',

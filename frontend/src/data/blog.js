@@ -445,7 +445,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '6 min read',
     category: 'Home Services',
-    image: 'https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=1600&q=80',
+    image: '/gallery/pressure-washing-austin-tx-what-to-know.jpg',
     keywords: 'pressure washing Austin TX, power washing Austin, driveway cleaning Austin TX, soft wash Austin',
     content: [
       { type: 'p', text: 'Austin\u2019s heat and humidity are great for growing lawns \u2014 and also for growing algae, mold, and mildew on your driveway, patio, and siding. Pressure washing is one of the quickest ways to restore your home\u2019s appearance, but not all pressure washing is equal. Here\u2019s what to look for.' },
