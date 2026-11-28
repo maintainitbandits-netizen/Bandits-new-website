@@ -3,7 +3,7 @@ import { Link, useParams, Navigate } from 'react-router-dom';
 import { ArrowRight, Phone, Check } from 'lucide-react';
 import { SERVICES, COMPANY } from '../mock';
 import { SERVICE_AREAS_DETAIL, SERVICE_SEO } from '../seo';
-import { serviceCityIntro } from '../data/serviceCity';
+import { serviceCityIntro, SERVICE_CITY_NOTES } from '../data/serviceCity';
 import { BUSINESS_SCHEMA_ID } from '../config/site';
 import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
@@ -21,8 +21,14 @@ const ServiceCityDetail = () => {
   }
 
   const seo = SERVICE_SEO[slug] || {};
-  const title = `${svc.title} in ${cityMeta.fullName} | ${COMPANY.name}`;
-  const description = `Explore ${svc.title.toLowerCase()} in ${cityMeta.fullName}. Fully licensed and insured. Request an estimate and confirm availability for your property.`;
+  const cityNote = SERVICE_CITY_NOTES[`${slug}/${city}`];
+  // Use the written SEO title/description for this service, with the city
+  // name swapped in; fall back to the templated versions when absent.
+  const withCity = (text) => text
+    ? text.replace(/Austin TX/g, `${cityMeta.name} TX`).replace(/Austin/g, cityMeta.name)
+    : text;
+  const title = withCity(seo.metaTitle) || `${svc.title} in ${cityMeta.fullName} | ${COMPANY.name}`;
+  const description = withCity(seo.metaDesc) || `Explore ${svc.title.toLowerCase()} in ${cityMeta.fullName}. Fully licensed and insured. Request an estimate and confirm availability for your property.`;
   const quoteLink = `/contact?service=${slug}&city=${city}`;
 
   const schema = {
@@ -78,6 +84,12 @@ const ServiceCityDetail = () => {
         <div className="max-w-5xl mx-auto px-5 lg:px-8">
           <h2 className="font-serif text-3xl md:text-4xl text-white">{svc.title} — Done Right for {cityMeta.name}</h2>
           <p className="text-neutral-300 mt-5 leading-relaxed text-lg">{svc.description}</p>
+          {cityNote && (
+            <>
+              <h3 className="font-serif text-2xl md:text-3xl text-white mt-8">{cityNote.heading}</h3>
+              <p className="text-neutral-300 mt-4 leading-relaxed text-lg">{cityNote.body}</p>
+            </>
+          )}
           <p className="text-neutral-300 mt-4 leading-relaxed text-lg">Share your property location in {cityMeta.name} and any scheduling needs so we can confirm availability and discuss your project.</p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10">
@@ -103,6 +115,20 @@ const ServiceCityDetail = () => {
           </div>
         </div>
       </section>
+
+      {/* SEO LONG-FORM CONTENT */}
+      {seo.longContent && (
+        <section className="py-16 bg-[#080808]">
+          <div className="max-w-4xl mx-auto px-5 lg:px-8 space-y-12">
+            {seo.longContent.map((block, i) => (
+              <article key={i} className="prose-invert">
+                <h2 className="font-serif text-3xl md:text-4xl text-white">{block.heading}</h2>
+                <p className="text-neutral-300 mt-4 leading-relaxed text-lg">{block.body}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* NEIGHBORHOODS + ZIPS */}
       <section className="py-16 bg-[#080808]">
