@@ -420,9 +420,9 @@ export const SERVICE_AREAS = [
   { slug: 'taylor', name: 'Taylor TX' },
 ];
 
-export const HERO_IMAGE = '/gallery/lush-lawn-after.jpg';
+export const HERO_IMAGE = '/gallery/longwood-lawn-mow-2.jpg';
 export const AUSTIN_SKYLINE = 'https://images.unsplash.com/photo-1666969565832-b55bf42a900d?w=1200&q=80';
-export const TEAM_IMAGE = '/gallery/mower-action.jpg';
+export const TEAM_IMAGE = '/gallery/longwood-lawn-mow-1.jpg';
 
 export const WHY_CHOOSE = [
   'Licensed & insured for your peace of mind',

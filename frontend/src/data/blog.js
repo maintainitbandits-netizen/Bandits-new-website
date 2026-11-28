@@ -13,7 +13,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '4 min read',
     category: 'Seasonal',
-    image: '/gallery/fresh-mow-stripes-after.jpg',
+    image: '/gallery/longwood-lawn-mow-2.jpg',
     imageAlt: 'Freshly mowed lawn with clean stripes',
     keywords: 'winter lawn care Austin, dormant grass Austin TX, winter lawn tips Central Texas, Bermuda dormant winter',
     content: [
@@ -92,7 +92,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '4 min read',
     category: 'Make Ready & Turnovers',
-    image: '/gallery/make-ready-hero.jpg?v=privacy-1',
+    image: '/gallery/riverview-junk-removal-1.jpg',
     imageAlt: 'Home ready for new tenants after a make-ready',
     keywords: 'holiday turnover Austin, rental turnover December, make ready Austin TX, property manager turnover Austin',
     content: [
@@ -131,7 +131,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '4 min read',
     category: 'Home Services',
-    image: '/gallery/lush-lawn-after.jpg',
+    image: '/gallery/longwood-lawn-mow-3.jpg',
     imageAlt: 'Lush green lawn in front of a home',
     keywords: 'curb appeal Austin, sell home Austin curb appeal, listing prep Austin TX, exterior cleaning before listing',
     content: [
@@ -168,7 +168,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '4 min read',
     category: 'Make Ready & Turnovers',
-    image: '/gallery/service-make-ready.jpg',
+    image: '/gallery/miami-house-cleaning-1.jpg',
     keywords: 'make ready checklist Austin, rental make ready checklist, make ready services Austin TX, landlord checklist between tenants',
     content: [
       { type: 'p', text: 'A useful make-ready starts with a clear list. After move-out, walk through the property, note its condition and decide what must be done before the next tenant. This checklist is a starting point; the right scope depends on the unit and your requirements.' },
@@ -199,7 +199,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '4 min read',
     category: 'Make Ready & Turnovers',
-    image: '/gallery/service-turnover.jpg',
+    image: '/gallery/orlando-house-cleaning-1.jpg',
     keywords: 'make ready cost Austin, how much does a make ready cost, turnover cost Austin TX, make ready pricing, rental turnover cost Austin',
     content: [
       { type: 'p', text: 'There is no single price for a rental make-ready. An apartment needing a light clean and a house needing haul-off, repairs and exterior work present different scopes. A quote should reflect the property and the work requested.' },
@@ -229,7 +229,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '4 min read',
     category: 'Make Ready & Turnovers',
-    image: '/gallery/make-ready-hero.jpg?v=privacy-1',
+    image: '/gallery/riverview-junk-removal-1.jpg',
     keywords: 'tenant turnover timeline, how long does a turnover take, turnover planning Austin, rental turnover services Austin TX',
     content: [
       { type: 'p', text: 'A turnover schedule depends on the condition of the rental, the work needed, access, materials and the availability of the people doing the work. Instead of assuming a fixed number of days, plan the sequence around the property and your desired move-in or showing date.' },
@@ -392,8 +392,8 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '3 min read',
     category: 'Pricing',
-    image: '/gallery/sod-install-after.jpg',
-    imageAlt: 'Front yard after sod installation',
+    image: '/gallery/longwood-lawn-mow-1.jpg',
+    imageAlt: 'Lawn mowing in progress in a front yard',
     keywords: 'lawn care cost Austin TX, lawn mowing quote Austin, sod installation pricing Austin',
     content: [
       { type: 'p', text: 'Lawn care pricing depends on the property and the work requested. Instead of relying on a fixed range, share the details below to discuss a quote for your yard.' },
@@ -505,7 +505,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '7 min read',
     category: 'Cleaning',
-    image: '/gallery/move-out-cleaning-checklist-austin-tx.jpg',
+    image: '/gallery/orlando-house-cleaning-1.jpg',
     keywords: 'move out cleaning Austin TX, move out cleaning checklist Texas, security deposit cleaning Austin',
     content: [
       { type: 'p', text: 'When moving out, review your lease or handover requirements and the condition of the property. This room-by-room list offers areas to consider; discuss the work you need before booking a cleaning.' },
@@ -533,7 +533,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '6 min read',
     category: 'Cleaning',
-    image: '/gallery/move-in-cleaning-service-austin-tx.jpg',
+    image: '/gallery/miami-house-cleaning-1.jpg',
     keywords: 'move in cleaning Austin TX, professional move in clean Austin, new home cleaning service Austin',
     content: [
       { type: 'p', text: 'You\'ve closed on your new home in Austin. The previous owners have moved out, and the house looks decent. But decent isn\'t the same as clean. Before your furniture goes in and boxes get unpacked, a professional move-in cleaning ensures your new home is truly fresh, sanitized, and yours.' },
@@ -609,7 +609,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '3 min read',
     category: 'Cleaning',
-    image: '/gallery/move-out-cleaning-checklist-austin-tx.jpg',
+    image: '/gallery/orlando-house-cleaning-1.jpg',
     keywords: 'house cleaning cost Austin TX, move out cleaning quote Austin, deep cleaning quote Austin',
     content: [
       { type: 'p', text: 'Cleaning quotes depend on the property, its condition and the work requested. Share your priorities and the details of the space rather than relying on a fixed price by bedroom count.' },

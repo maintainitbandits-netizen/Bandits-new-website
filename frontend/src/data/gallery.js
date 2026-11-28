@@ -88,7 +88,7 @@ export const GALLERY = [
     title: 'Fresh Mow Stripes – Lawn Mowing Service',
     category: 'Lawn Mowing',
     location: 'Round Rock, TX',
-    image: '/gallery/fresh-mow-stripes-after.jpg',
+    image: '/gallery/longwood-lawn-mow-2.jpg',
     description: 'Professional striping pattern with perfectly straight lines. Every cut finishes with detailed edging and full debris cleanup.',
   },
   {
@@ -116,7 +116,7 @@ export const GALLERY = [
     title: 'Rent-Ready Interior – Rental Make Ready',
     category: 'Make Ready',
     location: 'Austin, TX',
-    image: '/gallery/service-make-ready.jpg',
+    image: '/gallery/miami-house-cleaning-1.jpg',
     description: 'Complete make ready: deep cleaned, paint touched up, floors detailed, and every surface photo-verified before the new tenant move-in.',
   },
   {
@@ -125,7 +125,7 @@ export const GALLERY = [
     title: 'Turnover Deep Clean – Move-Out Reset',
     category: 'Make Ready',
     location: 'Round Rock, TX',
-    image: '/gallery/service-turnover.jpg',
+    image: '/gallery/riverview-junk-removal-1.jpg',
     description: 'Full tenant turnover reset — tenant debris hauled off, interior deep cleaned, appliances detailed, and the unit returned to rent-ready condition.',
   },
   {
@@ -134,7 +134,7 @@ export const GALLERY = [
     title: 'Lawn Mowing in Progress',
     category: 'Lawn Mowing',
     location: 'Pflugerville, TX',
-    image: '/gallery/mower-action.jpg',
+    image: '/gallery/longwood-lawn-mow-1.jpg',
     description: 'Our crew on-site laying down fresh stripes. We use commercial-grade equipment and treat every yard like it’s our own.',
   },
   {
@@ -197,7 +197,7 @@ export const GALLERY = [
     title: 'Move-Out Deep Clean',
     category: 'Cleaning',
     location: 'Austin Metro, TX',
-    image: '/gallery/service-cleaning.jpg',
+    image: '/gallery/orlando-house-cleaning-1.jpg',
     description: 'Full move-out deep clean — floors mopped to a shine, baseboards wiped, kitchen and bathrooms fully sanitized. Ready for the next tenant.',
   },
 ];

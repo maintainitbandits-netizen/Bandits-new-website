@@ -161,7 +161,7 @@ const Home = () => {
                 </div>
               </div>
               <div className="relative min-h-[320px]">
-                <img src="/gallery/make-ready-hero.jpg?v=privacy-1" alt="Rental home refreshed with make ready and turnover services in Austin TX" className="absolute inset-0 w-full h-full object-cover" />
+                <img src="/gallery/orlando-house-cleaning-1.jpg" alt="Rental home refreshed with make ready and turnover services in Austin TX" className="absolute inset-0 w-full h-full object-cover" />
                 <div className="absolute bottom-5 right-5 bg-[#0c0c0c]/95 border border-green-500/30 rounded-2xl px-5 py-3 shadow-xl">
                   <div className="text-green-400 font-bold text-xl">Your property, your scope</div>
                   <div className="text-neutral-400 text-[10px] uppercase tracking-wider">Ask about a custom quote</div>
@@ -218,7 +218,7 @@ const Home = () => {
           </div>
           <div className="relative">
             <div className="absolute -inset-3 bg-green-500/10 rounded-3xl blur-xl" />
-            <img src="/gallery/mower-action.jpg" alt="Maintain It Bandits crew mowing a lawn in Austin TX" className="relative w-full rounded-2xl border border-[#1a1a1a]" />
+            <img src="/gallery/longwood-lawn-mow-1.jpg" alt="Maintain It Bandits crew mowing a lawn in Austin TX" className="relative w-full rounded-2xl border border-[#1a1a1a]" />
             <div className="absolute -bottom-6 -right-6 bg-[#0c0c0c] border border-green-500/30 rounded-2xl px-6 py-4 shadow-xl">
               <div className="text-green-400 font-bold text-xl">Greater Austin</div>
               <div className="text-neutral-400 text-xs uppercase tracking-wider">Home &amp; rental services</div>
