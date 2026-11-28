@@ -5,7 +5,7 @@ export const COMPANY = {
   name: 'Maintain It Bandits LLC',
   tagline: 'CLEAN SPACES \u00b7 HEALTHY PLACES',
   category: 'Lawn Care Service',
-  logo: 'https://customer-assets.emergentagent.com/job_bandits-replica/artifacts/46mb1ori_1B8C2EE3-.png',
+  logo: '/logo.png',
   // NAP \u2014 (512) 518-1558 is primary. Update Google Business Profile to match.
   phone: '(512) 518-1558',
   phoneRaw: '5125181558',
