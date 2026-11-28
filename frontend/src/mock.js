@@ -42,7 +42,7 @@ export const SERVICES = [
     slug: 'lawn-mowing',
     title: 'Lawn Mowing & Maintenance',
     short: 'Weekly & bi-weekly lawn mowing, edging, blowing, and trimming to keep your Austin TX property looking pristine year-round.',
-    image: '/gallery/mower-action.jpg',
+    image: '/gallery/atlanta-lawn-striped.jpg',
     description: 'Our lawn mowing and maintenance services are designed to keep your property looking its best year-round. We use professional-grade equipment and proven techniques to deliver a clean, even cut every time. Our team pays attention to the details - from precise edging along walkways to careful trimming around obstacles.',
     included: [
       'Weekly or bi-weekly mowing schedules',
@@ -296,7 +296,7 @@ export const SERVICES = [
     slug: 'seasonal-cleanup',
     title: 'Seasonal Yard Cleanups',
     short: 'Spring and fall yard cleanup services in Austin TX. We clear leaves, debris, dead growth, and overgrowth so your property looks great every season.',
-    image: '/gallery/mulch-before.jpg',
+    image: '/gallery/atlanta-yard-cleanup-pines.jpg',
     description: 'Austin yards need attention at the start and end of every growing season. Our seasonal cleanup crews clear out the buildup of leaves, dead plant material, winter debris, and overgrown areas, leaving your property fresh, clean, and ready for the season ahead.',
     included: [
       'Leaf removal and bagging',
