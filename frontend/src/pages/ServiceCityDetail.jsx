@@ -67,6 +67,18 @@ const ServiceCityDetail = () => {
     description,
   };
 
+  // FAQPage schema built from the same city-swapped FAQs rendered below,
+  // so the structured data always matches the visible page.
+  const faqSchema = seo.faqs && seo.faqs.length ? {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: seo.faqs.map(f => ({
+      '@type': 'Question',
+      name: withCity(f.q, cityMeta),
+      acceptedAnswer: { '@type': 'Answer', text: withCity(f.a, cityMeta) },
+    })),
+  } : null;
+
   return (
     <div>
       <SEO
@@ -76,7 +88,7 @@ const ServiceCityDetail = () => {
         path={`/services/${slug}/${city}`}
         image={svc.image}
         imageAlt={svc.imageAlt}
-        schema={schema}
+        schema={[schema, faqSchema].filter(Boolean)}
       />
       <Breadcrumbs items={[
         { name: 'Services', path: '/services' },
