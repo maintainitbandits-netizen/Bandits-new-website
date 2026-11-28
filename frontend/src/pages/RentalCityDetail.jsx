@@ -4,6 +4,7 @@ import { ArrowRight, Check, Clock, MapPin, Phone, ShieldCheck } from 'lucide-rea
 import { COMPANY } from '../mock';
 import { MAKE_READY_CHECKLIST } from '../data/makeReady';
 import { SERVICE_SEO } from '../seo';
+import { withCity } from '../data/serviceCity';
 import { BLOG_POSTS } from '../data/blog';
 import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
@@ -19,10 +20,7 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
   const description = `Rental ${isTurnover ? 'turnover' : 'make-ready'} services in ${cityMeta.fullName} for property managers and landlords. Discuss your checklist, location and desired date.`;
 
   const seo = SERVICE_SEO[service.slug] || {};
-  // Swap "Austin" for this city in the shared SEO copy, same as ServiceCityDetail.
-  const withCity = (text) => text
-    ? text.replace(/Austin TX/g, `${cityMeta.name} TX`).replace(/Austin/g, cityMeta.name)
-    : text;
+  // Shared SEO copy is swapped for this city via withCity (see data/serviceCity.js).
   const faqs = seo.faqs && seo.faqs.length ? seo.faqs : null;
 
   const RELATED_GUIDES = {
@@ -92,8 +90,8 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
           <div className="max-w-4xl mx-auto px-5 lg:px-8 space-y-12">
             {seo.longContent.map((block, i) => (
               <article key={i} className="prose-invert">
-                <h2 className="font-serif text-3xl md:text-4xl text-white">{withCity(block.heading)}</h2>
-                <p className="text-neutral-300 mt-4 leading-relaxed text-lg">{withCity(block.body)}</p>
+                <h2 className="font-serif text-3xl md:text-4xl text-white">{withCity(block.heading, cityMeta)}</h2>
+                <p className="text-neutral-300 mt-4 leading-relaxed text-lg">{withCity(block.body, cityMeta)}</p>
               </article>
             ))}
           </div>
@@ -107,7 +105,7 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
               { q: 'What information should I send?', a: 'Share the property location, type, number of units, work needed and your desired completion date. Your own checklist is welcome.' },
               { q: 'How much will it cost?', a: 'Pricing depends on the location, condition and requested scope. Contact us to discuss a custom quote.' },
               { q: 'How soon can you start?', a: 'Tell us your desired dates. We respond within 24 hours; the work schedule depends on scope and availability.' },
-            ]).map(f => <details key={f.q} className="bg-[#0f0f0f] border border-[#222] rounded-2xl p-6 group"><summary className="text-white font-semibold cursor-pointer flex justify-between gap-4 list-none">{withCity(f.q)}<span className="text-green-400 text-xl group-open:rotate-45">+</span></summary><p className="text-neutral-400 mt-4 leading-relaxed">{withCity(f.a)}</p></details>)}
+            ]).map(f => <details key={f.q} className="bg-[#0f0f0f] border border-[#222] rounded-2xl p-6 group"><summary className="text-white font-semibold cursor-pointer flex justify-between gap-4 list-none">{withCity(f.q, cityMeta)}<span className="text-green-400 text-xl group-open:rotate-45">+</span></summary><p className="text-neutral-400 mt-4 leading-relaxed">{withCity(f.a, cityMeta)}</p></details>)}
           </div>
         </div>
       </section>
