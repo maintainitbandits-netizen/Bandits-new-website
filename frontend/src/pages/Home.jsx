@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { Phone, ArrowRight, Link as LinkIcon, ShieldCheck, Clock, Star, DollarSign, Check, MapPin } from 'lucide-react';
 import { HERO_IMAGE, SERVICES, SERVICE_AREAS, WHY_CHOOSE, COMPANY } from '../mock';
 import { SOCIAL } from '../config/social';
-import { BUSINESS_SCHEMA_ID, SITE_ORIGIN } from '../config/site';
 import SEO from '../components/SEO';
 import TrustBar from '../components/TrustBar';
 import QuoteCalculator from '../components/QuoteCalculator';
@@ -21,25 +20,6 @@ const Badge = ({ children, icon: Icon }) => (
 );
 
 const Home = () => {
-  const homeSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'LocalBusiness',
-    '@id': BUSINESS_SCHEMA_ID,
-    'name': COMPANY.name,
-    'image': `${SITE_ORIGIN}${HERO_IMAGE}`,
-    'url': `${SITE_ORIGIN}/`,
-    'telephone': COMPANY.phone,
-    'email': COMPANY.email,
-    'address': { '@type': 'PostalAddress', 'addressLocality': COMPANY.city, 'addressRegion': COMPANY.region, 'addressCountry': COMPANY.country },
-    'areaServed': SERVICE_AREAS.map(a => a.name),
-    'openingHoursSpecification': COMPANY.hoursStructured.filter(h => h.open).map(h => ({
-      '@type': 'OpeningHoursSpecification',
-      'dayOfWeek': h.day,
-      'opens': h.open,
-      'closes': h.close,
-    })),
-    'sameAs': [SOCIAL.googleBusinessProfile, SOCIAL.facebook, SOCIAL.instagram, SOCIAL.yelp, SOCIAL.nextdoor].filter(Boolean),
-  };
   return (
     <div>
       <SEO
@@ -48,7 +28,6 @@ const Home = () => {
         keywords="interior painting Austin TX, exterior painting Austin, lawn care Austin TX, landscaping Austin, make ready services Austin TX, tenant turnover Austin"
         path="/"
         image={HERO_IMAGE}
-        schema={homeSchema}
       />
       {/* HERO */}
       <section className="relative overflow-hidden hero-gradient">
