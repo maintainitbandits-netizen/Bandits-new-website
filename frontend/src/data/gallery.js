@@ -140,11 +140,11 @@ export const GALLERY = [
   {
     id: 105,
     type: 'showcase',
-    title: 'Backyard Restoration In Progress',
-    category: 'Lawn Mowing',
+    title: 'Crepe Myrtle in Bloom',
+    category: 'Landscaping',
     location: 'Leander, TX',
     image: '/gallery/patchy-backyard-before.jpg',
-    description: 'Recovery mow on a thinned-out backyard — first step in a multi-visit restoration plan including fertilization and weed control.',
+    description: 'A flowering crepe myrtle in a curved mulch bed with shrubs and seasonal color, edged against a freshly mowed lawn.',
   },
   {
     id: 106,
