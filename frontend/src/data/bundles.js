@@ -12,7 +12,7 @@ export const BUNDLES = [
     customQuote: true,
     quoteService: 'lawn-mowing',
     duration: 'Timing discussed per project',
-    image: '/gallery/longwood-lawn-mow-2.jpg',
+    image: '/gallery/atlanta-lawn-striped.jpg',
     includes: [
       'Mowing, edging and trimming',
       'Service frequency and timing',
@@ -72,7 +72,7 @@ export const BUNDLES = [
     customQuote: true,
     quoteService: 'cleaning',
     duration: 'Timing discussed per project',
-    image: '/gallery/orlando-house-cleaning-1.jpg',
+    image: '/gallery/service-cleaning.jpg',
     includes: [
       'Move-out or move-in cleaning to discuss',
       'Lawn care and yard cleanup',
@@ -90,7 +90,7 @@ export const BUNDLES = [
     customQuote: true,
     quoteService: 'property-maintenance',
     duration: 'Timing discussed per project',
-    image: '/gallery/longwood-lawn-mow-3.jpg',
+    image: '/gallery/fresh-mow-stripes-after.jpg',
     includes: [
       'Spring cleanup and debris removal',
       'Bed edging and mulch',
