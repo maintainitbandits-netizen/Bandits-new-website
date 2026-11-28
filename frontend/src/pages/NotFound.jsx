@@ -22,7 +22,7 @@ const NotFound = () => {
       <SEO
         title="Page Not Found | Maintain It Bandits LLC"
         description="The page you were looking for doesn’t exist."
-        path="/404"
+        path="/"
       />
       <div className="max-w-2xl mx-auto px-5 text-center py-20">
         <div className="text-green-400 font-mono text-7xl md:text-9xl font-bold">404</div>

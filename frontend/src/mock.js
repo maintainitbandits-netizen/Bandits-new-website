@@ -275,7 +275,7 @@ export const SERVICES = [
     short: 'Custom flower bed design and installation in Austin TX. We create colorful, low-maintenance garden beds with plants suited for Central Texas.',
     image: '/gallery/flower-bed-planting.jpg',
     imageAlt: 'A planted flower bed with dark mulch and a stone border',
-    description: 'A well-designed flower bed transforms the front or back of any Austin home. We design, install, and plant custom garden beds using flowering plants, ornamental grasses, and Austin-native species that thrive in Central Texas heat, clay soil, and variable rainfall.',
+    description: 'A well-designed flower bed transforms the front or back of any Austin home. We design, install, and plant custom garden beds using flowering plants, ornamental grasses, and Texas native species that thrive in Central Texas heat, clay soil, and variable rainfall.',
     included: [
       'Custom bed layout and design',
       'Soil prep and amendment',
