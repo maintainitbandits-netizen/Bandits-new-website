@@ -11,6 +11,7 @@ import CTASection from '../components/CTASection';
 import BeforeAfterSlider from '../components/BeforeAfterSlider';
 import ServiceImageDisclosure from '../components/ServiceImageDisclosure';
 import { GALLERY } from '../data/gallery';
+import { BLOG_POSTS } from '../data/blog';
 import paintingServices from '../data/paintingServices.json';
 import interiorPaintingProjects from '../data/paintingProjects.json';
 import exteriorPaintingProjects from '../data/exteriorPaintingProjects.json';
@@ -65,6 +66,30 @@ const ServiceDetail = () => {
         .filter(Boolean)
         .slice(0, 3)
     : SERVICES.filter(s => s.slug !== slug).slice(0, 3);
+
+  // Blog guides genuinely related to this service — same map as the city
+  // pages, plus the rental services (which the city pages divert elsewhere).
+  const RELATED_GUIDES = {
+    'lawn-mowing': ['winter-lawn-care-austin-texas-dormant-grass', 'when-to-plant-st-augustine-grass-austin', 'bermuda-vs-st-augustine-vs-zoysia-austin'],
+    'landscaping': ['best-native-texas-plants-low-maintenance-landscape', 'curb-appeal-before-listing-austin-tx'],
+    'fertilization': ['fall-lawn-care-checklist-central-texas', 'spring-lawn-care-guide-austin-texas'],
+    'sod-installation': ['when-to-plant-st-augustine-grass-austin', 'bermuda-vs-st-augustine-vs-zoysia-austin'],
+    'property-maintenance': ['austin-rental-make-ready-checklist-landlords', 'curb-appeal-before-listing-austin-tx'],
+    'cleaning': ['move-out-cleaning-checklist-austin-tx', 'deep-cleaning-vs-regular-cleaning-austin-tx', 'how-much-does-house-cleaning-cost-austin-tx'],
+    'mulching': ['mulching-guide-austin-texas-when-how-much'],
+    'mulch-rock-installation': ['mulching-guide-austin-texas-when-how-much', 'best-native-texas-plants-low-maintenance-landscape'],
+    'seasonal-cleanup': ['fall-lawn-care-checklist-central-texas', 'winter-lawn-care-austin-texas-dormant-grass'],
+    'pressure-washing': ['pressure-washing-austin-tx-what-to-know'],
+    'junk-haul-off': ['move-out-cleaning-checklist-austin-tx'],
+    'yard-work': ['spring-lawn-care-guide-austin-texas', 'fall-lawn-care-checklist-central-texas'],
+    'shrub-trimming': ['best-native-texas-plants-low-maintenance-landscape'],
+    'flower-bed-planting': ['best-native-texas-plants-low-maintenance-landscape', 'mulching-guide-austin-texas-when-how-much'],
+    'make-ready-services': ['austin-rental-make-ready-checklist-landlords', 'how-much-does-a-make-ready-cost-austin-tx', 'holiday-rental-turnover-austin-december-january'],
+    'tenant-turnover-services': ['tenant-turnover-timeline-austin-tx', 'holiday-rental-turnover-austin-december-january', 'austin-rental-make-ready-checklist-landlords'],
+  };
+  const relatedGuides = (RELATED_GUIDES[slug] || [])
+    .map(blogSlug => BLOG_POSTS.find(post => post.slug === blogSlug))
+    .filter(Boolean);
 
   return (
     <div>
@@ -211,6 +236,28 @@ const ServiceDetail = () => {
                   </summary>
                   <p className="mt-4 text-neutral-300 leading-relaxed">{withCity(f.a, austinMeta)}</p>
                 </details>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* RELATED GUIDES */}
+      {relatedGuides.length > 0 && (
+        <section className="py-20 bg-[#080808]">
+          <div className="max-w-6xl mx-auto px-5 lg:px-8">
+            <h2 className="font-serif text-3xl md:text-4xl text-white text-center">Related Guides</h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-10">
+              {relatedGuides.map(post => (
+                <Link to={`/blog/${post.slug}`} key={post.slug} className="bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group hover:border-green-500/30 transition-colors">
+                  <div className="aspect-[16/10] overflow-hidden">
+                    <img src={post.image} alt={post.imageAlt || post.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
+                  </div>
+                  <div className="p-5">
+                    <h3 className="text-white font-semibold group-hover:text-green-400 transition-colors">{post.title}</h3>
+                    <span className="mt-3 inline-flex items-center gap-2 text-green-400 text-sm">Read Guide <ArrowRight size={14}/></span>
+                  </div>
+                </Link>
               ))}
             </div>
           </div>
