@@ -22,6 +22,15 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
   const seo = SERVICE_SEO[service.slug] || {};
   // Shared SEO copy is swapped for this city via withCity (see data/serviceCity.js).
   const faqs = seo.faqs && seo.faqs.length ? seo.faqs : null;
+  // Fallback questions shown when a rental service has no SEO FAQs yet.
+  // The FAQPage schema below is built from this same list, so the
+  // structured data always matches the visible page.
+  const FALLBACK_FAQS = [
+    { q: 'What information should I send?', a: 'Share the property location, type, number of units, work needed and your desired completion date. Your own checklist is welcome.' },
+    { q: 'How much will it cost?', a: 'Pricing depends on the location, condition and requested scope. Contact us to discuss a custom quote.' },
+    { q: 'How soon can you start?', a: 'Tell us your desired dates. We respond within 24 hours; the work schedule depends on scope and availability.' },
+  ];
+  const renderedFaqs = faqs || FALLBACK_FAQS;
 
   const RELATED_GUIDES = {
     'make-ready-services': ['austin-rental-make-ready-checklist-landlords', 'how-much-does-a-make-ready-cost-austin-tx', 'holiday-rental-turnover-austin-december-january'],
@@ -42,9 +51,19 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
     description,
   };
 
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: renderedFaqs.map(f => ({
+      '@type': 'Question',
+      name: withCity(f.q, cityMeta),
+      acceptedAnswer: { '@type': 'Answer', text: withCity(f.a, cityMeta) },
+    })),
+  };
+
   return (
     <div>
-      <SEO title={title} description={description} path={path} image={service.image} schema={schema} />
+      <SEO title={title} description={description} path={path} image={service.image} schema={[schema, faqSchema]} />
       <Breadcrumbs items={[
         { name: 'Make Readys & Turnovers', path: '/make-ready-turnovers' },
         { name: label, path: `/services/${service.slug}` },
@@ -101,11 +120,7 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
         <div className="max-w-4xl mx-auto px-5 lg:px-8">
           <h2 className="font-serif text-3xl md:text-4xl text-white">Questions about a {cityMeta.name} make-ready?</h2>
           <div className="space-y-3 mt-8">
-            {(faqs || [
-              { q: 'What information should I send?', a: 'Share the property location, type, number of units, work needed and your desired completion date. Your own checklist is welcome.' },
-              { q: 'How much will it cost?', a: 'Pricing depends on the location, condition and requested scope. Contact us to discuss a custom quote.' },
-              { q: 'How soon can you start?', a: 'Tell us your desired dates. We respond within 24 hours; the work schedule depends on scope and availability.' },
-            ]).map(f => <details key={f.q} className="bg-[#0f0f0f] border border-[#222] rounded-2xl p-6 group"><summary className="text-white font-semibold cursor-pointer flex justify-between gap-4 list-none">{withCity(f.q, cityMeta)}<span className="text-green-400 text-xl group-open:rotate-45">+</span></summary><p className="text-neutral-400 mt-4 leading-relaxed">{withCity(f.a, cityMeta)}</p></details>)}
+            {renderedFaqs.map(f => <details key={f.q} className="bg-[#0f0f0f] border border-[#222] rounded-2xl p-6 group"><summary className="text-white font-semibold cursor-pointer flex justify-between gap-4 list-none">{withCity(f.q, cityMeta)}<span className="text-green-400 text-xl group-open:rotate-45">+</span></summary><p className="text-neutral-400 mt-4 leading-relaxed">{withCity(f.a, cityMeta)}</p></details>)}
           </div>
         </div>
       </section>
