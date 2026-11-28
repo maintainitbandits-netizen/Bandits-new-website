@@ -29,8 +29,8 @@ const Gallery = () => {
     <div>
       <SEO
         title="Before & After Project Gallery | Austin TX | Maintain It Bandits"
-        description="Browse interior painting project photos, before-and-after comparisons and examples of cleaning, lawn care and landscaping work."
-        keywords="interior painting project photos, painting Austin, make ready before and after, landscaping photos Austin"
+        description="Browse interior and exterior painting project photos, before-and-after comparisons and examples of cleaning, lawn care and landscaping work."
+        keywords="interior painting project photos, exterior painting photos, painting Austin, make ready before and after, landscaping photos Austin"
         path="/gallery"
       />
       <Breadcrumbs items={[{ name: 'Gallery', path: '/gallery' }]} />

@@ -4,6 +4,7 @@
 
 import roomCleanupPost from './roomCleanupPost.json';
 import paintingProjects from './paintingProjects.json';
+import exteriorPaintingProjects from './exteriorPaintingProjects.json';
 
 export const GALLERY = [
   {
@@ -54,7 +55,8 @@ export const GALLERY = [
     badge: 'Project Photo',
     description: 'A planted flower bed finished with mulch and stone edging.',
   },
-  // Owner-supplied photos of completed interior painting work.
+  // Owner-supplied photos of completed exterior and interior painting work.
+  ...exteriorPaintingProjects,
   ...paintingProjects,
 
   // ===== REAL BEFORE / AFTER SLIDER (Mulch refresh) =====

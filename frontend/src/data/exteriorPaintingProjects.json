@@ -1,0 +1,36 @@
+[
+  {
+    "id": 222,
+    "type": "showcase",
+    "title": "Exterior Painting: Two-Story Home",
+    "category": "Painting",
+    "image": "/gallery/exterior-painting-two-story.jpg",
+    "imageAlt": "Completed exterior painting work on a two-story home",
+    "fullFrame": true,
+    "badge": "Project Photo",
+    "description": "A two-story home shown after exterior painting work.",
+    "featured": true
+  },
+  {
+    "id": 223,
+    "type": "showcase",
+    "title": "Exterior Painting: Brick Home",
+    "category": "Painting",
+    "image": "/gallery/exterior-painting-brick-home.jpg",
+    "imageAlt": "Completed exterior painting work on a single-story brick home",
+    "fullFrame": true,
+    "badge": "Project Photo",
+    "description": "A single-story brick home shown after exterior painting work."
+  },
+  {
+    "id": 224,
+    "type": "showcase",
+    "title": "Exterior Painting: Home with Front Porch",
+    "category": "Painting",
+    "image": "/gallery/exterior-painting-porch-home.jpg",
+    "imageAlt": "Completed exterior painting work on a home with a front porch",
+    "fullFrame": true,
+    "badge": "Project Photo",
+    "description": "A home with a front porch shown after exterior painting work."
+  }
+]
