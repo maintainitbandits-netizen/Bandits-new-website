@@ -1,28 +1,21 @@
-import React, { useEffect } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
 import { Home, ArrowLeft, Phone } from 'lucide-react';
 import SEO from '../components/SEO';
 import { COMPANY } from '../mock';
 
 const NotFound = () => {
-  // Tell search engines this page should not be indexed (since the SPA returns
-  // HTTP 200 for unknown routes, we need a meta tag to flag this as a soft 404).
-  useEffect(() => {
-    const meta = document.createElement('meta');
-    meta.name = 'robots';
-    meta.content = 'noindex, follow';
-    document.head.appendChild(meta);
-    return () => {
-      document.head.removeChild(meta);
-    };
-  }, []);
-
+  // The SPA returns HTTP 200 for unknown routes, so this page is a soft 404:
+  // canonical points at the homepage and robots is noindex, follow, both
+  // managed by the SEO component (react-helmet-async) so the rendered page
+  // carries exactly one robots tag.
   return (
     <div className="min-h-[70vh] flex items-center">
       <SEO
         title="Page Not Found | Maintain It Bandits LLC"
         description="The page you were looking for doesn’t exist."
         path="/"
+        robots="noindex, follow"
       />
       <div className="max-w-2xl mx-auto px-5 text-center py-20">
         <div className="text-green-400 font-mono text-7xl md:text-9xl font-bold">404</div>
