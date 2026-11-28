@@ -8,7 +8,7 @@ export const COMPANY = {
   // NAP \u2014 (512) 518-1558 is primary. Update Google Business Profile to match.
   phone: '(512) 518-1558',
   phoneRaw: '5125181558',
-  email: 'info@maintainitbandits.com',
+  email: 'maintainitbandits@gmail.com',
   hours: 'Mon\u2013Fri: 7:00 AM \u2013 5:00 PM \u00b7 Sat\u2013Sun: 9:00 AM \u2013 5:00 PM',
   hoursStructured: [
     { day: 'Monday', open: '07:00', close: '17:00' },
