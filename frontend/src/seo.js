@@ -116,7 +116,7 @@ export const SERVICE_SEO = {
     longContent: [
       {
         heading: 'Austin\u2019s Trusted Lawn Mowing Service',
-        body: 'Maintain It Bandits LLC offers lawn mowing and maintenance in Austin and nearby communities, including Round Rock, Cedar Park, and Georgetown. Tell us about your property, your preferred schedule, and the work needed to discuss a quote and availability.',
+        body: 'Maintain It Bandits LLC offers lawn mowing and maintenance in Austin and nearby communities. Tell us about your property, your preferred schedule, and the work needed to discuss a quote and availability.',
       },
       {
         heading: 'What Makes Our Lawn Mowing Different',
@@ -128,7 +128,7 @@ export const SERVICE_SEO = {
       },
       {
         heading: 'Service Areas for Lawn Mowing',
-        body: 'We provide weekly and bi-weekly lawn mowing throughout the Austin metro area including Austin (78701\u201378759), Round Rock, Cedar Park, Georgetown, Pflugerville, Leander, Bee Cave, West Lake Hills, Lakeway, Dripping Springs, Hutto, and Taylor.',
+        body: 'We provide weekly and bi-weekly lawn mowing throughout the Austin metro area, including Austin ({CITY_ZIPS}), {OTHER_CITIES}, and nearby communities.',
       },
     ],
     faqs: [
@@ -345,7 +345,7 @@ export const SERVICE_SEO = {
       },
       {
         heading: 'Great for Homeowners, Landlords, and Property Managers',
-        body: 'We serve a wide mix of customers for yard work. Busy homeowners who just want their weekends back. Landlords with rental properties who need consistent, reliable service between tenants. Property managers handling multiple addresses who want one trusted crew. We work with all of them across Austin, Round Rock, Cedar Park, and beyond.',
+        body: 'We serve a wide mix of customers for yard work. Busy homeowners who just want their weekends back. Landlords with rental properties who need consistent, reliable service between tenants. Property managers handling multiple addresses who want one trusted crew. We work with all of them across the Austin metro area.',
       },
       {
         heading: 'No Long-Term Contracts Required',
@@ -374,7 +374,7 @@ export const SERVICE_SEO = {
       },
       {
         heading: 'Decomposed Granite: Austin\'s Favorite Low-Maintenance Option',
-        body: 'DG is everywhere in Austin landscaping for a reason. It drains perfectly, handles foot traffic, and gives a clean natural look that works with Hill Country aesthetics. We compact and install DG over weed barrier fabric for long-lasting results. It is especially popular for pathways, side yards, and xeriscape front yards throughout Austin, Cedar Park, and Bee Cave.',
+        body: 'DG is everywhere in Austin landscaping for a reason. It drains perfectly, handles foot traffic, and gives a clean natural look that works with Hill Country aesthetics. We compact and install DG over weed barrier fabric for long-lasting results. It is especially popular for pathways, side yards, and xeriscape front yards throughout the Austin metro area.',
       },
       {
         heading: 'River Rock and Decorative Stone',
@@ -457,7 +457,7 @@ export const SERVICE_SEO = {
     longContent: [
       { heading: 'Make-Ready Work for Austin Rental Properties', body: 'Preparing a rental for the next tenant starts with a clear scope. Tell us what needs cleaning, touch-ups, haul-off or exterior attention, and share your property type and desired date. We will respond within 24 hours to discuss your request.' },
       { heading: 'For Property Managers and Landlords', body: 'Send your make-ready checklist, or describe the work you would like quoted. If you manage multiple units, include the number of properties, locations and requested dates so availability and scope can be discussed.' },
-      { heading: 'Serving Greater Austin', body: 'We consider make-ready requests in Austin, Hutto, Taylor, Round Rock, Pflugerville, Manor, Jarrell and nearby communities, generally within about 50 miles of Austin. Contact us to confirm your location and availability.' },
+      { heading: 'Serving Greater Austin', body: 'We consider make-ready requests across the Austin metro area and nearby communities, generally within about 50 miles of Austin. Contact us to confirm your location and availability.' },
       { heading: 'A Quote for Your Property', body: 'Every rental has different needs. Pricing and timing depend on the work requested, property condition, location and availability. Maintain It Bandits LLC is fully licensed and insured.' },
     ],
     faqs: [
@@ -475,7 +475,7 @@ export const SERVICE_SEO = {
     longContent: [
       { heading: 'Plan Your Next Rental Turnover', body: 'Between tenants, a rental may need interior cleaning, touch-ups, debris removal or exterior attention. Share the work you need and your desired date so we can discuss the project and a custom quote.' },
       { heading: 'For Property Managers and Rental Owners', body: 'We welcome requests from landlords and property managers. Include your checklist, property location and number of units, along with any access or reporting requirements.' },
-      { heading: 'Austin and Nearby Communities', body: 'We consider requests in Austin, Hutto, Taylor, Round Rock, Pflugerville, Manor, Jarrell and surrounding areas, generally within about 50 miles of Austin. Ask us to confirm availability for your property.' },
+      { heading: 'Austin and Nearby Communities', body: 'We consider requests across the Austin metro area and surrounding areas, generally within about 50 miles of Austin. Ask us to confirm availability for your property.' },
       { heading: 'Scope and Scheduling', body: 'The work, price and schedule depend on the property and availability. Maintain It Bandits LLC is fully licensed and insured, and we respond within 24 hours.' },
     ],
     faqs: [
