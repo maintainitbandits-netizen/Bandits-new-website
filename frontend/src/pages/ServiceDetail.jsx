@@ -2,7 +2,8 @@ import React from 'react';
 import { Link, useParams, Navigate } from 'react-router-dom';
 import { ArrowRight, Phone, Check, ShieldCheck, Clock, DollarSign, MapPin } from 'lucide-react';
 import { SERVICES, COMPANY, SERVICE_AREAS } from '../mock';
-import { SERVICE_SEO } from '../seo';
+import { SERVICE_SEO, SERVICE_AREAS_DETAIL } from '../seo';
+import { withCity } from '../data/serviceCity';
 import { MAKE_READY_AREAS, MAKE_READY_AREA_INTRO } from '../data/makeReady';
 import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
@@ -18,6 +19,7 @@ const ServiceDetail = () => {
   const svc = SERVICES.find(s => s.slug === slug);
   if (!svc) return <Navigate to="/services" replace />;
   const seo = SERVICE_SEO[slug] || {};
+  const austinMeta = SERVICE_AREAS_DETAIL['austin'];
   const isRental = slug === 'make-ready-services' || slug === 'tenant-turnover-services';
   const isPainting = slug === 'interior-painting' || slug === 'exterior-painting';
   const quoteLink = isRental || isPainting ? `/contact?service=${slug}` : '/contact';
@@ -176,8 +178,8 @@ const ServiceDetail = () => {
           <div className="max-w-4xl mx-auto px-5 lg:px-8 space-y-12">
             {seo.longContent.map((block, i) => (
               <article key={i} className="prose-invert">
-                <h2 className="font-serif text-3xl md:text-4xl text-white">{block.heading}</h2>
-                <p className="text-neutral-300 mt-4 leading-relaxed text-lg">{block.body}</p>
+                <h2 className="font-serif text-3xl md:text-4xl text-white">{withCity(block.heading, austinMeta)}</h2>
+                <p className="text-neutral-300 mt-4 leading-relaxed text-lg">{withCity(block.body, austinMeta)}</p>
               </article>
             ))}
           </div>
@@ -210,10 +212,10 @@ const ServiceDetail = () => {
               {seo.faqs.map((f, i) => (
                 <details key={i} className="bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl p-6 group">
                   <summary className="cursor-pointer text-white font-semibold flex justify-between items-center list-none">
-                    <span>{f.q}</span>
+                    <span>{withCity(f.q, austinMeta)}</span>
                     <span className="text-green-400 group-open:rotate-45 transition-transform text-2xl leading-none">+</span>
                   </summary>
-                  <p className="mt-4 text-neutral-300 leading-relaxed">{f.a}</p>
+                  <p className="mt-4 text-neutral-300 leading-relaxed">{withCity(f.a, austinMeta)}</p>
                 </details>
               ))}
             </div>
