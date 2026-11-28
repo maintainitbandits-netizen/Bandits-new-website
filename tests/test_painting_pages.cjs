@@ -16,6 +16,7 @@ const skip = { skip: !(playwright && chromium && build && fs.existsSync(path.joi
 const origin = 'https://www.maintainitbandits.com';
 const content = require('../frontend/src/data/paintingServices.json');
 const projects = require('../frontend/src/data/paintingProjects.json');
+const exteriorProjects = require('../frontend/src/data/exteriorPaintingProjects.json');
 const slugs = ['interior-painting', 'exterior-painting'];
 
 async function makeBrowser() {
@@ -104,19 +105,23 @@ test('both painting pages are responsive, truthful, indexable and route to prese
           const hero = page.locator('section').filter({ has: page.locator('h1') }).first();
           assert.equal(await hero.locator('img').getAttribute('src'), service.image);
           assert.equal(await hero.locator('img').getAttribute('alt'), service.imageAlt);
-          if (slug === 'interior-painting') {
-            assert.equal(await page.locator('#interior-painting-photos img').count(), 6);
-            const paths = await page.locator('#interior-painting-photos img').evaluateAll(images => images.map(image => image.getAttribute('src')));
-            assert.deepEqual(paths, projects.map(project => project.image));
-            assert.match(await page.locator('#interior-painting-photos').innerText(), /completed interior painting work/i);
-            for (const image of await page.locator('#interior-painting-photos img').all()) {
-              await image.scrollIntoViewIfNeeded();
-              await image.evaluate(element => element.decode());
-              assert.equal(await image.evaluate(element => element.naturalWidth), 1320);
-            }
-          } else {
-            assert.equal(await page.locator('#interior-painting-photos').count(), 0);
-            assert.match(await hero.innerText(), /Illustration, not a project photo/);
+          const ownProjects = slug === 'interior-painting' ? projects : exteriorProjects;
+          const photoSection = page.locator(`#${slug}-photos`);
+          assert.equal(await photoSection.locator('img').count(), ownProjects.length);
+          const paths = await photoSection.locator('img').evaluateAll(images => images.map(image => image.getAttribute('src')));
+          assert.deepEqual(paths, ownProjects.map(project => project.image));
+          assert.match(await photoSection.innerText(), new RegExp(`completed ${slug.split('-')[0]} painting work`, 'i'));
+          const otherSlug = slug === 'interior-painting' ? 'exterior-painting' : 'interior-painting';
+          assert.equal(await page.locator(`#${otherSlug}-photos`).count(), 0);
+          assert.doesNotMatch(await hero.innerText(), /Illustration, not a project photo/i);
+          for (const image of await photoSection.locator('img').all()) {
+            await image.scrollIntoViewIfNeeded();
+            await image.evaluate(element => element.decode());
+            assert.equal(await image.evaluate(element => element.naturalWidth), 1320);
+          }
+          if (slug === 'exterior-painting') {
+            const aspect = await hero.locator('img').evaluate(img => ({ rendered: img.clientWidth / img.clientHeight, original: img.naturalWidth / img.naturalHeight }));
+            assert.ok(Math.abs(aspect.rendered - aspect.original) < 0.03, 'Exterior hero shows the full photo without cropping');
           }
           assert.match(await page.locator('body').innerText(), /free estimate/i);
           assert.doesNotMatch(await page.locator('body').innerText(), /\$\s*\d|\b\d+\s*%\s*(?:off|savings)/i);
@@ -148,12 +153,11 @@ test('the no-JavaScript snapshots expose correct content, metadata, images and q
       assert.equal(await page.locator('meta[property="og:image"]').getAttribute('content'), origin + service.image);
       assert.ok(await page.locator(`a[href="/contact?service=${slug}"]`).count() >= 1);
       assert.equal((await schemas(page)).filter(schema => schema['@type'] === 'FAQPage').length, 1);
-      if (slug === 'interior-painting') {
-        for (const project of projects) assert.ok(await page.locator(`img[src="${project.image}"]`).count() >= 1);
-      } else {
-        assert.match(await page.locator('body').innerText(), /Illustration, not a project photo/);
-        for (const project of projects) assert.equal(await page.locator(`img[src="${project.image}"]`).count(), 0);
-      }
+      const ownProjects = slug === 'interior-painting' ? projects : exteriorProjects;
+      const otherProjects = slug === 'interior-painting' ? exteriorProjects : projects;
+      for (const project of ownProjects) assert.ok(await page.locator(`img[src="${project.image}"]`).count() >= 1);
+      for (const project of otherProjects) assert.equal(await page.locator(`img[src="${project.image}"]`).count(), 0);
+      assert.doesNotMatch(await page.locator('body').innerText(), /Illustration, not a project photo/i);
       await noOverflow(page, `snapshot ${slug}`);
     }
     assert.deepEqual(state.calls, []);
@@ -193,22 +197,33 @@ test('painting is discoverable in navigation, services, gallery, pricing, areas,
         await goto(page, '/services');
         for (const slug of slugs) assert.ok(await page.locator(`a[href="/services/${slug}"]`).count() >= 1);
         const exteriorCard = page.locator('a[href="/services/exterior-painting"]').filter({ has: page.locator('img') }).first();
-        assert.match(await exteriorCard.innerText(), /Illustration, not a project photo/);
+        assert.equal(await exteriorCard.locator('img').getAttribute('src'), content['exterior-painting'].service.image);
+        assert.doesNotMatch(await exteriorCard.innerText(), /Illustration, not a project photo/i);
         await noOverflow(page, `services ${width}`);
 
         await goto(page, '/gallery');
         await page.getByRole('button', { name: 'Painting', exact: true }).click();
         assert.equal(await page.getByRole('button', { name: 'Painting', exact: true }).getAttribute('aria-pressed'), 'true');
         assert.equal(await page.locator('img[src^="/gallery/interior-painting-"]').count(), 6);
+        assert.equal(await page.locator('img[src^="/gallery/exterior-painting-"]').count(), 3);
         assert.equal(await page.locator('img[src="/gallery/exterior-painting-illustration.jpg"]').count(), 0);
+        for (const project of exteriorProjects) {
+          const image = page.locator(`img[src="${project.image}"]`);
+          assert.equal(await image.count(), 1);
+          assert.equal(await image.getAttribute('alt'), project.imageAlt);
+          await image.scrollIntoViewIfNeeded();
+          await image.evaluate(element => element.decode());
+          assert.equal(await image.evaluate(element => element.naturalWidth), 1320);
+        }
         await noOverflow(page, `gallery ${width}`);
 
         await goto(page, '/pricing');
         for (const slug of slugs) assert.ok(await page.locator(`a[href="/contact?service=${slug}"]`).count() >= 1);
         await goto(page, '/service-areas/hutto');
         for (const slug of slugs) assert.ok(await page.locator(`a[href="/services/${slug}/hutto"]`).count() >= 1);
-        const areaArt = page.locator('a[href="/services/exterior-painting/hutto"]').first();
-        assert.match(await areaArt.innerText(), /Illustration, not a project photo/);
+        const areaPhoto = page.locator('a[href="/services/exterior-painting/hutto"]').first();
+        assert.equal(await areaPhoto.locator('img').getAttribute('src'), content['exterior-painting'].service.image);
+        assert.doesNotMatch(await areaPhoto.innerText(), /Illustration, not a project photo/i);
         await goto(page, '/make-ready-turnovers');
         const rentalCallout = page.locator('div').filter({ has: page.getByRole('heading', { name: 'Need painting at your rental?' }) }).last();
         for (const slug of slugs) assert.ok(await rentalCallout.locator(`a[href="/services/${slug}"]`).count() >= 1);
@@ -271,7 +286,8 @@ test('painting quote modes retain service, city and project details in locally m
       try {
         await goto(page, '/services/exterior-painting/hutto');
         const hero = page.locator('section').filter({ has: page.locator('h1') });
-        assert.match(await hero.innerText(), /Illustration, not a project photo/);
+        assert.equal(await hero.locator('img').getAttribute('src'), content['exterior-painting'].service.image);
+        assert.doesNotMatch(await hero.innerText(), /Illustration, not a project photo/i);
         await hero.locator('a[href="/contact?service=exterior-painting&city=hutto"]').click();
         assert.equal(await page.getByRole('button', { name: 'Exterior Painting', exact: true }).getAttribute('aria-pressed'), 'true');
         await next(page);

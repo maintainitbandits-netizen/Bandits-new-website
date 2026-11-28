@@ -12,6 +12,7 @@ import ServiceImageDisclosure from '../components/ServiceImageDisclosure';
 import { GALLERY } from '../data/gallery';
 import paintingServices from '../data/paintingServices.json';
 import interiorPaintingProjects from '../data/paintingProjects.json';
+import exteriorPaintingProjects from '../data/exteriorPaintingProjects.json';
 
 const ServiceDetail = () => {
   const { slug } = useParams();
@@ -20,6 +21,8 @@ const ServiceDetail = () => {
   const seo = SERVICE_SEO[slug] || {};
   const isRental = slug === 'make-ready-services' || slug === 'tenant-turnover-services';
   const isPainting = slug === 'interior-painting' || slug === 'exterior-painting';
+  const paintingProjects = slug === 'interior-painting' ? interiorPaintingProjects : slug === 'exterior-painting' ? exteriorPaintingProjects : null;
+  const paintingType = slug === 'interior-painting' ? 'interior' : 'exterior';
   const quoteLink = isRental || isPainting ? `/contact?service=${slug}` : '/contact';
   const sodProject = slug === 'sod-installation' ? GALLERY.find(project => project.id === 213) : null;
 
@@ -99,7 +102,7 @@ const ServiceDetail = () => {
             </div>
           </div>
           <div className="relative">
-            <img src={svc.image} alt={svc.imageAlt || `${svc.title} in Austin TX`} className="w-full rounded-2xl border border-[#1a1a1a] aspect-[4/3] object-cover" />
+            <img src={svc.image} alt={svc.imageAlt || `${svc.title} in Austin TX`} className={`w-full rounded-2xl border border-[#1a1a1a] ${slug === 'exterior-painting' ? 'h-auto' : 'aspect-[4/3] object-cover'}`} />
             <ServiceImageDisclosure label={svc.imageLabel} />
           </div>
         </div>
@@ -119,21 +122,21 @@ const ServiceDetail = () => {
         </section>
       )}
 
-      {slug === 'interior-painting' && (
-        <section id="interior-painting-photos" className="py-20 bg-[#080808] border-b border-[#161616]">
+      {paintingProjects && (
+        <section id={`${slug}-photos`} className="py-20 bg-[#080808] border-b border-[#161616]">
           <div className="max-w-6xl mx-auto px-5 lg:px-8">
             <div className="max-w-2xl">
               <span className="chip inline-flex px-4 py-1.5 rounded-full text-xs tracking-widest font-medium uppercase">Our Project Photos</span>
-              <h2 className="font-serif text-3xl md:text-4xl text-white mt-5">See our interior painting work</h2>
-              <p className="text-neutral-300 mt-4 leading-relaxed">These photos show completed interior painting work by Maintain It Bandits. Every property is different; tell us what you would like painted.</p>
+              <h2 className="font-serif text-3xl md:text-4xl text-white mt-5">See our {paintingType} painting work</h2>
+              <p className="text-neutral-300 mt-4 leading-relaxed">These photos show completed {paintingType} painting work by Maintain It Bandits. Every property is different; tell us what you would like painted.</p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-10">
-              {interiorPaintingProjects.map(project => (
+              {paintingProjects.map(project => (
                 <figure key={project.id} className="overflow-hidden rounded-2xl border border-[#252525] bg-[#0f0f0f]">
                   <div className="aspect-[4/3] bg-[#111]">
                     <img src={project.image} alt={project.imageAlt} loading="lazy" className="w-full h-full object-contain" />
                   </div>
-                  <figcaption className="px-5 py-4 text-sm font-medium text-neutral-200">{project.title.replace('Interior Painting: ', '')}</figcaption>
+                  <figcaption className="px-5 py-4 text-sm font-medium text-neutral-200">{project.title.replace(`${svc.title}: `, '')}</figcaption>
                 </figure>
               ))}
             </div>

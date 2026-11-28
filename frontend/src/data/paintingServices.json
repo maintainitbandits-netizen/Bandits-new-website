@@ -59,9 +59,8 @@
     "title": "Exterior Painting",
     "service": {
       "short": "Discuss exterior painting and touch-ups for your property. Share the surfaces, condition and preferred timing for a free estimate.",
-      "image": "/gallery/exterior-painting-illustration.jpg",
-      "imageAlt": "Illustration of a house and painting supplies, not a project photo",
-      "imageLabel": "Illustration, not a project photo",
+      "image": "/gallery/exterior-painting-two-story.jpg",
+      "imageAlt": "Completed exterior painting work on a two-story home",
       "description": "Looking to refresh the outside of your home or rental? Maintain It Bandits offers exterior painting in the Austin area. Tell us which surfaces need attention, their condition and your goals so we can discuss the work and a free estimate.",
       "included": [
         "Siding, trim, doors or other exterior surfaces to discuss",

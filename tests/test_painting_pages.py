@@ -24,6 +24,7 @@ PUBLIC = FRONTEND / 'public'
 ORIGIN = 'https://www.maintainitbandits.com'
 CONTENT = json.loads((SRC / 'data/paintingServices.json').read_text())
 PROJECTS = json.loads((SRC / 'data/paintingProjects.json').read_text())
+EXTERIOR_PROJECTS = json.loads((SRC / 'data/exteriorPaintingProjects.json').read_text())
 AREAS = json.loads((SRC / 'data/makeReadyContent.json').read_text())['areas']
 SLUGS = ('interior-painting', 'exterior-painting')
 
@@ -37,6 +38,9 @@ class PaintingPagesTests(unittest.TestCase):
             'interior-painting-living-room.jpg': ((1320, 721), 'c4f8064abf529af3957cfe6d98586f90bd385c1b174f8547587e4f7c37ba6ea9'),
             'interior-painting-bedroom.jpg': ((1320, 721), '189800d36fe95635b11cee3e17c21c7e54681cff2e48234799d86fcc31d632ed'),
             'interior-painting-living-view.jpg': ((1320, 954), 'd2c245ac1e954bbb5d2aee16e345eb82bc097677f45d8fb2cef55172b70e87b3'),
+            'exterior-painting-two-story.jpg': ((1320, 720), 'fb782eb8dd1081f421a7b923c1bdd332a73b635c52b6057b3809ade1913e808d'),
+            'exterior-painting-brick-home.jpg': ((1320, 710), '63453ead7198396d503a80021ef11b732f7cd7f707d3060c54fc7105220a95a6'),
+            'exterior-painting-porch-home.jpg': ((1320, 858), '3a1bb576ecf4d1f837569c4bc2ca6c7924b7823a290e1d7ab51e3aff8a7a4fb9'),
             'exterior-painting-illustration.jpg': ((1376, 768), 'cc2f29823787a8899c9463700c7ffe5f59def71d70173d605da1e2d931e319a2'),
         }
         for name, (dimensions, digest) in media.items():
@@ -50,24 +54,29 @@ class PaintingPagesTests(unittest.TestCase):
                 for marker in (0xe1, 0xed, 0xfe):
                     self.assertNotIn(marker, markers, 'No EXIF/XMP, IPTC or JPEG comments')
 
-    def test_photos_are_only_described_as_interior_work(self):
+    def test_photos_are_described_as_the_correct_painting_work(self):
         self.assertEqual(len(PROJECTS), 6)
-        self.assertEqual(len({project['id'] for project in PROJECTS}), 6)
-        self.assertEqual(len({project['image'] for project in PROJECTS}), 6)
-        for project in PROJECTS:
-            self.assertEqual(project['category'], 'Painting')
-            self.assertEqual(project['badge'], 'Project Photo')
-            self.assertTrue(project['fullFrame'])
-            self.assertIn('interior painting', project['imageAlt'].lower())
-            self.assertNotIn('location', project)
-            self.assertNotRegex(json.dumps(project), r'\b(?:Austin|Hutto|TX|2026|2027)\b|\$\s*\d')
-            self.assertTrue((PUBLIC / project['image'].lstrip('/')).is_file())
+        self.assertEqual(len(EXTERIOR_PROJECTS), 3)
+        all_projects = PROJECTS + EXTERIOR_PROJECTS
+        self.assertEqual(len({project['id'] for project in all_projects}), len(all_projects))
+        self.assertEqual(len({project['image'] for project in all_projects}), len(all_projects))
+        for kind, projects in (('interior', PROJECTS), ('exterior', EXTERIOR_PROJECTS)):
+            for project in projects:
+                with self.subTest(project=project['id']):
+                    self.assertEqual(project['category'], 'Painting')
+                    self.assertEqual(project['badge'], 'Project Photo')
+                    self.assertTrue(project['fullFrame'])
+                    self.assertIn(f'{kind} painting', project['imageAlt'].lower())
+                    self.assertNotIn('location', project)
+                    self.assertNotRegex(json.dumps(project), r'\b(?:Austin|Hutto|TX|2026|2027)\b|\$\s*\d')
+                    self.assertTrue((PUBLIC / project['image'].lstrip('/')).is_file())
         exterior = CONTENT['exterior-painting']['service']
-        self.assertIn('illustration', exterior['image'].lower())
-        self.assertIn('illustration', exterior['imageAlt'].lower())
-        self.assertIn('not a project photo', exterior['imageLabel'].lower())
-        self.assertNotIn(exterior['image'], {project['image'] for project in PROJECTS})
-        self.assertIn('...paintingProjects', (SRC / 'data/gallery.js').read_text())
+        self.assertEqual(exterior['image'], EXTERIOR_PROJECTS[0]['image'])
+        self.assertEqual(exterior['imageAlt'], EXTERIOR_PROJECTS[0]['imageAlt'])
+        self.assertNotIn('imageLabel', exterior, 'A real project photo must not be labeled as an illustration')
+        gallery = (SRC / 'data/gallery.js').read_text()
+        self.assertIn('...paintingProjects', gallery)
+        self.assertIn('...exteriorPaintingProjects', gallery)
 
     def test_services_have_consistent_names_useful_content_and_no_invented_prices(self):
         mock = (SRC / 'mock.js').read_text()
@@ -118,7 +127,7 @@ class PaintingPagesTests(unittest.TestCase):
         self.assertEqual(rewrites['/crm'], '/crm.html')
         self.assertEqual(rewrites['/make-ready-turnovers'], '/_prerendered/make-ready-turnovers.html')
 
-    def test_snapshots_match_shared_content_and_disclose_exterior_art(self):
+    def test_snapshots_match_shared_content_and_expose_the_correct_project_photos(self):
         with tempfile.TemporaryDirectory() as temp:
             shutil.copyfile(PUBLIC / 'index.html', Path(temp) / 'index.html')
             subprocess.run(['node', str(FRONTEND / 'scripts/prerender-painting.cjs')],
@@ -141,8 +150,7 @@ class PaintingPagesTests(unittest.TestCase):
                     }.items():
                         self.assertEqual(parser.meta[key], [value], key)
                     self.assertIn('/contact?service=' + slug, parser.links)
-                    if slug == 'interior-painting':
-                        self.assertIn('/gallery', parser.links)
+                    self.assertIn('/gallery', parser.links)
                     service = next(s for s in parser.schemas if s.get('@type') == 'Service')
                     self.assertEqual(service['serviceType'], page['title'])
                     self.assertEqual(service['description'], page['service']['description'])
@@ -158,12 +166,12 @@ class PaintingPagesTests(unittest.TestCase):
                         self.assertIn(block['heading'], visible)
                         self.assertIn(block['body'], visible)
                     srcs = [image['src'] for image in parser.images]
-                    if slug == 'interior-painting':
-                        for project in PROJECTS:
-                            self.assertIn(project['image'], srcs)
-                    else:
-                        self.assertIn(page['service']['imageLabel'], visible)
-                        self.assertFalse(set(srcs) & {project['image'] for project in PROJECTS})
+                    own, other = (PROJECTS, EXTERIOR_PROJECTS) if slug == 'interior-painting' else (EXTERIOR_PROJECTS, PROJECTS)
+                    for project in own:
+                        self.assertIn(project['image'], srcs)
+                    self.assertFalse(set(srcs) & {project['image'] for project in other})
+                    self.assertNotIn('Illustration, not a project photo', visible)
+                    self.assertIn(f"completed {slug.split('-')[0]} painting work", visible.lower())
 
 
 def areas_with_pages():
