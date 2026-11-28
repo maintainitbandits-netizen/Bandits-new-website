@@ -1,3 +1,5 @@
+import { SERVICE_AREAS_DETAIL } from '../seo';
+
 // Questions for a useful quote, tailored to the service rather than borrowed
 // from a city's lawn-care introduction. These are examples, not fixed scope.
 export const SERVICE_CITY_REQUEST_DETAILS = {
@@ -31,4 +33,54 @@ export const SERVICE_CITY_NOTES = {
     heading: 'Mowing Austin Lawns, Season by Season',
     body: 'Mowing in Austin is about more than a weekly cut \u2014 it is about matching the cut to the grass and the season. Bermuda, St. Augustine, and Zoysia each grow differently through the Central Texas heat, so most Austin lawns do best on a weekly schedule from April through September and shift to bi-weekly in the cooler months. Every visit includes precise edging along walkways, trimming around obstacles, and blowing hard surfaces clean, and we typically mulch clippings back into the lawn to return nutrients to the soil.',
   },
+};
+
+// ---- City-name swapping for shared SEO copy ---------------------------
+// Phrases where "Austin" names the region or home base — not the page's
+// city. These are shielded from the swap and restored verbatim afterwards,
+// so "Austin metro area" never becomes "Round Rock metro area".
+const PROTECTED_PHRASES = [
+  'Austin metro area',
+  'Greater Austin',
+  '50 miles of Austin',
+];
+
+// Compact a ZIP list into ranges: ['78664','78665','78680'] -> '78664\u201378665, 78680'
+const compactZips = (zips = []) => {
+  const nums = [...new Set(zips.map(Number))].sort((a, b) => a - b);
+  if (!nums.length) return '';
+  const parts = [];
+  let start = nums[0];
+  let prev = nums[0];
+  for (let i = 1; i <= nums.length; i++) {
+    const n = nums[i];
+    if (n === prev + 1) { prev = n; continue; }
+    parts.push(start === prev ? String(start) : `${start}\u2013${prev}`);
+    start = n;
+    prev = n;
+  }
+  return parts.join(', ');
+};
+
+// The other service-area cities, in site order: 'A, B, and C'.
+const otherCities = (cityName) => {
+  const names = Object.values(SERVICE_AREAS_DETAIL).map((c) => c.name).filter((n) => n !== cityName);
+  if (names.length === 0) return '';
+  if (names.length === 1) return names[0];
+  return `${names.slice(0, -1).join(', ')}, and ${names[names.length - 1]}`;
+};
+
+// Swap "Austin" for the page's city in shared SEO copy. Region references
+// stay untouched, and {CITY_ZIPS} / {OTHER_CITIES} tokens expand from the
+// page's own city data (its ZIPs and the other service-area cities).
+export const withCity = (text, cityMeta) => {
+  if (!text) return text;
+  let out = text;
+  const shields = PROTECTED_PHRASES.map((_, i) => `\u0000${i}\u0000`);
+  PROTECTED_PHRASES.forEach((phrase, i) => { out = out.split(phrase).join(shields[i]); });
+  out = out.replace(/Austin TX/g, `${cityMeta.name} TX`).replace(/Austin/g, cityMeta.name);
+  out = out.replace(/\{CITY_ZIPS\}/g, compactZips(cityMeta.zips));
+  out = out.replace(/\{OTHER_CITIES\}/g, otherCities(cityMeta.name));
+  PROTECTED_PHRASES.forEach((phrase, i) => { out = out.split(shields[i]).join(phrase); });
+  return out;
 };
