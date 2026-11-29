@@ -117,8 +117,17 @@
         <noscript>You need to enable JavaScript to run this app.</noscript>
         <div id="root"></div>
 
-        <!-- PostHog (unchanged) -->
+        <!-- PostHog (speed round 2 — DEFERRED): the loader + init used to run
+             synchronously during parse, which put the 386 KiB array.js download on the
+             critical path (whole 390 KiB cache-lifetimes flag + biggest render-blocker).
+             It now runs once the browser is idle (requestIdleCallback, 3s timeout) or on
+             window load where idle callbacks are unsupported. The loader and init call
+             are byte-identical inside loadPostHog(), so analytics still init the same
+             way — just after first paint instead of before it. -->
         <script>
+            function loadPostHog() {
+                if (window.__posthogLoaded) return;
+                window.__posthogLoaded = true;
             !(function (t, e) {
                 var o, n, p, r;
                 e.__SV ||
@@ -167,6 +176,12 @@
                     capturePerformance: false,
                 },
             });
+            }
+            if ('requestIdleCallback' in window) {
+                requestIdleCallback(loadPostHog, { timeout: 3000 });
+            } else {
+                window.addEventListener('load', loadPostHog);
+            }
         </script>
     </body>
 </html>
