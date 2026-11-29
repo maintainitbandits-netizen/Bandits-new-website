@@ -14,7 +14,12 @@ const projectsByService = {
 const areas = JSON.parse(fs.readFileSync(path.join(appRoot, 'src/data/makeReadyContent.json'), 'utf8')).areas;
 const site = 'https://www.maintainitbandits.com';
 const company = 'Maintain It Bandits LLC';
-const original = fs.readFileSync(path.join(buildDir, 'index.html'), 'utf8');
+// The postbuild jsdom prerender (scripts/prerender.js) overwrites
+// build/index.html with the rendered homepage, so the pristine shell is
+// preserved at .prerender-shell.html for this script. Fall back to
+// build/index.html when run standalone after a plain build.
+const shellPath = path.join(appRoot, '.prerender-shell.html');
+const original = fs.readFileSync(fs.existsSync(shellPath) ? shellPath : path.join(buildDir, 'index.html'), 'utf8');
 const esc = value => String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
 const relatedTitles = {
   'interior-painting': 'Interior Painting', 'exterior-painting': 'Exterior Painting',

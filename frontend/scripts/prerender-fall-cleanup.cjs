@@ -10,7 +10,12 @@ const site = 'https://www.maintainitbandits.com';
 const company = 'Maintain It Bandits LLC';
 const url = `${site}/blog/${post.slug}`;
 const image = new URL(post.image, site).href;
-let html = fs.readFileSync(path.join(buildDir, 'index.html'), 'utf8');
+// The postbuild jsdom prerender (scripts/prerender.js) overwrites
+// build/index.html with the rendered homepage, so the pristine shell is
+// preserved at .prerender-shell.html for this script. Fall back to
+// build/index.html when run standalone after a plain build.
+const shellPath = path.join(appRoot, '.prerender-shell.html');
+let html = fs.readFileSync(fs.existsSync(shellPath) ? shellPath : path.join(buildDir, 'index.html'), 'utf8');
 
 const escapeHtml = value => String(value).replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',

@@ -11,7 +11,12 @@ const site = 'https://www.maintainitbandits.com';
 const url = `${site}/make-ready-turnovers`;
 const image = new URL(content.meta.image, site).href;
 const quote = '/contact?service=make-ready-services';
-let html = fs.readFileSync(path.join(buildDir, 'index.html'), 'utf8');
+// The postbuild jsdom prerender (scripts/prerender.js) overwrites
+// build/index.html with the rendered homepage, so the pristine shell is
+// preserved at .prerender-shell.html for this script. Fall back to
+// build/index.html when run standalone after a plain build.
+const shellPath = path.join(appRoot, '.prerender-shell.html');
+let html = fs.readFileSync(fs.existsSync(shellPath) ? shellPath : path.join(buildDir, 'index.html'), 'utf8');
 const esc = value => String(value).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
 
 function replaceMeta(attribute, key, value) {
