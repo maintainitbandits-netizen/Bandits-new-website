@@ -5,6 +5,7 @@ import { SERVICES, COMPANY } from '../mock';
 import { SERVICE_AREAS_DETAIL, SERVICE_SEO } from '../seo';
 import { serviceCityIntro, SERVICE_CITY_NOTES, withCity } from '../data/serviceCity';
 import { SERVICE_CITY_DESCRIPTIONS } from '../data/serviceCityDescriptions';
+import { SERVICE_CITY_TITLE_OVERRIDES } from '../data/serviceCityTitleOverrides';
 import { SERVICE_CITY_LONGFORM } from '../data/serviceCityLongForm';
 import { BLOG_POSTS } from '../data/blog';
 import { BUSINESS_SCHEMA_ID } from '../config/site';
@@ -37,9 +38,11 @@ const ServiceCityDetail = () => {
   // Drop "LLC" from the brand suffix only when the title would otherwise
   // run over 60 characters in search results; the service and city stay
   // first, so truncation never cuts the keywords.
-  const title = baseTitle.length > 60
+  // A per-combo override wins when the title would still run over 60 even
+  // after the LLC drop (see data/serviceCityTitleOverrides.js).
+  const title = SERVICE_CITY_TITLE_OVERRIDES[`${slug}/${city}`] || (baseTitle.length > 60
     ? baseTitle.replace(' | Maintain It Bandits LLC', ' | Maintain It Bandits')
-    : baseTitle;
+    : baseTitle);
   const description = SERVICE_CITY_DESCRIPTIONS[`${slug}/${city}`] || withCity(seo.metaDesc, cityMeta) || `Explore ${svc.title.toLowerCase()} in ${cityMeta.fullName}. Fully licensed and insured. Request an estimate and confirm availability for your property.`;
   const quoteLink = `/contact?service=${slug}&city=${city}`;
 
