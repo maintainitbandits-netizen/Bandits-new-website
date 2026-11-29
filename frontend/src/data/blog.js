@@ -14,6 +14,8 @@ export const BLOG_POSTS = [
     readTime: '4 min read',
     category: 'Seasonal',
     image: '/gallery/fresh-mow-stripes-after.jpg',
+    imageWidth: 1200,
+    imageHeight: 900,
     imageAlt: 'Freshly mowed lawn with clean stripes',
     keywords: 'winter lawn care Austin, dormant grass Austin TX, winter lawn tips Central Texas, Bermuda dormant winter',
     content: [
@@ -51,6 +53,8 @@ export const BLOG_POSTS = [
     readTime: '4 min read',
     category: 'Seasonal',
     image: '/gallery/nashville-christmas-lights-2.jpg',
+    imageWidth: 720,
+    imageHeight: 960,
     imageAlt: 'Warm-white Christmas lights along the rooflines of a white house at night',
     keywords: 'Christmas light installation Austin, holiday lights Austin TX, Christmas lights installer Austin',
     content: [
@@ -93,7 +97,9 @@ export const BLOG_POSTS = [
     readTime: '4 min read',
     category: 'Make Ready & Turnovers',
     image: '/gallery/riverview-junk-removal-1.jpg',
-    imageAlt: 'Home ready for new tenants after a make-ready',
+    imageWidth: 554,
+    imageHeight: 554,
+    imageAlt: 'Room before and after junk removal: piled trash bags at left, empty room at right',
     keywords: 'holiday turnover Austin, rental turnover December, make ready Austin TX, property manager turnover Austin',
     content: [
       { type: 'p', text: 'Holiday move-outs and January move-ins can leave a short window for a rental turnover. Share your move-out date, desired ready date and checklist as early as possible so the work and availability can be discussed.' },
@@ -132,6 +138,8 @@ export const BLOG_POSTS = [
     readTime: '4 min read',
     category: 'Home Services',
     image: '/gallery/house-exterior-fresh-mulch-beds.jpg',
+    imageWidth: 1189,
+    imageHeight: 862,
     imageAlt: 'Fresh mulch beds and a green lawn in front of a home',
     keywords: 'curb appeal Austin, sell home Austin curb appeal, listing prep Austin TX, exterior cleaning before listing',
     content: [
@@ -169,6 +177,9 @@ export const BLOG_POSTS = [
     readTime: '4 min read',
     category: 'Make Ready & Turnovers',
     image: '/gallery/miami-house-cleaning-1.jpg',
+    imageAlt: 'Clean bathroom vanity and sink after a deep clean',
+    imageWidth: 720,
+    imageHeight: 960,
     keywords: 'make ready checklist Austin, rental make ready checklist, make ready services Austin TX, landlord checklist between tenants',
     content: [
       { type: 'p', text: 'A useful make-ready starts with a clear list. After move-out, walk through the property, note its condition and decide what must be done before the next tenant. This checklist is a starting point; the right scope depends on the unit and your requirements.' },
@@ -200,6 +211,8 @@ export const BLOG_POSTS = [
     readTime: '4 min read',
     category: 'Make Ready & Turnovers',
     image: '/gallery/atlanta-cleaning-bedroom.jpg',
+    imageWidth: 720,
+    imageHeight: 960,
     imageAlt: 'Empty clean bedroom with vacuumed carpet after a make-ready clean',
     keywords: 'make ready cost Austin, how much does a make ready cost, turnover cost Austin TX, make ready pricing, rental turnover cost Austin',
     content: [
@@ -231,6 +244,9 @@ export const BLOG_POSTS = [
     readTime: '4 min read',
     category: 'Make Ready & Turnovers',
     image: '/gallery/riverview-junk-removal-1.jpg',
+    imageAlt: 'Room before and after junk removal: piled trash bags at left, empty room at right',
+    imageWidth: 554,
+    imageHeight: 554,
     keywords: 'tenant turnover timeline, how long does a turnover take, turnover planning Austin, rental turnover services Austin TX',
     content: [
       { type: 'p', text: 'A turnover schedule depends on the condition of the rental, the work needed, access, materials and the availability of the people doing the work. Instead of assuming a fixed number of days, plan the sequence around the property and your desired move-in or showing date.' },
@@ -257,6 +273,8 @@ export const BLOG_POSTS = [
     readTime: '6 min read',
     category: 'Lawn Care',
     image: '/gallery/side-yard-landscaping.jpg',
+    imageWidth: 900,
+    imageHeight: 1200,
     imageAlt: 'Lush green St. Augustine lawn in a backyard',
     keywords: 'St Augustine grass Austin, when to plant St Augustine Texas, Austin lawn grass installation',
     content: [
@@ -284,6 +302,8 @@ export const BLOG_POSTS = [
     readTime: "4 min read",
     category: 'Lawn Care',
     image: '/gallery/mower-action.jpg',
+    imageWidth: 900,
+    imageHeight: 1200,
     imageAlt: 'Freshly mowed green backyard with a brick home',
     keywords: 'Austin lawn watering schedule, when to water lawn Austin TX, Austin watering restrictions',
     content: [
@@ -310,6 +330,8 @@ export const BLOG_POSTS = [
     readTime: '8 min read',
     category: 'Landscaping',
     image: '/gallery/patchy-backyard-before.jpg',
+    imageWidth: 736,
+    imageHeight: 965,
     imageAlt: 'Landscape bed with a blooming crepe myrtle, seasonal color, and fresh mulch',
     keywords: 'native Texas plants Austin, drought tolerant plants Austin, low maintenance landscaping Austin',
     content: [
@@ -347,6 +369,8 @@ export const BLOG_POSTS = [
     readTime: '6 min read',
     category: 'Lawn Care',
     image: '/gallery/crepe-myrtle-landscaping.jpg',
+    imageWidth: 900,
+    imageHeight: 1200,
     imageAlt: 'Green lawn and trees in a landscaped backyard',
     keywords: 'best grass Austin TX, Bermuda vs St Augustine, Zoysia grass Austin, sod variety Austin',
     content: [
@@ -372,6 +396,8 @@ export const BLOG_POSTS = [
     readTime: "3 min read",
     category: 'Seasonal',
     image: '/gallery/service-shrub-trimming.jpg',
+    imageWidth: 1200,
+    imageHeight: 1200,
     imageAlt: 'Freshly trimmed hedge along a fence',
     keywords: 'fall lawn care Austin, autumn lawn checklist Texas, winterize lawn Austin',
     content: [
@@ -399,6 +425,8 @@ export const BLOG_POSTS = [
     readTime: '3 min read',
     category: 'Pricing',
     image: '/gallery/longwood-lawn-mow-1.jpg',
+    imageWidth: 960,
+    imageHeight: 720,
     imageAlt: 'Lawn mowing in progress in a front yard',
     keywords: 'lawn care cost Austin TX, lawn mowing quote Austin, sod installation pricing Austin',
     content: [
@@ -426,6 +454,8 @@ export const BLOG_POSTS = [
     readTime: "4 min read",
     category: 'Seasonal',
     image: '/gallery/service-mulching-agave.jpg',
+    imageWidth: 1320,
+    imageHeight: 864,
     imageAlt: 'Fresh mulch bed with agave and stone edging',
     keywords: 'spring lawn care Austin TX, spring lawn treatment Austin, Austin lawn care March April',
     content: [
@@ -453,6 +483,9 @@ export const BLOG_POSTS = [
     readTime: '6 min read',
     category: 'Home Services',
     image: '/gallery/pressure-washing-austin-tx-what-to-know.jpg',
+    imageAlt: 'Before and after of a gutter and fascia cleaned by pressure washing',
+    imageWidth: 1063,
+    imageHeight: 1039,
     keywords: 'pressure washing Austin TX, power washing Austin, driveway cleaning Austin TX, soft wash Austin',
     content: [
       { type: 'p', text: 'Austin\u2019s heat and humidity are great for growing lawns \u2014 and also for growing algae, mold, and mildew on your driveway, patio, and siding. Pressure washing is one of the quickest ways to restore your home\u2019s appearance, but not all pressure washing is equal. Here\u2019s what to look for.' },
@@ -481,8 +514,9 @@ export const BLOG_POSTS = [
     readTime: '7 min read',
     category: 'Landscaping',
     image: '/gallery/atlanta-mulch-shrubs.jpg',
+    imageWidth: 720,
+    imageHeight: 960,
     imageAlt: 'Fresh black mulch bed with burgundy shrubs and stone edging',
-    imageAlt: 'A planted flower bed with dark mulch and a stone border',
     keywords: 'mulching Austin TX, best mulch for Texas, how much mulch Austin, mulch installation Cedar Park Round Rock',
     content: [
       { type: 'p', text: 'Mulch is one of the hardest-working materials in your landscape. It conserves moisture, regulates soil temperature, suppresses weeds, and gives your beds a clean, finished look. But there\u2019s a right and wrong way to mulch in Central Texas \u2014 here\u2019s everything you need to know.' },
@@ -514,6 +548,8 @@ export const BLOG_POSTS = [
     readTime: '7 min read',
     category: 'Cleaning',
     image: '/gallery/service-cleaning.jpg',
+    imageWidth: 1536,
+    imageHeight: 2048,
     imageAlt: 'Empty open-plan living room and kitchen with gleaming wood floors',
     keywords: 'move out cleaning Austin TX, move out cleaning checklist Texas, security deposit cleaning Austin',
     content: [
@@ -543,6 +579,9 @@ export const BLOG_POSTS = [
     readTime: '6 min read',
     category: 'Cleaning',
     image: '/gallery/miami-house-cleaning-1.jpg',
+    imageAlt: 'Clean bathroom vanity and sink after a deep clean',
+    imageWidth: 720,
+    imageHeight: 960,
     keywords: 'move in cleaning Austin TX, professional move in clean Austin, new home cleaning service Austin',
     content: [
       { type: 'p', text: 'You\'ve closed on your new home in Austin. The previous owners have moved out, and the house looks decent. But decent isn\'t the same as clean. Before your furniture goes in and boxes get unpacked, a professional move-in cleaning ensures your new home is truly fresh, sanitized, and yours.' },
@@ -569,6 +608,9 @@ export const BLOG_POSTS = [
     readTime: "3 min read",
     category: 'Cleaning',
     image: '/gallery/nashville-clean-attic-2.jpg',
+    imageAlt: 'Clean empty room with wood floors and skylights after cleanup',
+    imageWidth: 720,
+    imageHeight: 960,
     keywords: 'rodent feces cleanup Austin TX, mouse droppings cleanup Austin, rat cleanup service Texas, rodent sanitation Austin',
     content: [
       { type: "p", text: "Rodent droppings, urine and nesting materials can carry health risks. Avoid disturbing affected areas and review current public-health guidance before deciding how to proceed." },
@@ -591,6 +633,8 @@ export const BLOG_POSTS = [
     readTime: '5 min read',
     category: 'Cleaning',
     image: '/gallery/interior-room-cleanup-before-after.jpg',
+    imageWidth: 1448,
+    imageHeight: 1086,
     imageAlt: 'Before-and-after room comparison showing a cleaned floor',
     keywords: 'deep cleaning Austin TX, house deep clean service Austin, regular vs deep cleaning Texas',
     content: [
@@ -620,6 +664,9 @@ export const BLOG_POSTS = [
     readTime: '3 min read',
     category: 'Cleaning',
     image: '/gallery/orlando-house-cleaning-1.jpg',
+    imageAlt: 'Clean living room with a sectional sofa and rug',
+    imageWidth: 960,
+    imageHeight: 720,
     keywords: 'house cleaning cost Austin TX, move out cleaning quote Austin, deep cleaning quote Austin',
     content: [
       { type: 'p', text: 'Cleaning quotes depend on the property, its condition and the work requested. Share your priorities and the details of the space rather than relying on a fixed price by bedroom count.' },

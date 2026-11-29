@@ -7,11 +7,13 @@ import CTASection from '../components/CTASection';
 import BeforeAfterPhoto from '../components/BeforeAfterPhoto';
 import BeforeAfterSlider from '../components/BeforeAfterSlider';
 
-const Showcase = ({ image, alt, fullFrame, badge = 'Recent Job' }) => (
+const Showcase = ({ image, alt, fullFrame, badge = 'Recent Job', width, height }) => (
   <div className={`relative overflow-hidden rounded-xl bg-[#0a0a0a] ${fullFrame ? '' : 'aspect-[4/5]'}`}>
     <img
       src={image}
       alt={alt}
+      width={width}
+      height={height}
       className={fullFrame ? 'block w-full h-auto' : 'absolute inset-0 w-full h-full object-contain transition-transform duration-700 hover:scale-105'}
       loading="lazy"
     />
@@ -61,7 +63,7 @@ const Gallery = () => {
               {g.type === 'combined' ? (
                 <BeforeAfterPhoto src={g.image} alt={g.imageAlt} caption={g.imageCaption} className="p-3 pb-0" />
               ) : g.type === 'showcase' ? (
-                <Showcase image={g.image} alt={g.imageAlt || g.title} fullFrame={g.fullFrame} badge={g.badge} />
+                <Showcase image={g.image} alt={g.imageAlt || g.title} fullFrame={g.fullFrame} badge={g.badge} width={g.imageWidth} height={g.imageHeight} />
               ) : (
                 <BeforeAfterSlider before={g.before} after={g.after} alt={g.title} beforeAlt={g.beforeAlt} afterAlt={g.afterAlt} aspectRatio={g.imageAspect} imageFit={g.imageFit} />
               )}

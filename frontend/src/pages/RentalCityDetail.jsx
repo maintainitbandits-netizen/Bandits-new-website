@@ -68,7 +68,7 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
 
   return (
     <div>
-      <SEO title={title} description={description} path={path} image={service.image} schema={[schema, faqSchema]} />
+      <SEO title={title} description={description} path={path} image={service.image} imageAlt={service.imageAlt} schema={[schema, faqSchema]} />
       <Breadcrumbs items={[
         { name: 'Make Readys & Turnovers', path: '/make-ready-turnovers' },
         { name: label, path: `/services/${service.slug}` },
@@ -89,7 +89,7 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
               <a href={`tel:${COMPANY.phoneRaw}`} className="btn-dark inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold"><Phone size={18} className="text-green-400" /> {COMPANY.phone}</a>
             </div>
           </div>
-          <img src={service.image} alt="Rental interior" className="w-full aspect-[4/3] object-cover rounded-3xl border border-[#26392a]" />
+          <img src={service.image} alt={service.imageAlt || `${label} in ${cityMeta.fullName}`} width={service.imageWidth} height={service.imageHeight} className="w-full aspect-[4/3] object-cover rounded-3xl border border-[#26392a]" />
         </div>
       </section>
       <section className="py-20">
@@ -144,7 +144,7 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
               {relatedGuides.map(post => (
                 <Link to={`/blog/${post.slug}`} key={post.slug} className="bg-[#0f0f0f] border border-[#222] rounded-2xl overflow-hidden group hover:border-green-500/30 transition-colors">
                   <div className="aspect-[16/10] overflow-hidden">
-                    <img src={post.image} alt={post.imageAlt || post.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
+                    <img src={post.image} alt={post.imageAlt || post.title} width={post.imageWidth} height={post.imageHeight} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
                   </div>
                   <div className="p-5">
                     <h3 className="text-white font-semibold group-hover:text-green-400 transition-colors">{post.title}</h3>

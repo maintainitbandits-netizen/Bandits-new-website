@@ -43,6 +43,9 @@ export const SERVICES = [
     title: 'Lawn Mowing & Maintenance',
     short: 'Weekly & bi-weekly lawn mowing, edging, blowing, and trimming to keep your Austin TX property looking pristine year-round.',
     image: '/gallery/atlanta-lawn-striped.jpg',
+    imageAlt: 'Freshly mowed side yard with light striping along a fence',
+    imageWidth: 960,
+    imageHeight: 432,
     description: 'Our lawn mowing and maintenance services are designed to keep your property looking its best year-round. We use professional-grade equipment and proven techniques to deliver a clean, even cut every time. Our team pays attention to the details - from precise edging along walkways to careful trimming around obstacles.',
     included: [
       'Weekly or bi-weekly mowing schedules',
@@ -65,6 +68,9 @@ export const SERVICES = [
     title: 'Landscaping & Design',
     short: 'Custom landscape design, garden bed installation, mulching, and hardscaping to transform your outdoor space in Austin TX.',
     image: '/gallery/crepe-myrtle-landscaping.jpg',
+    imageAlt: 'Crepe myrtle in a landscaped bed with fresh mulch',
+    imageWidth: 900,
+    imageHeight: 1200,
     description: 'Transform your outdoor space with our complete landscape design and installation services. From native plant gardens to hardscaping features, we create beautiful, low-maintenance landscapes tailored to the Austin climate.',
     included: [
       'Custom landscape design',
@@ -87,6 +93,9 @@ export const SERVICES = [
     title: 'Fertilization & Weed Control',
     short: 'Discuss seasonal lawn fertilization and weed control for your Austin property.',
     image: '/gallery/fresh-mow-stripes-after.jpg',
+    imageAlt: 'Freshly mowed lawn with clean stripes',
+    imageWidth: 1200,
+    imageHeight: 900,
     description: 'Lawn nutrition and weed management depend on grass type, growing conditions and the products used. Share your lawn concerns so we can discuss the work and a quote.',
     included: [
       'Custom fertilization programs',
@@ -110,6 +119,8 @@ export const SERVICES = [
     short: 'Fresh sod installation with premium grass varieties suited for Austin TX climate \u2014 Bermuda, St. Augustine, and Zoysia.',
     image: '/gallery/sod-install-after.jpg',
     imageAlt: 'Front yard after sod installation',
+    imageWidth: 1320,
+    imageHeight: 861,
     description: 'Get an instant lawn with our professional sod installation service. We prepare the soil, install fresh sod, and provide care instructions so your new lawn thrives from day one.',
     included: [
       'Site preparation & grading',
@@ -132,6 +143,9 @@ export const SERVICES = [
     title: 'Property Maintenance',
     short: 'Comprehensive residential and commercial property maintenance for Austin TX \u2014 keeping your entire property in top shape.',
     image: '/gallery/side-yard-landscaping.jpg',
+    imageAlt: 'Freshly mowed side yard with landscaped beds',
+    imageWidth: 900,
+    imageHeight: 1200,
     description: 'From residential homes to commercial properties, we provide comprehensive maintenance services that keep every part of your property looking great and functioning properly.',
     included: [
       'Residential maintenance',
@@ -154,6 +168,9 @@ export const SERVICES = [
     title: 'Cleaning Services',
     short: 'Discuss move-in, move-out and specialty cleanup for your Austin-area property.',
     image: '/gallery/service-cleaning.jpg',
+    imageAlt: 'Empty open-plan living room and kitchen with gleaming wood floors',
+    imageWidth: 1536,
+    imageHeight: 2048,
     description: 'Our professional cleaning services are perfect for move-in/move-out situations and specialty cleanups. We handle the dirty work so you can focus on what matters.',
     included: [
       'Move-in cleaning',
@@ -175,17 +192,24 @@ export const SERVICES = [
     slug: 'interior-painting',
     title: 'Interior Painting',
     ...paintingServices['interior-painting'].service,
+    imageWidth: 1320,
+    imageHeight: 711,
   },
   {
     slug: 'exterior-painting',
     title: 'Exterior Painting',
     ...paintingServices['exterior-painting'].service,
+    imageWidth: 1320,
+    imageHeight: 720,
   },
   {
     slug: 'make-ready-services',
     title: 'Rental Make Ready Services',
     short: 'Make-ready work for Austin-area landlords and property managers, with a scope tailored to the rental.',
     image: '/gallery/service-make-ready.jpg',
+    imageAlt: 'Empty open-plan living room and kitchen with wood floors after a make-ready clean',
+    imageWidth: 1408,
+    imageHeight: 768,
     description: 'Preparing a rental for its next tenant? Maintain It Bandits LLC works with landlords and property managers on make-ready projects in Austin and nearby communities. Tell us about the property, your checklist and the date you have in mind.',
     included: [
       'Move-out cleaning and appliance cleaning',
@@ -208,6 +232,9 @@ export const SERVICES = [
     title: 'Tenant Turnover Services',
     short: 'Discuss tenant turnover work for a rental home, apartment or multiple units in greater Austin.',
     image: '/gallery/riverview-junk-removal-1.jpg',
+    imageAlt: 'Room before and after junk removal: piled trash bags at left, empty room at right',
+    imageWidth: 554,
+    imageHeight: 554,
     description: 'A tenant turnover can involve several different tasks between move-out and move-in. Share the property location, condition, checklist and requested timing with Maintain It Bandits LLC so we can discuss the work and a custom quote.',
     included: [
       'Move-out cleaning and interior refresh',
@@ -230,6 +257,9 @@ export const SERVICES = [
     title: 'Mulching',
     short: 'Professional mulch supply and installation for Austin TX garden beds. Retains moisture, suppresses weeds, and boosts curb appeal year-round.',
     image: '/gallery/service-mulching-agave.jpg',
+    imageAlt: 'Fresh mulch bed with agave and stone edging',
+    imageWidth: 1320,
+    imageHeight: 864,
     description: 'Fresh mulch is one of the best investments you can make in your Austin landscape. It regulates soil temperature, locks in moisture through brutal Texas summers, suppresses weeds, and gives every bed a clean, finished look. We supply and install hardwood, cedar, pine bark, and specialty mulches.',
     included: [
       'Hardwood, cedar & pine bark mulch options',
@@ -252,6 +282,9 @@ export const SERVICES = [
     title: 'Shrub & Hedge Trimming',
     short: 'Professional shrub and hedge trimming in Austin TX. We shape, prune, and maintain your bushes and hedges for a clean, healthy landscape year-round.',
     image: '/gallery/nashville-shrub-trimming-2.jpg',
+    imageAlt: 'Rounded shrub trimmed beneath a house window',
+    imageWidth: 720,
+    imageHeight: 960,
     description: 'Overgrown shrubs and hedges drag down the appearance of even a well-maintained lawn. Our crew shapes and prunes ornamental shrubs, hedgerows, topiaries, and foundation plantings throughout the Austin area, keeping them healthy, correctly sized, and looking sharp.',
     included: [
       'Hand and power trimming of all shrub types',
@@ -275,6 +308,8 @@ export const SERVICES = [
     short: 'Custom flower bed design and installation in Austin TX. We create colorful, low-maintenance garden beds with plants suited for Central Texas.',
     image: '/gallery/flower-bed-planting.jpg',
     imageAlt: 'A planted flower bed with dark mulch and a stone border',
+    imageWidth: 1320,
+    imageHeight: 857,
     description: 'A well-designed flower bed transforms the front or back of any Austin home. We design, install, and plant custom garden beds using flowering plants, ornamental grasses, and Texas native species that thrive in Central Texas heat, clay soil, and variable rainfall.',
     included: [
       'Custom bed layout and design',
@@ -297,6 +332,9 @@ export const SERVICES = [
     title: 'Seasonal Yard Cleanups',
     short: 'Spring and fall yard cleanup services in Austin TX. We clear leaves, debris, dead growth, and overgrowth so your property looks great every season.',
     image: '/gallery/atlanta-yard-cleanup-pines.jpg',
+    imageAlt: 'Backyard slope covered in pine needles beneath tall pine trees',
+    imageWidth: 960,
+    imageHeight: 720,
     description: 'Austin yards need attention at the start and end of every growing season. Our seasonal cleanup crews clear out the buildup of leaves, dead plant material, winter debris, and overgrown areas, leaving your property fresh, clean, and ready for the season ahead.',
     included: [
       'Leaf removal and bagging',
@@ -319,6 +357,9 @@ export const SERVICES = [
     title: 'Yard Work',
     short: 'General yard work and maintenance for Austin TX homeowners. Mowing, edging, raking, trimming, and cleanup done right every time.',
     image: '/gallery/longwood-lawn-mow-1.jpg',
+    imageAlt: 'Lawn mowing in progress in a front yard',
+    imageWidth: 960,
+    imageHeight: 720,
     description: 'Not every yard project fits neatly into one category. Our general yard work service covers all the tasks that pile up and eat your weekends. From mowing and edging to raking, blowing, trimming, and general cleanup, our crews handle it all for Austin homeowners and property managers.',
     included: [
       'Lawn mowing and edging',
@@ -342,6 +383,8 @@ export const SERVICES = [
     short: 'Mulch and decorative rock installation in Austin TX. River rock, decomposed granite, and hardwood mulch installed to enhance and protect your landscape.',
     image: '/gallery/decorative-rock-bed.jpg',
     imageAlt: 'Decorative rock around shrubs in a landscaped bed',
+    imageWidth: 1320,
+    imageHeight: 709,
     description: 'Ground cover is one of the most impactful and practical upgrades you can make to your Austin landscape. We install a wide range of materials including hardwood mulch, cedar mulch, river rock, decomposed granite, and decorative stone to protect your soil, reduce weeds, and dramatically improve curb appeal.',
     included: [
       'Hardwood and cedar mulch installation',
@@ -364,6 +407,9 @@ export const SERVICES = [
     title: 'Junk & Brush Haul-Off',
     short: 'Fast junk and brush haul-off in Austin TX. We remove yard debris, brush piles, storm waste, and unwanted junk quickly with no mess left behind.',
     image: '/gallery/orlando-junk-removal-1.jpg',
+    imageAlt: 'Trailer loaded with a mattress and junk for haul-off',
+    imageWidth: 723,
+    imageHeight: 960,
     description: 'Yard waste, brush piles, storm debris, and unwanted junk pile up fast. Our haul-off crew loads everything up and removes it from your property quickly and cleanly. We serve homeowners, landlords, property managers, and anyone who needs a yard cleared fast in the Austin metro area.',
     included: [
       'Brush and limb pile removal',
@@ -386,6 +432,9 @@ export const SERVICES = [
     title: 'Pressure Washing',
     short: 'Discuss pressure washing for driveways, patios, fences and siding in the Austin area.',
     image: '/gallery/pressure-washing-austin-tx-what-to-know.jpg',
+    imageAlt: 'Before and after of a gutter and fascia cleaned by pressure washing',
+    imageWidth: 1063,
+    imageHeight: 1039,
     description: 'Tell us which outdoor surfaces need cleaning, such as driveways, patios, walkways, fences or siding. We can discuss the material, condition and requested work before quoting.',
     included: [
       'Concrete driveways and walkways',

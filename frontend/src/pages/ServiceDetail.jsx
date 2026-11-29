@@ -126,7 +126,7 @@ const ServiceDetail = () => {
             </div>
           </div>
           <div className="relative">
-            <img src={svc.image} alt={svc.imageAlt || `${svc.title} in Austin TX`} className={`w-full rounded-2xl border border-[#1a1a1a] ${slug === 'exterior-painting' ? 'h-auto' : 'aspect-[4/3] object-cover'}`} />
+            <img src={svc.image} alt={svc.imageAlt || `${svc.title} in Austin TX`} width={svc.imageWidth} height={svc.imageHeight} className={`w-full rounded-2xl border border-[#1a1a1a] ${slug === 'exterior-painting' ? 'h-auto' : 'aspect-[4/3] object-cover'}`} />
             <ServiceImageDisclosure label={svc.imageLabel} />
           </div>
         </div>
@@ -257,7 +257,7 @@ const ServiceDetail = () => {
               {relatedGuides.map(post => (
                 <Link to={`/blog/${post.slug}`} key={post.slug} className="bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group hover:border-green-500/30 transition-colors">
                   <div className="aspect-[16/10] overflow-hidden">
-                    <img src={post.image} alt={post.imageAlt || post.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
+                    <img src={post.image} alt={post.imageAlt || post.title} width={post.imageWidth} height={post.imageHeight} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
                   </div>
                   <div className="p-5">
                     <h3 className="text-white font-semibold group-hover:text-green-400 transition-colors">{post.title}</h3>
@@ -307,7 +307,7 @@ const ServiceDetail = () => {
             {relatedServices.map(s => (
               <Link to={`/services/${s.slug}`} key={s.slug} className="svc-card bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group">
                 <div className="relative aspect-[4/3] overflow-hidden">
-                  <img src={s.image} alt={s.imageAlt || s.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                  <img src={s.image} alt={s.imageAlt || s.title} width={s.imageWidth} height={s.imageHeight} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
                   <ServiceImageDisclosure label={s.imageLabel} />
                 </div>
                 <div className="p-6">
