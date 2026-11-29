@@ -32,7 +32,7 @@ const Home = () => {
       {/* HERO */}
       <section className="relative overflow-hidden hero-gradient">
         <div className="absolute inset-0">
-          <img src={HERO_IMAGE} alt="Professional lawn care Austin TX" className="w-full h-full object-cover opacity-70" />
+          <img src={HERO_IMAGE} alt="Professional lawn care Austin TX" fetchpriority="high" width={1189} height={862} decoding="async" className="w-full h-full object-cover opacity-70" />
         </div>
         <div className="relative max-w-6xl mx-auto px-5 lg:px-8 py-32 md:py-44 z-10">
           <div className="flex flex-col items-center text-center fade-in">
@@ -85,7 +85,7 @@ const Home = () => {
       <section className="py-20 bg-[#080808] border-y border-[#161616]">
         <div className="max-w-6xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
           <div className="relative">
-            <img src="/gallery/interior-painting-kitchen-living.jpg" alt="Completed interior painting work in an open kitchen and living area" loading="lazy" className="w-full aspect-[4/3] object-cover rounded-2xl border border-[#242a24]" />
+            <img src="/gallery/interior-painting-kitchen-living.jpg" alt="Completed interior painting work in an open kitchen and living area" loading="lazy" decoding="async" className="w-full aspect-[4/3] object-cover rounded-2xl border border-[#242a24]" />
             <span className="absolute bottom-4 left-4 rounded-full bg-black/90 px-4 py-2 text-xs font-semibold text-white">Our interior painting work</span>
           </div>
           <div>
@@ -115,7 +115,7 @@ const Home = () => {
             {SERVICES.map((s) => (
               <Link to={`/services/${s.slug}`} key={s.slug} className="svc-card group bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden flex flex-col">
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#111]">
-                  <img src={s.image} alt={s.imageAlt || s.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                  <img src={s.image} alt={s.imageAlt || s.title} loading="lazy" decoding="async" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
                   <ServiceImageDisclosure label={s.imageLabel} />
                 </div>
                 <div className="p-6 flex-1 flex flex-col">
@@ -161,7 +161,7 @@ const Home = () => {
                 </div>
               </div>
               <div className="relative min-h-[320px]">
-                <img src="/gallery/service-make-ready.jpg" alt="Rental home refreshed with make ready and turnover services in Austin TX" className="absolute inset-0 w-full h-full object-cover" />
+                <img src="/gallery/service-make-ready.jpg" alt="Rental home refreshed with make ready and turnover services in Austin TX" loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover" />
                 <div className="absolute bottom-5 right-5 bg-[#0c0c0c]/95 border border-green-500/30 rounded-2xl px-5 py-3 shadow-xl">
                   <div className="text-green-400 font-bold text-xl">Your property, your scope</div>
                   <div className="text-neutral-400 text-[10px] uppercase tracking-wider">Ask about a custom quote</div>
@@ -218,7 +218,7 @@ const Home = () => {
           </div>
           <div className="relative">
             <div className="absolute -inset-3 bg-green-500/10 rounded-3xl blur-xl" />
-            <img src="/gallery/longwood-lawn-mow-1.jpg" alt="Maintain It Bandits crew mowing a lawn in Austin TX" className="relative w-full rounded-2xl border border-[#1a1a1a]" />
+            <img src="/gallery/longwood-lawn-mow-1.jpg" alt="Maintain It Bandits crew mowing a lawn in Austin TX" width={960} height={720} loading="lazy" decoding="async" className="relative w-full rounded-2xl border border-[#1a1a1a]" />
             <div className="absolute -bottom-6 -right-6 bg-[#0c0c0c] border border-green-500/30 rounded-2xl px-6 py-4 shadow-xl">
               <div className="text-green-400 font-bold text-xl">Greater Austin</div>
               <div className="text-neutral-400 text-xs uppercase tracking-wider">Home &amp; rental services</div>
