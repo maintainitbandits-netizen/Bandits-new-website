@@ -27,7 +27,13 @@ const ServiceCityDetail = () => {
   const cityNote = SERVICE_CITY_NOTES[`${slug}/${city}`];
   // Use the written SEO title/description for this service, with the city
   // name swapped in; fall back to the templated versions when absent.
-  const title = withCity(seo.metaTitle, cityMeta) || `${svc.title} in ${cityMeta.fullName} | ${COMPANY.name}`;
+  const baseTitle = withCity(seo.metaTitle, cityMeta) || `${svc.title} in ${cityMeta.fullName} | ${COMPANY.name}`;
+  // Drop "LLC" from the brand suffix only when the title would otherwise
+  // run over 60 characters in search results; the service and city stay
+  // first, so truncation never cuts the keywords.
+  const title = baseTitle.length > 60
+    ? baseTitle.replace(' | Maintain It Bandits LLC', ' | Maintain It Bandits')
+    : baseTitle;
   const description = withCity(seo.metaDesc, cityMeta) || `Explore ${svc.title.toLowerCase()} in ${cityMeta.fullName}. Fully licensed and insured. Request an estimate and confirm availability for your property.`;
   const quoteLink = `/contact?service=${slug}&city=${city}`;
 
