@@ -66,6 +66,8 @@ const SMALL_400 = new Set([
   'atlanta-yard-cleanup-pines',
   'crepe-myrtle-landscaping',
   'decorative-rock-bed',
+  'exterior-painting-brick-home',
+  'exterior-painting-porch-home',
   'exterior-painting-two-story',
   'flower-bed-planting',
   'fresh-mow-stripes-after',
@@ -81,6 +83,14 @@ const SMALL_400 = new Set([
   'side-yard-landscaping',
   'sod-install-after',
 ]);
+
+// Two-column hero images (ServiceDetail): full width below lg, then the
+// right-hand column of the max-w-6xl 2-col grid — (1152px - 48px gap) / 2
+// = 552px, claimed as 560px. The old SIZES_FULL ('100vw') made desktop
+// browsers fetch the 1320w file for a ~552px slot; 560px lets them pick
+// the 800w file (desktop DPR 1), while DPR 2 still picks the 1320w file
+// and mobile (100vw below lg) is unchanged. (speed round 6.)
+export const SIZES_HERO = '(max-width: 1024px) 100vw, 560px';
 
 // Full-width images (hero, before/after sliders, single-column figures):
 // the browser picks by viewport width.

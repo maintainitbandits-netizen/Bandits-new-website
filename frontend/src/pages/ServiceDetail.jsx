@@ -17,7 +17,7 @@ import { BUSINESS_SCHEMA_ID } from '../config/site';
 import paintingServices from '../data/paintingServices.json';
 import interiorPaintingProjects from '../data/paintingProjects.json';
 import exteriorPaintingProjects from '../data/exteriorPaintingProjects.json';
-import { srcSetFor, SIZES_CARD, SIZES_FULL } from '../lib/responsiveImage';
+import { srcSetFor, SIZES_CARD, SIZES_HERO } from '../lib/responsiveImage';
 
 const ServiceDetail = () => {
   const { slug } = useParams();
@@ -127,7 +127,7 @@ const ServiceDetail = () => {
             </div>
           </div>
           <div className="relative">
-            <img src={svc.image} srcSet={srcSetFor(svc.image)} sizes={SIZES_FULL} alt={svc.imageAlt || `${svc.title} in Austin TX`} width={svc.imageWidth} height={svc.imageHeight} className={`w-full rounded-2xl border border-[#1a1a1a] ${slug === 'exterior-painting' ? 'h-auto' : 'aspect-[4/3] object-cover'}`} />
+            <img src={svc.image} srcSet={srcSetFor(svc.image)} sizes={SIZES_HERO} alt={svc.imageAlt || `${svc.title} in Austin TX`} width={svc.imageWidth} height={svc.imageHeight} className={`w-full rounded-2xl border border-[#1a1a1a] ${slug === 'exterior-painting' ? 'h-auto' : 'aspect-[4/3] object-cover'}`} />
             <ServiceImageDisclosure label={svc.imageLabel} />
           </div>
         </div>

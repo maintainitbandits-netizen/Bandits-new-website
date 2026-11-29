@@ -74,8 +74,20 @@ function App() {
             <Route path="/contact" element={<Contact />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
-          </Suspense>
+          {/*
+            PERF (speed round 6): the Footer lives INSIDE this Suspense
+            boundary on purpose. Every route except Home is code-split, so
+            on first load the route chunk arrives after the main bundle; with
+            the Footer outside the boundary it rendered immediately at the
+            top of an empty page, then teleported ~a full page down when the
+            route content arrived — 0.90 of the 0.924 desktop CLS on
+            /services/exterior-painting (PageSpeed, Nov 29). Inside the
+            boundary the Footer appears in the same commit as the route
+            content, so it never occupies a wrong position. Home is in the
+            main bundle, so its first paint is unchanged.
+          */}
           <Footer />
+          </Suspense>
           <StickyCallButton />
           <Suspense fallback={null}>
             <ExitIntent />
