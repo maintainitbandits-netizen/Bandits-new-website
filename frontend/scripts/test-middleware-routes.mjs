@@ -5,7 +5,7 @@
 //
 // Imports the generated middleware.js, stubs global fetch, and checks that
 // bogus URLs get HTTP 404 while real routes, redirect sources, assets,
-// /api/*, /_/backend/* and /crm pass through. Exit 0 = all pass.
+// /api/* and /_/backend/* pass through. Exit 0 = all pass.
 // The middleware file is ESM (`export default`) but lives at the repo root
 // with no package.json `type: module`, so it is imported via a .mjs copy.
 'use strict';
@@ -108,12 +108,11 @@ const cases = [
   ['/guides/austin-lawn-care-calendar.html', false, 'static guide html'],
   ['/guides/austin-lawn-care-calendar.pdf', false, 'static guide pdf'],
   ['/404.html', false, 'the 404 page itself'],
-  // --- api / backend / crm (must pass) ---
-  ['/api/crm-quote', false, 'crm quote function'],
-  ['/api/crm-route', false, 'crm route function'],
+  // --- api / backend (must pass) ---
   ['/_/backend/health', false, 'python backend'],
-  ['/crm', false, 'crm page'],
-  ['/crm/', false, 'crm page trailing slash'],
+  // --- removed crm (must 404) ---
+  ['/crm', true, 'crm page removed'],
+  ['/crm/', true, 'crm page removed (trailing slash)'],
 ];
 
 let failures = 0;

@@ -8,7 +8,7 @@ import Breadcrumbs from '../components/Breadcrumbs';
 import CTASection from '../components/CTASection';
 import ServiceImageDisclosure from '../components/ServiceImageDisclosure';
 import { SITE_ORIGIN, BUSINESS_SCHEMA_ID } from '../config/site';
-import { srcSetFor, SIZES_CARD, SIZES_FULL } from '../lib/responsiveImage';
+import { srcSetFor, SIZES_CARD, SIZES_CARD_WIDE, SIZES_FULL } from '../lib/responsiveImage';
 
 const BundleDetail = () => {
   const { slug } = useParams();
@@ -155,7 +155,7 @@ const BundleDetail = () => {
             {otherBundles.map(b => (
               <Link to={`/bundles/${b.slug}`} key={b.slug} className="svc-card bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group hover:border-green-500/30 transition-colors">
                 <div className="aspect-[16/9] overflow-hidden">
-                  <img src={b.image} srcSet={srcSetFor(b.image)} sizes={SIZES_CARD} alt={b.imageAlt || b.name} width={BUNDLE_IMAGE_DIMS[b.slug]?.[0]} height={BUNDLE_IMAGE_DIMS[b.slug]?.[1]} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
+                  <img src={b.image} srcSet={srcSetFor(b.image)} sizes={SIZES_CARD_WIDE} alt={b.imageAlt || b.name} width={BUNDLE_IMAGE_DIMS[b.slug]?.[0]} height={BUNDLE_IMAGE_DIMS[b.slug]?.[1]} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
                 </div>
                 <div className="p-5">
                   <h3 className="text-white font-semibold">{b.name}</h3>

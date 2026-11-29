@@ -25,7 +25,7 @@ export const BUNDLES = [
     slug: 'complete-yard',
     name: 'Complete Yard Bundle',
     tagline: 'Lawn care and landscaping together.',
-    description: 'Discuss lawn care and landscape-bed work for your property. The scope, schedule and price are based on the project.',
+    description: 'Bundle lawn mowing, landscaping and fertilization for your Austin-area yard — one crew, one plan, and a custom quote for your property.',
     services: ['lawn-mowing', 'landscaping', 'fertilization'],
     idealFor: 'Homeowners considering lawn and landscape work together',
     customQuote: true,

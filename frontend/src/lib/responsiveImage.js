@@ -41,6 +41,9 @@ const RESPONSIVE_WIDTHS = {
   'nashville-hedge-row-1': 960,
   'nashville-shrub-trimming-1': 960,
   'orlando-house-cleaning-1': 960,
+  'orlando-junk-removal-1': 723,
+  'nashville-shrub-trimming-2': 720,
+  'riverview-junk-removal-1': 554,
   'pressure-washing-austin-tx-what-to-know': 1063,
   'rodent-feces-cleanup-austin-tx-what-to-know': 1600,
   'service-cleaning': 1536,
@@ -53,16 +56,49 @@ const RESPONSIVE_WIDTHS = {
   'sod-install-before': 1320,
 };
 
+// Basenames with a "-400.webp" variant on disk (speed round 5). Card slots
+// render ~368px wide on desktop, so a 400w candidate lets desktop browsers
+// pick ~400px instead of the 800w file; mobile (412px @ ~2.6 DPR) still picks
+// the 800w candidate. Only the homepage card images carry one (the services
+// grid + the two homepage feature cards).
+const SMALL_400 = new Set([
+  'atlanta-lawn-striped',
+  'atlanta-yard-cleanup-pines',
+  'crepe-myrtle-landscaping',
+  'decorative-rock-bed',
+  'exterior-painting-two-story',
+  'flower-bed-planting',
+  'fresh-mow-stripes-after',
+  'interior-painting-kitchen-living',
+  'longwood-lawn-mow-1',
+  'nashville-shrub-trimming-2',
+  'orlando-junk-removal-1',
+  'pressure-washing-austin-tx-what-to-know',
+  'riverview-junk-removal-1',
+  'service-cleaning',
+  'service-make-ready',
+  'service-mulching-agave',
+  'side-yard-landscaping',
+  'sod-install-after',
+]);
+
 // Full-width images (hero, before/after sliders, single-column figures):
 // the browser picks by viewport width.
 export const SIZES_FULL = '100vw';
 
 // Card / grid images: full width on mobile, about half the viewport on tablet,
-// about a third on desktop (the grids are 3-col inside a max-w-6xl container,
-// so cards render ~368px wide at desktop — claiming 50vw made browsers fetch
-// the 1320px file for a 368px slot. 33vw lets them pick the 800px variant).
-// PERF (speed round): the old value was '(max-width: 768px) 100vw, 50vw'.
-export const SIZES_CARD = '(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw';
+// 368px on desktop — the grids are 3-col inside a max-w-6xl container
+// (1152px - 2x24px gaps) / 3 = 368px per card. The old value claimed 33vw
+// (445px at a 1350px viewport), which made browsers fetch the 800px variant
+// for a 368px slot; the 368px claim lets them pick the 400px variant.
+// (speed round 5: 33vw -> 368px, and the -400 variants were added.)
+export const SIZES_CARD = '(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 368px';
+
+// Two-column card grids (Gallery page, Bundles list, "other bundles"): the
+// same max-w-6xl container at 2 cols is (1152px - 24px) / 2 = 564px per card,
+// so the desktop claim is 560px — the 400px variant is too small there and
+// the browser correctly picks the 800px file.
+export const SIZES_CARD_WIDE = '(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 560px';
 
 export function srcSetFor(src) {
   if (typeof src !== 'string') return undefined;
@@ -71,5 +107,11 @@ export function srcSetFor(src) {
   const fullWidth = RESPONSIVE_WIDTHS[m[2]];
   if (!fullWidth) return undefined;
   const query = m[3] || '';
-  return `${m[1]}${m[2]}-800.webp${query} 800w, ${src} ${fullWidth}w`;
+  // 400w only where the variant exists on disk; 800w only when the full
+  // file is wider than 800px (narrower files have no -800 variant).
+  const parts = [];
+  if (SMALL_400.has(m[2])) parts.push(`${m[1]}${m[2]}-400.webp${query} 400w`);
+  if (fullWidth > 800) parts.push(`${m[1]}${m[2]}-800.webp${query} 800w`);
+  parts.push(`${src} ${fullWidth}w`);
+  return parts.join(', ');
 }

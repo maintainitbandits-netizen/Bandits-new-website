@@ -24,7 +24,7 @@
 //     doesn't use (other routes' components, modals, etc.).
 //   - the external stylesheet file itself is NOT touched (pruneSource: false):
 //     it is shared by all 282 pages, so per-page pruning would break other
-//     pages. PostHog is untouched. No images are touched.
+//     pages. No images are touched.
 //
 // SAFETY: per-file failures are logged loudly and the file is left unchanged;
 // the script never fails the build (mirrors prerender.js). Shell-only pages

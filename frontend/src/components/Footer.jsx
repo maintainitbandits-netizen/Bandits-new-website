@@ -29,7 +29,7 @@ const Footer = () => {
         </div>
 
         <div>
-          <h4 className="text-white font-semibold mb-4">Services</h4>
+          <h3 className="text-white font-semibold mb-4">Services</h3>
           <ul className="space-y-2 text-sm">
             {SERVICES.map(s => (
               <li key={s.slug}><Link to={`/services/${s.slug}`} className="text-neutral-400 hover:text-green-400">{s.title}</Link></li>
@@ -38,7 +38,7 @@ const Footer = () => {
         </div>
 
         <div>
-          <h4 className="text-white font-semibold mb-4">Service Areas</h4>
+          <h3 className="text-white font-semibold mb-4">Service Areas</h3>
           <ul className="space-y-2 text-sm">
             {SERVICE_AREAS.slice(0, 8).map(a => (
               <li key={a.slug}><Link to={`/service-areas/${a.slug}`} className="text-neutral-400 hover:text-green-400">{a.name}</Link></li>
@@ -47,7 +47,7 @@ const Footer = () => {
         </div>
 
         <div>
-          <h4 className="text-white font-semibold mb-4">Resources</h4>
+          <h3 className="text-white font-semibold mb-4">Resources</h3>
           <ul className="space-y-2 text-sm">
             <li><Link to="/make-ready-turnovers" className="text-green-400 hover:text-green-300 font-medium">Make Readys & Turnovers</Link></li>
             <li><Link to="/about" className="text-neutral-400 hover:text-green-400">About Us</Link></li>

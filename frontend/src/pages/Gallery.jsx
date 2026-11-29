@@ -6,12 +6,12 @@ import Breadcrumbs from '../components/Breadcrumbs';
 import CTASection from '../components/CTASection';
 import BeforeAfterPhoto from '../components/BeforeAfterPhoto';
 import BeforeAfterSlider from '../components/BeforeAfterSlider';
-import { srcSetFor, SIZES_CARD } from '../lib/responsiveImage';
+import { srcSetFor, SIZES_CARD_WIDE } from '../lib/responsiveImage';
 
 const Showcase = ({ image, alt, fullFrame, badge = 'Recent Job', width, height }) => (
   <div className={`relative overflow-hidden rounded-xl bg-[#0a0a0a] ${fullFrame ? '' : 'aspect-[4/5]'}`}>
     <img
-      src={image} srcSet={srcSetFor(image)} sizes={SIZES_CARD}
+      src={image} srcSet={srcSetFor(image)} sizes={SIZES_CARD_WIDE}
       alt={alt}
       width={width}
       height={height}
@@ -74,7 +74,7 @@ const Gallery = () => {
                   <span className="chip px-2 py-0.5 rounded-full">{g.category}</span>
                   {g.location && <span className="flex items-center gap-1"><MapPin size={11}/> {g.location}</span>}
                 </div>
-                <h3 className="text-white font-semibold text-lg mt-3">{g.title}</h3>
+                <h2 className="text-white font-semibold text-lg mt-3">{g.title}</h2>
                 <p className="text-neutral-400 text-sm mt-2 leading-relaxed">{g.description}</p>
               </div>
             </div>

@@ -11,7 +11,7 @@ export const SERVICE_CITY_DESCRIPTIONS = {
   'lawn-mowing/cedar-park': 'Cedar Park lawn mowing that holds a steady height so limestone-and-clay soil keeps moisture. Oak shade and full sun covered. Free estimates.',
   'lawn-mowing/georgetown': 'New and established lawns in Georgetown get a weekly mow April through September, with edging on clay and limestone soil. Tell us about your property.',
   'lawn-mowing/pflugerville': 'Pflugerville lawn mowing cut to your grass and soil, not a fixed pattern, since clay and sandy loam vary street to street. Free estimates.',
-  'lawn-mowing/leander': 'On Leander\'s rocky Hill Country edge, we mow St. Augustine in cedar shade and Bermuda in open sun. Request an estimate.',
+  'lawn-mowing/leander': 'On Leander\'s rocky Hill Country edge, we mow St. Augustine in cedar shade and Bermuda in open sun, with edging and blow-off. Free estimates.',
   'lawn-mowing/bee-cave': 'Bee Cave lawn mowing that keeps a steady height in thin limestone soil, so grass is not stressed when water is scarce. Call (512) 518-1558.',
   'lawn-mowing/west-lake-hills': 'Steep, oak-shaded lots in West Lake Hills need a careful touch. We mow St. Augustine and Zoysia, with sharp edging and a full blow-off. Free estimates.',
   'lawn-mowing/lakeway': 'Lakeway lawn mowing for large lots under mature oaks: Bermuda in the open, St. Augustine in shade, steady height on rocky soil. Request an estimate.',

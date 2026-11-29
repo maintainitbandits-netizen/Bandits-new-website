@@ -123,7 +123,7 @@ export const SERVICE_SEO = {
   'exterior-painting': paintingServices['exterior-painting'].seo,
   'lawn-mowing': {
     metaTitle: 'Lawn Mowing Austin TX | Maintain It Bandits LLC',
-    metaDesc: 'Professional lawn mowing services in Austin TX. Weekly & bi-weekly schedules, precise edging, premium equipment. Licensed & insured. Free estimates. Call (512) 518-1558.',
+    metaDesc: 'Professional lawn mowing in Austin TX — weekly and bi-weekly schedules, precise edging and premium equipment. Licensed & insured. Free estimates.',
     keywords: 'lawn mowing Austin TX, weekly lawn service Austin, lawn maintenance Austin, lawn care company Austin',
     longContent: [
       {
@@ -216,7 +216,7 @@ export const SERVICE_SEO = {
   },
   'cleaning': {
     metaTitle: 'Cleaning Services Austin TX | Maintain It Bandits LLC',
-    metaDesc: 'Discuss move-in, move-out, deep cleaning, and specialty cleanup in Austin TX. Request an estimate for your property.',
+    metaDesc: 'Move-in, move-out, deep cleaning and specialty cleanup in Austin TX — licensed and insured crews, free estimates for your property.',
     keywords: 'move out cleaning Austin TX, deep cleaning Austin, move in cleaning Austin, rodent cleanup Austin',
     longContent: [
       { heading: 'Move-In & Move-Out Cleaning You Can Trust', body: 'Whether you\u2019re moving into your dream home or trying to get your deposit back, our cleaning crews do the deep work \u2014 inside cabinets, inside appliances, baseboards, blinds, light fixtures, and every corner most people forget.' },
@@ -232,7 +232,7 @@ export const SERVICE_SEO = {
   },
   'mulching': {
     metaTitle: 'Mulching Austin TX | Maintain It Bandits LLC',
-    metaDesc: 'Professional mulch installation in Austin TX. Hardwood, cedar & pine bark mulch supplied and installed. Retains moisture, stops weeds, boosts curb appeal. Free estimates.',
+    metaDesc: 'Mulch installation in Austin TX — hardwood, cedar and pine bark mulch supplied and installed. Retains moisture, stops weeds, boosts curb appeal.',
     keywords: 'mulching Austin TX, mulch installation Austin, garden bed mulch Austin, cedar mulch Austin TX',
     longContent: [
       {

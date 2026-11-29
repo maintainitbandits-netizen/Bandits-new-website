@@ -14,7 +14,7 @@
 // has failed repeatedly on this VM. jsdom 16 needs two polyfills for this
 // bundle: TextEncoder/TextDecoder (used at bundle load) and matchMedia
 // (used by ExitIntent). IntersectionObserver / ResizeObserver are stubbed for
-// safety. External subresources (PostHog, Google Fonts, analytics) are
+// safety. External subresources (Google Fonts, analytics) are
 // blocked so prerendering never touches the network and never hangs on a
 // third party; images/fonts/CSS are skipped because they do not affect the
 // rendered text.
@@ -118,7 +118,7 @@ function serveBuild(shellHtml) {
 }
 
 // --- jsdom resource loading ---------------------------------------------------
-// Only the local build server, only HTML/JS. Everything else (PostHog,
+// Only the local build server, only HTML/JS. Everything else (
 // Google Fonts, analytics, images, fonts, CSS) returns an empty buffer:
 // it cannot change the rendered text and must never reach the network.
 class LocalOnlyLoader extends ResourceLoader {
@@ -173,7 +173,7 @@ function polyfills(window) {
 async function renderRoute(route, port, loader) {
   const virtualConsole = new VirtualConsole();
   const errors = [];
-  // Blocked externals (PostHog, Google Fonts) surface as "Could not load"
+  // Blocked externals (Google Fonts) surface as "Could not load"
   // jsdomErrors — expected, we block them on purpose. Only real page errors
   // are recorded.
   const BENIGN = /could not load (link|script|image)|could not parse css stylesheet|is not a function/i;

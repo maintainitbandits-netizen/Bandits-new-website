@@ -33,7 +33,6 @@ function routesFromSitemap() {
     if (/\.(html|pdf|xml|txt)$/i.test(route)) continue; // static files pass via the extension rule
     routes.add(route);
   }
-  routes.add('/crm'); // valid page, not in the sitemap (robots-disallowed)
   return [...routes].sort();
 }
 
@@ -42,7 +41,7 @@ const MIDDLEWARE_TEMPLATE = `// Edge Middleware — real HTTP 404s for unknown p
 // GENERATED FILE — do not edit by hand. Regenerate with:
 //   node frontend/scripts/generate-middleware-routes.cjs
 // (run from the repo root after any sitemap change.) The route list below is
-// derived from frontend/public/sitemap.xml + /crm. This file is duplicated
+// derived from frontend/public/sitemap.xml. This file is duplicated
 // at the repo root AND frontend/ because the live deployment's project root
 // is frontend/ (frontend/vercel.json is the effective config — verified live
 // 2026-11-29: the root vercel.json's security headers are absent from
@@ -50,7 +49,7 @@ const MIDDLEWARE_TEMPLATE = `// Edge Middleware — real HTTP 404s for unknown p
 //
 // Behaviour:
 // - Known page routes, redirect sources (vanity URLs), static assets,
-//   /api/* serverless functions, /_/backend/* and /crm pass through.
+//   /api/* serverless functions and /_/backend/* pass through.
 // - Anything else gets HTTP 404 with the prerendered /404.html body
 //   (emitted by scripts/prerender.js). If /404.html cannot be fetched, a
 //   minimal inline 404 page is returned instead (still status 404).
@@ -72,9 +71,8 @@ function normalize(pathname) {
 function isPassThrough(pathname) {
   const path = normalize(pathname);
   if (/\\.[a-z0-9]+$/i.test(path)) return true; // static asset (js/css/img/xml/txt/html/...)
-  if (path === '/api' || path.startsWith('/api/')) return true; // serverless functions (CRM)
+  if (path === '/api' || path.startsWith('/api/')) return true; // serverless functions
   if (path.startsWith('/_/backend/')) return true; // python backend (root config)
-  if (path === '/crm') return true; // CRM page (rewritten to /crm.html)
   if (ROUTES.has(path)) return true; // known page route
   if (REDIRECT_SOURCE_RE.test(path) || GUTTER_RE.test(path)) return true; // redirect sources
   return false;
