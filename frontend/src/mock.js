@@ -251,7 +251,7 @@ export const SERVICES = [
     slug: 'shrub-trimming',
     title: 'Shrub & Hedge Trimming',
     short: 'Professional shrub and hedge trimming in Austin TX. We shape, prune, and maintain your bushes and hedges for a clean, healthy landscape year-round.',
-    image: '/gallery/service-shrub-trimming.jpg',
+    image: '/gallery/nashville-shrub-trimming-2.jpg',
     description: 'Overgrown shrubs and hedges drag down the appearance of even a well-maintained lawn. Our crew shapes and prunes ornamental shrubs, hedgerows, topiaries, and foundation plantings throughout the Austin area, keeping them healthy, correctly sized, and looking sharp.',
     included: [
       'Hand and power trimming of all shrub types',
