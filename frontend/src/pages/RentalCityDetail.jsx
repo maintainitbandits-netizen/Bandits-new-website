@@ -5,6 +5,7 @@ import { SERVICES, COMPANY } from '../mock';
 import { MAKE_READY_CHECKLIST } from '../data/makeReady';
 import { SERVICE_SEO } from '../seo';
 import { SERVICE_CITY_NOTES, withCity } from '../data/serviceCity';
+import { SERVICE_CITY_DESCRIPTIONS } from '../data/serviceCityDescriptions';
 import { BUSINESS_SCHEMA_ID } from '../config/site';
 import { BLOG_POSTS } from '../data/blog';
 import SEO from '../components/SEO';
@@ -19,7 +20,7 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
   const path = `/services/${service.slug}/${citySlug}`;
   const quote = `/contact?service=${service.slug}&city=${citySlug}`;
   const title = `${isTurnover ? 'Tenant Turnover' : 'Make Ready'} Services ${cityMeta.name}, TX | Maintain It Bandits`;
-  const description = `Rental ${isTurnover ? 'turnover' : 'make-ready'} services in ${cityMeta.fullName} for property managers and landlords. Discuss your checklist, location and desired date.`;
+  const description = SERVICE_CITY_DESCRIPTIONS[`${service.slug}/${citySlug}`] || `Rental ${isTurnover ? 'turnover' : 'make-ready'} services in ${cityMeta.fullName} for property managers and landlords. Discuss your checklist, location and desired date.`;
 
   const seo = SERVICE_SEO[service.slug] || {};
   // City-specific note for this service/city when one exists (e.g. the

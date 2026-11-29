@@ -4,6 +4,7 @@ import { ArrowRight, Phone, Check } from 'lucide-react';
 import { SERVICES, COMPANY } from '../mock';
 import { SERVICE_AREAS_DETAIL, SERVICE_SEO } from '../seo';
 import { serviceCityIntro, SERVICE_CITY_NOTES, withCity } from '../data/serviceCity';
+import { SERVICE_CITY_DESCRIPTIONS } from '../data/serviceCityDescriptions';
 import { BLOG_POSTS } from '../data/blog';
 import { BUSINESS_SCHEMA_ID } from '../config/site';
 import SEO from '../components/SEO';
@@ -34,7 +35,7 @@ const ServiceCityDetail = () => {
   const title = baseTitle.length > 60
     ? baseTitle.replace(' | Maintain It Bandits LLC', ' | Maintain It Bandits')
     : baseTitle;
-  const description = withCity(seo.metaDesc, cityMeta) || `Explore ${svc.title.toLowerCase()} in ${cityMeta.fullName}. Fully licensed and insured. Request an estimate and confirm availability for your property.`;
+  const description = SERVICE_CITY_DESCRIPTIONS[`${slug}/${city}`] || withCity(seo.metaDesc, cityMeta) || `Explore ${svc.title.toLowerCase()} in ${cityMeta.fullName}. Fully licensed and insured. Request an estimate and confirm availability for your property.`;
   const quoteLink = `/contact?service=${slug}&city=${city}`;
 
   // Blog guides genuinely related to this service — looked up by slug so

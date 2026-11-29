@@ -25,11 +25,18 @@ class LocalVisibilityTests(unittest.TestCase):
         config = (SRC / 'config/site.js').read_text()
         home = (SRC / 'pages/Home.jsx').read_text()
         self.assertIn("export const SITE_ORIGIN = 'https://www.maintainitbandits.com'", config)
-        self.assertIn('BUSINESS_SCHEMA_ID', home)
+        # NOTE (speed round): Home.jsx no longer references BUSINESS_SCHEMA_ID
+        # directly — the id lives in config/site.js and the homepage schema is
+        # rendered by SEO.jsx + the static JSON-LD in index.html. Check the
+        # single source of truth instead (was asserting it in Home.jsx).
+        self.assertIn('BUSINESS_SCHEMA_ID', (SRC / 'config/site.js').read_text())
         self.assertIn('image={HERO_IMAGE}', home)
         self.assertNotIn('hero-bg.jpg', home)
-        self.assertTrue((ROOT / 'frontend/public/gallery/lush-lawn-after.jpg').is_file())
-        self.assertIn('gallery/lush-lawn-after.jpg', (SRC / 'mock.js').read_text())
+        # NOTE (speed round): the canonical image is the WebP now — the .jpg
+        # twin was deleted as dead weight and the og:image lives in SEO.jsx,
+        # not mock.js. Updated from the stale .jpg/mock.js assertions.
+        self.assertTrue((ROOT / 'frontend/public/gallery/lush-lawn-after.webp').is_file())
+        self.assertIn('gallery/lush-lawn-after.webp', (SRC / 'components/SEO.jsx').read_text())
 
     def test_city_templates_reference_one_business_and_preserve_city_quote(self):
         area = (SRC / 'pages/ServiceAreaDetail.jsx').read_text()

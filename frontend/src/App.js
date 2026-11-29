@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, lazy, Suspense } from 'react';
 import './App.css';
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
@@ -8,23 +8,30 @@ import StickyCallButton from './components/StickyCallButton';
 import ExitIntent from './components/ExitIntent';
 import PromoBanner from './components/PromoBanner';
 import Home from './pages/Home';
-import ServicesPage from './pages/ServicesPage';
-import ServiceDetail from './pages/ServiceDetail';
-import ServiceCityDetail from './pages/ServiceCityDetail';
-import ServiceAreas from './pages/ServiceAreas';
-import ServiceAreaDetail from './pages/ServiceAreaDetail';
-import About from './pages/About';
-import Contact from './pages/Contact';
-import Blog from './pages/Blog';
-import BlogPost from './pages/BlogPost';
-import Gallery from './pages/Gallery';
-import Pricing from './pages/Pricing';
-import FAQ from './pages/FAQ';
-import NotFound from './pages/NotFound';
-import Reviews from './pages/Reviews';
-import Bundles from './pages/Bundles';
-import BundleDetail from './pages/BundleDetail';
-import MakeReadyHub from './pages/MakeReadyHub';
+// PERF (speed round): every route except Home is code-split with React.lazy,
+// so the homepage's first load only downloads Home + shared chrome instead of
+// all 18 pages and their data files (serviceCity.js, blog.js, gallery.js).
+// Home stays in the main bundle — it is the LCP page and must paint without
+// waiting on a chunk fetch. The prerender script loads chunks from the local
+// build server in jsdom, so prerendered routes still render with H1 (verified
+// by the 282/282 build check).
+const ServicesPage = lazy(() => import('./pages/ServicesPage'));
+const ServiceDetail = lazy(() => import('./pages/ServiceDetail'));
+const ServiceCityDetail = lazy(() => import('./pages/ServiceCityDetail'));
+const ServiceAreas = lazy(() => import('./pages/ServiceAreas'));
+const ServiceAreaDetail = lazy(() => import('./pages/ServiceAreaDetail'));
+const About = lazy(() => import('./pages/About'));
+const Contact = lazy(() => import('./pages/Contact'));
+const Blog = lazy(() => import('./pages/Blog'));
+const BlogPost = lazy(() => import('./pages/BlogPost'));
+const Gallery = lazy(() => import('./pages/Gallery'));
+const Pricing = lazy(() => import('./pages/Pricing'));
+const FAQ = lazy(() => import('./pages/FAQ'));
+const NotFound = lazy(() => import('./pages/NotFound'));
+const Reviews = lazy(() => import('./pages/Reviews'));
+const Bundles = lazy(() => import('./pages/Bundles'));
+const BundleDetail = lazy(() => import('./pages/BundleDetail'));
+const MakeReadyHub = lazy(() => import('./pages/MakeReadyHub'));
 import { Toaster } from './components/ui/toaster';
 
 function ScrollToTop() {
@@ -41,6 +48,7 @@ function App() {
           <ScrollToTop />
           <PromoBanner />
           <Navbar />
+          <Suspense fallback={null}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/make-ready-turnovers" element={<MakeReadyHub />} />
@@ -61,6 +69,7 @@ function App() {
             <Route path="/contact" element={<Contact />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
+          </Suspense>
           <Footer />
           <StickyCallButton />
           <ExitIntent />

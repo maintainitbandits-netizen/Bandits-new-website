@@ -17,7 +17,7 @@ const ServiceAreaDetail = () => {
   if (!meta || !area) return <Navigate to="/service-areas" replace />;
 
   const title = `Lawn Care in ${meta.fullName} | ${COMPANY.name}`;
-  const description = `Explore painting, lawn care, landscaping, cleaning, and property services in ${meta.fullName}. Tell us about your property and request an estimate.`;
+  const description = meta.description || `Explore painting, lawn care, landscaping, cleaning, and property services in ${meta.fullName}. Tell us about your property and request an estimate.`;
   const quoteLink = `/contact?city=${slug}`;
 
   // This is a service area, not a separate business location in this city.

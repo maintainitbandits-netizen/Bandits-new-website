@@ -33,12 +33,10 @@
         <meta data-rh="true" name="twitter:image" content="https://www.maintainitbandits.com/gallery/house-exterior-fresh-mulch-beds.webp" />
         <meta data-rh="true" name="twitter:image:alt" content="Fresh mulch beds and green lawn in front of a home maintained by Maintain It Bandits LLC in Austin TX" />
 
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <!-- NOTE (seo-repair): the Inter:wght@600-only stylesheet link was removed here.
-             It was redundant — the built CSS starts with an @import for
-             Inter 300–700 + Playfair Display, a strict superset — and it was a
-             render-blocking request. Fonts still load via that @import. -->
+        <!-- NOTE (speed round): fonts are self-hosted — bundled from
+             src/fonts via the @font-face blocks in index.css. The Google
+             Fonts preconnects and the @import are gone, so no third-party
+             font fetch sits on the render path anymore. -->
 
         <title>Lawn Care, Painting & Make Ready Austin TX | Maintain It Bandits</title>
 

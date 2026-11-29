@@ -9,6 +9,14 @@
 // A "?v=..." cache-buster on the source URL is carried onto the variant URL.
 
 const RESPONSIVE_WIDTHS = {
+  'atlanta-lawn-striped': 960,
+  'atlanta-yard-cleanup-pines': 960,
+  'charlotte-bathroom': 960,
+  'charlotte-deck-new': 960,
+  'charlotte-drywall-room': 960,
+  'charlotte-fence-gate': 960,
+  'charlotte-fence-picket': 960,
+  'crepe-myrtle-landscaping': 900,
   'decorative-rock-bed': 1320,
   'exterior-painting-brick-home': 1320,
   'exterior-painting-porch-home': 1320,
@@ -25,8 +33,14 @@ const RESPONSIVE_WIDTHS = {
   'interior-painting-living-view': 1320,
   'interior-room-cleanup-before-after': 1448,
   'kitchen-remodel-white-cabinets': 1320,
+  'longwood-lawn-mow-1': 960,
+  'lush-lawn-after': 960,
+  'mower-action': 900,
   'mulch-after': 1400,
   'mulch-before': 1400,
+  'nashville-hedge-row-1': 960,
+  'nashville-shrub-trimming-1': 960,
+  'orlando-house-cleaning-1': 960,
   'pressure-washing-austin-tx-what-to-know': 1063,
   'rodent-feces-cleanup-austin-tx-what-to-know': 1600,
   'service-cleaning': 1536,
@@ -34,6 +48,7 @@ const RESPONSIVE_WIDTHS = {
   'service-make-ready': 1408,
   'service-mulching-agave': 1320,
   'service-shrub-trimming': 1200,
+  'side-yard-landscaping': 900,
   'sod-install-after': 1320,
   'sod-install-before': 1320,
 };
@@ -42,8 +57,12 @@ const RESPONSIVE_WIDTHS = {
 // the browser picks by viewport width.
 export const SIZES_FULL = '100vw';
 
-// Card / grid images: full width on mobile, about half the viewport on desktop.
-export const SIZES_CARD = '(max-width: 768px) 100vw, 50vw';
+// Card / grid images: full width on mobile, about half the viewport on tablet,
+// about a third on desktop (the grids are 3-col inside a max-w-6xl container,
+// so cards render ~368px wide at desktop — claiming 50vw made browsers fetch
+// the 1320px file for a 368px slot. 33vw lets them pick the 800px variant).
+// PERF (speed round): the old value was '(max-width: 768px) 100vw, 50vw'.
+export const SIZES_CARD = '(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw';
 
 export function srcSetFor(src) {
   if (typeof src !== 'string') return undefined;
