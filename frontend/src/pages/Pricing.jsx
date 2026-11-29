@@ -44,7 +44,7 @@ const PROJECT_SERVICES = [
 const Pricing = () => (
   <div>
     <SEO
-      title="Home Services & Painting Quotes Austin TX | Maintain It Bandits"
+      title="Quotes & Pricing Austin TX | Maintain It Bandits LLC"
       description="Request a free estimate for interior or exterior painting, lawn care, cleaning, make-readys and other property services in greater Austin."
       keywords="painting quote Austin TX, interior painting estimate, exterior painting estimate, lawn care pricing Austin, make ready cost Austin"
       path="/pricing"

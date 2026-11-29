@@ -28,7 +28,7 @@ const Gallery = () => {
   return (
     <div>
       <SEO
-        title="Before & After Project Gallery | Austin TX | Maintain It Bandits"
+        title="Before & After Gallery Austin TX | Maintain It Bandits LLC"
         description="Browse interior and exterior painting project photos, before-and-after comparisons and examples of cleaning, lawn care and landscaping work."
         keywords="interior painting project photos, exterior painting photos, painting Austin, make ready before and after, landscaping photos Austin"
         path="/gallery"

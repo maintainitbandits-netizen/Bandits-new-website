@@ -68,6 +68,13 @@ const BlogPost = () => {
     'christmas-light-installation-austin-tx-guide': null,
   };
   const relatedService = slug in POST_SERVICE ? POST_SERVICE[slug] : CATEGORY_SERVICE[post.category];
+  // Second, city-specific link for the same service (e.g. lawn posts point
+  // at the Austin lawn-mowing page). The Christmas-lights guide has no
+  // matching service, so it gets neither link.
+  const relatedServiceCity = !relatedService ? null
+    : relatedService.path === '/make-ready-turnovers'
+      ? { path: '/services/make-ready-services/austin', label: 'Make-Ready Services in Austin' }
+      : { path: `${relatedService.path}/austin`, label: `${relatedService.label} in Austin` };
   const related = [...BLOG_POSTS.filter(p => p.slug !== slug && p.category === post.category), ...BLOG_POSTS.filter(p => p.slug !== slug && p.category !== post.category)].slice(0, 3);
   const quoteLink = rentalPost ? `/contact?service=${slug === 'tenant-turnover-timeline-austin-tx' ? 'tenant-turnover-services' : 'make-ready-services'}` : '/contact';
   const imageUrl = new URL(post.image, 'https://www.maintainitbandits.com').href;
@@ -78,6 +85,9 @@ const BlogPost = () => {
     headline: post.title,
     image: imageUrl,
     datePublished: post.date,
+    // No dateModified: blog.js records only a publish date per post, so no
+    // modified date is invented here.
+    mainEntityOfPage: { '@type': 'WebPage', '@id': `https://www.maintainitbandits.com/blog/${slug}` },
     author: { '@type': 'Organization', name: COMPANY.name },
     publisher: { '@type': 'Organization', name: COMPANY.name },
     description: post.excerpt,
@@ -118,7 +128,12 @@ const BlogPost = () => {
           <h3 className="font-serif text-2xl text-white">{rentalPost ? 'Planning your next rental turn?' : 'Need help with your Austin property?'}</h3>
           <p className="text-neutral-400 mt-2 text-sm">{rentalPost ? 'Share your checklist, property location and desired date. We’ll respond within 24 hours.' : 'Tell us what your property needs and request an estimate.'}</p>
           <Link to={quoteLink} className="btn-green inline-flex items-center gap-2 px-6 py-3 rounded-full font-semibold mt-5 text-sm">Request a Quote</Link>
-          {relatedService && <Link to={relatedService.path} className="mt-4 inline-flex items-center gap-2 text-green-400 font-medium hover:underline text-sm">Learn more about {relatedService.label}</Link>}
+          {relatedService && (
+            <div className="mt-4 flex flex-col gap-2 items-start">
+              <Link to={relatedService.path} className="inline-flex items-center gap-2 text-green-400 font-medium hover:underline text-sm">Learn more about {relatedService.label}</Link>
+              {relatedServiceCity && <Link to={relatedServiceCity.path} className="inline-flex items-center gap-2 text-green-400 font-medium hover:underline text-sm">See {relatedServiceCity.label}</Link>}
+            </div>
+          )}
         </div>
       </article>
 

@@ -10,6 +10,7 @@ import {
   MAKE_READY_AREA_INTRO, MAKE_READY_PACKAGES, MAKE_READY_CHECKLIST,
   TURN_TIMELINE, MAKE_READY_AUDIENCES, MAKE_READY_FAQS, MAKE_READY_SPOTLIGHT,
 } from '../data/makeReady';
+import { BUSINESS_SCHEMA_ID } from '../config/site';
 import roomCleanupPost from '../data/roomCleanupPost.json';
 import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
@@ -32,6 +33,7 @@ const MakeReadyHub = () => {
       serviceType: 'Rental Make Ready & Tenant Turnover Services',
       provider: {
         '@type': 'LocalBusiness',
+        '@id': BUSINESS_SCHEMA_ID,
         name: COMPANY.name,
         telephone: COMPANY.phone,
         email: COMPANY.email,

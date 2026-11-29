@@ -76,6 +76,86 @@ export const SERVICE_CITY_NOTES = {
     heading: 'Mowing Taylor Lawns on Blackland Prairie Clay',
     body: 'Taylor sits on Blackland Prairie clay, which holds moisture after rain and turns hard in a dry spell, so mowing height and timing do real work for the lawn here. St. Augustine and Bermuda are the grasses we see most, and both do best on a weekly schedule through the hot months \u2014 with new lawns in the city\u2019s growing neighborhoods getting the steady routine they need to establish.',
   },
+  'cleaning/austin': {
+    heading: 'Move-Out and Deep Cleaning Across Austin',
+    body: 'Austin move-outs and deep cleans start with the rooms that decide a deposit or a first impression \u2014 kitchens and baths first, then floors, baseboards, blinds, and light fixtures, with inside cabinets and appliances included. Older homes in Hyde Park and Tarrytown often need extra attention on built-up grime and dusty ceiling fans, while newer condos in Mueller and East Austin usually need a fast turnover between tenants. We work room by room, top to bottom, so nothing is skipped and the property is ready to show.',
+  },
+  'cleaning/round-rock': {
+    heading: 'Move-Out Cleans for Round Rock Rentals and Homes',
+    body: 'Round Rock has a steady stream of families moving between its master-planned neighborhoods \u2014 Teravista, Forest Creek, Paloma Lake, and Sonoma \u2014 and most move-out cleans here are booked on a tight turnover deadline. We start with kitchens and bathrooms, then work through bedrooms and living areas, cleaning inside cabinets and appliances, scrubbing baseboards and fixtures, and finishing floors last so the home is walk-through ready. Deep cleans for lived-in homes follow the same room-by-room order, with extra time on high-touch surfaces and built-up grease.',
+  },
+  'cleaning/cedar-park': {
+    heading: 'Deep and Move-Out Cleaning in Cedar Park',
+    body: 'Cedar Park homes, from Buttercup Creek to Twin Creeks and the Ranch at Brushy Creek, tend to be larger family houses with open kitchens and multiple baths, so a deep clean here means real time on ovens, showers, and tile grout. Move-out cleans cover the full checklist landlords and buyers expect \u2014 inside cabinets and appliances, baseboards, blinds, fixtures, and floors \u2014 done top to bottom so the final walkthrough holds up. Tell us the room count and condition up front and we will confirm the scope before we start.',
+  },
+  'cleaning/georgetown': {
+    heading: 'Move-In, Move-Out, and Deep Cleaning in Georgetown',
+    body: 'Georgetown keeps growing, and a lot of our cleaning work here follows a move \u2014 new owners in Wolf Ranch and Berry Creek wanting a fresh start, or Sun City residents downsizing and needing a thorough move-out clean. We clean kitchens and baths first, then bedrooms and living spaces, working inside cabinets and appliances, over baseboards and blinds, and down to the floors last. For older homes near the historic downtown square, we take extra care with worn fixtures and older tile while still delivering a full deep clean.',
+  },
+  'cleaning/pflugerville': {
+    heading: 'Move-Out and Deep Cleaning for Pflugerville Homes',
+    body: 'Pflugerville families in Blackhawk, Falcon Pointe, Avalon, and Heatherwilde often book us between tenants or before listing a home, and the job is the same either way \u2014 a top-to-bottom clean that covers kitchens, baths, bedrooms, and living areas. Inside cabinets and appliances, baseboards, blinds, and light fixtures are all included, with floors finished last so the home shows well. Share the room count, the property condition, and your target date, and we will confirm the scope and availability before the work begins.',
+  },
+  'pressure-washing/austin': {
+    heading: 'Pressure Washing Austin Driveways, Patios, and Siding',
+    body: 'Austin heat, humidity, oak pollen, and limestone dust coat driveways, patios, and siding fast \u2014 concrete turns dark with algae, north-facing surfaces grow slippery mold, and fences collect years of grime. We wash driveways, sidewalks, patios, pool decks, and garage floors with high-pressure cleaning, and switch to a gentler soft wash for siding, wood fencing, and delicate stone. Most Austin homes do well with a wash once a year in spring, before outdoor season, while heavily shaded lots often need a second pass in fall.',
+  },
+  'pressure-washing/round-rock': {
+    heading: 'Pressure Washing Round Rock Driveways and Patios',
+    body: 'Round Rock driveways take a beating from Blackland Prairie clay tracked in after rain, plus oak pollen, algae, and oil stains. We start with a degreasing pass on stained concrete, then wash driveways, sidewalks, and patios, and finish with a soft wash on siding and fencing where high pressure would do damage. Homes near the Brushy Creek corridor and Old Settlers Park often have extra tree cover, which means faster algae growth \u2014 those surfaces usually need a wash twice a year rather than once.',
+  },
+  'pressure-washing/cedar-park': {
+    heading: 'Pressure Washing Cedar Park Homes and Outdoor Surfaces',
+    body: 'Cedar Park homes in Buttercup Creek, Twin Creeks, and Cypress Canyon sit in Hill Country air full of limestone dust and oak pollen, and that dust settles into concrete pores, stone walls, and patio joints. We wash driveways, sidewalks, patios, and pool decks, treat algae on shaded or north-facing surfaces, and soft wash siding and wood fencing to avoid damage. A spring wash clears the winter grime before outdoor season, and heavily shaded lots around the area\u2019s oaks often need a second cleaning in fall.',
+  },
+  'pressure-washing/georgetown': {
+    heading: 'Pressure Washing Georgetown Driveways, Patios, and Walkways',
+    body: 'Georgetown\u2019s fast-growing neighborhoods \u2014 Wolf Ranch, Berry Creek, Crystal Falls, and Cimarron Hills \u2014 are full of newer concrete that shows every oil stain, tire mark, and algae streak, and new construction dust makes it worse. We wash driveways, sidewalks, patios, and garage floors, degrease oil spots first, and soft wash siding and fences where pressure alone would cause damage. Sun City homes with shaded patios and north-facing entries often need a second wash in fall, since algae grows fastest where the sun rarely reaches.',
+  },
+  'pressure-washing/pflugerville': {
+    heading: 'Pressure Washing Pflugerville Driveways and Patios',
+    body: 'Pflugerville driveways in Blackhawk, Falcon Pointe, Avalon, and Sorento sit on clay and sandy loam that tracks onto concrete after every rain, and summer humidity turns shaded patios green with algae. We wash driveways, sidewalks, patios, and pool decks, degrease oil stains before the main pass, and soft wash siding and wood fencing to protect the finish. Most Pflugerville homes do well with one wash each spring, while lots with heavy oak shade usually need a second cleaning before fall.',
+  },
+  'landscaping/austin': {
+    heading: 'Native and Water-Wise Landscaping in Austin',
+    body: 'Austin landscaping works best when it is built for Central Texas \u2014 native and drought-tolerant plants like Salvia greggii, Mexican Feather Grass, Mountain Laurel, Yaupon Holly, and Lantana that handle the heat without constant watering. We refresh beds with fresh mulch and crisp edging, plant for sun and shade the way each lot actually falls, and build patios, walkways, and dry creek beds with proper drainage. Older lots in Hyde Park and Travis Heights often need shade-tolerant planting under mature oaks, while newer Mueller and Circle C yards start cleaner.',
+  },
+  'landscaping/round-rock': {
+    heading: 'Landscaping Round Rock Yards for Clay Soil and Heat',
+    body: 'Round Rock yards sit on Blackland Prairie clay that holds water after rain and bakes hard in summer, so planting here starts with the soil \u2014 amending beds, choosing plants that tolerate both extremes, and mulching to hold moisture. We design with Texas-tough natives like Lantana, Salvia greggii, and Yaupon Holly, refresh beds with fresh mulch and edging, and build walkways and dry creek beds that move water away from the house. Teravista, Forest Creek, and Paloma Lake homeowners pair new plantings with a front-yard refresh for curb appeal.',
+  },
+  'landscaping/cedar-park': {
+    heading: 'Hill Country Landscaping for Cedar Park Homes',
+    body: 'Cedar Park landscaping has to work with Hill Country soil \u2014 a limestone and clay mix that drains fast and dries out in summer \u2014 so we lean on native and drought-tolerant plants like Mountain Laurel, Mexican Feather Grass, and Salvia greggii, with deep mulch to hold moisture. We rebuild tired beds, add crisp edging, and install stone walkways and dry creek beds that suit the rocky terrain. Homes in Buttercup Creek, Twin Creeks, and the Ranch at Brushy Creek often ask for a front-yard refresh that lasts through summer.',
+  },
+  'landscaping/georgetown': {
+    heading: 'Landscaping New and Established Georgetown Yards',
+    body: 'Georgetown is one of the fastest-growing cities in Texas, and its yards split two ways \u2014 new lots in Wolf Ranch and Berry Creek that need a full landscape from bare dirt, and established homes near the historic downtown square that need beds refreshed and aging plantings replaced. We plant native, drought-tolerant varieties for Georgetown\u2019s clay and limestone soils, mulch deep to hold summer moisture, and add walkways, edging, and dry creek beds with proper drainage. Sun City residents often want low-maintenance beds that look good year-round without constant upkeep.',
+  },
+  'landscaping/pflugerville': {
+    heading: 'Landscaping Pflugerville Yards, Built for the Soil',
+    body: 'Pflugerville soil is a mix of Blackland Prairie clay and sandy loam, and it changes street by street, so we assess each yard before choosing plants. Native and drought-tolerant varieties like Lantana, Salvia greggii, and Yaupon Holly handle both extremes, and deep mulch keeps beds moist through the summer heat. We refresh tired beds, rebuild edging, and add stone walkways and dry creek beds where drainage needs help. Homes in Blackhawk, Falcon Pointe, and Avalon often pair a bed refresh with a full front-yard cleanup for curb appeal.',
+  },
+  'make-ready-services/austin': {
+    heading: 'Make-Ready Work for Austin Rentals',
+    body: 'Turning an Austin rental between tenants means moving fast without cutting corners \u2014 deep cleaning inside cabinets and appliances, hauling off what the last tenant left behind, touching up scuffed walls and trim, and tidying the yard and exterior. We work from your checklist or build the scope with you, and we handle single units and multi-unit turnovers across the city, from East Austin and Mueller to Circle C and Hyde Park. Send the property details and target date and we will respond within 24 hours to discuss the work.',
+  },
+  'make-ready-services/round-rock': {
+    heading: 'Rental Make-Ready Services in Round Rock',
+    body: 'Round Rock rentals turn over steadily, and landlords and property managers here usually need the same thing \u2014 a crew that can clean, haul, touch up, and tidy the exterior on a tight schedule between tenants. We deep clean kitchens and baths, clear leftover furniture and debris, handle minor touch-ups, and freshen the yard and entry so the home shows well at the first viewing. Teravista, Forest Creek, and Paloma Lake see regular turnover, and we can take on single units or several at once when the dates line up.',
+  },
+  'make-ready-services/cedar-park': {
+    heading: 'Make-Ready Services for Cedar Park Rentals',
+    body: 'Cedar Park rentals in Buttercup Creek, Twin Creeks, and the Ranch at Brushy Creek are often larger family homes, so a make-ready here is a bigger job \u2014 a full deep clean through multiple baths, haul-off of leftover items, touch-ups on walls and trim, and exterior work to bring the yard and entry back to showing condition. We work from your property manager checklist or build the scope together, and we confirm timing up front so the unit is ready for the next tenant on the date you need.',
+  },
+  'make-ready-services/georgetown': {
+    heading: 'Georgetown Rental Make-Ready, On Schedule',
+    body: 'Georgetown\u2019s growth means constant rental turnover \u2014 new tenants moving into Wolf Ranch and Berry Creek, and Sun City owners needing a unit refreshed between residents. A make-ready here usually means a deep clean of kitchens and baths, haul-off of what was left behind, touch-ups on scuffed walls and trim, and a yard tidy so the first showing lands well. We work from your checklist, confirm the scope and date up front, and respond within 24 hours so you can lock in the next lease without a gap.',
+  },
+  'make-ready-services/pflugerville': {
+    heading: 'Make-Ready Services for Pflugerville Rentals',
+    body: 'Pflugerville landlords in Blackhawk, Falcon Pointe, Avalon, and Heatherwilde often juggle several turnovers at once, and a make-ready crew has to keep pace \u2014 deep cleaning kitchens and baths, hauling off leftover furniture and debris, touching up walls and trim, and tidying the yard and entry. We take your checklist or build the scope with you, confirm the date up front, and work through single units or multiple properties when the schedule allows. Send the property details and target date and we will respond within 24 hours.',
+  },
 };
 
 // ---- City-name swapping for shared SEO copy ---------------------------

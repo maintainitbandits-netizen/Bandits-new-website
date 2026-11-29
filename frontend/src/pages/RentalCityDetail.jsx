@@ -1,10 +1,11 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Check, Clock, MapPin, Phone, ShieldCheck } from 'lucide-react';
-import { COMPANY } from '../mock';
+import { SERVICES, COMPANY } from '../mock';
 import { MAKE_READY_CHECKLIST } from '../data/makeReady';
 import { SERVICE_SEO } from '../seo';
-import { withCity } from '../data/serviceCity';
+import { SERVICE_CITY_NOTES, withCity } from '../data/serviceCity';
+import { BUSINESS_SCHEMA_ID } from '../config/site';
 import { BLOG_POSTS } from '../data/blog';
 import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
@@ -20,6 +21,10 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
   const description = `Rental ${isTurnover ? 'turnover' : 'make-ready'} services in ${cityMeta.fullName} for property managers and landlords. Discuss your checklist, location and desired date.`;
 
   const seo = SERVICE_SEO[service.slug] || {};
+  // City-specific note for this service/city when one exists (e.g. the
+  // make-ready content notes in SERVICE_CITY_NOTES). Renders only when
+  // present, exactly like ServiceCityDetail.
+  const cityNote = SERVICE_CITY_NOTES[`${service.slug}/${citySlug}`];
   // Shared SEO copy is swapped for this city via withCity (see data/serviceCity.js).
   const faqs = seo.faqs && seo.faqs.length ? seo.faqs : null;
   // Fallback questions shown when a rental service has no SEO FAQs yet.
@@ -44,7 +49,7 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
     '@type': 'Service',
     serviceType: label,
     provider: {
-      '@type': 'LocalBusiness', name: COMPANY.name, telephone: COMPANY.phone,
+      '@type': 'LocalBusiness', '@id': BUSINESS_SCHEMA_ID, name: COMPANY.name, telephone: COMPANY.phone,
       address: { '@type': 'PostalAddress', addressLocality: 'Austin', addressRegion: 'TX', addressCountry: 'US' },
     },
     areaServed: { '@type': 'City', name: cityMeta.fullName },
@@ -93,6 +98,12 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
             <h2 className="font-serif text-3xl md:text-4xl text-white">Plan your {cityMeta.name} rental turn</h2>
             <p className="text-neutral-400 mt-5 leading-relaxed">Every property needs a different scope. Cleaning, paint touch-ups, minor repairs, debris haul-off and exterior work can be discussed as part of your request. Pricing and scheduling depend on the property, scope and availability.</p>
             <p className="text-neutral-400 mt-4 leading-relaxed">For a property management request, include the number of units, access details, your checklist and any reporting requirements. If you own one rental, tell us what needs attention and when you&apos;d like the work completed.</p>
+            {cityNote && (
+              <>
+                <h3 className="font-serif text-2xl md:text-3xl text-white mt-8">{cityNote.heading}</h3>
+                <p className="text-neutral-400 mt-4 leading-relaxed">{cityNote.body}</p>
+              </>
+            )}
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10">
             {MAKE_READY_CHECKLIST.map(group => <div key={group.title} className="bg-[#0f0f0f] border border-[#222] rounded-2xl p-6">
@@ -145,6 +156,20 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
           </div>
         </section>
       )}
+      {/* OTHER SERVICES IN THIS CITY */}
+      <section className="py-16 bg-[#080808]">
+        <div className="max-w-6xl mx-auto px-5 lg:px-8">
+          <h2 className="font-serif text-3xl md:text-4xl text-white text-center">Other Services in {cityMeta.name}</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mt-10">
+            {SERVICES.filter(s => s.slug !== service.slug).map(s => (
+              <Link to={`/services/${s.slug}/${citySlug}`} key={s.slug} className="svc-card bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl p-5 hover:border-green-500/30 transition-colors">
+                <h3 className="text-white font-semibold">{s.title} in {cityMeta.name}</h3>
+                <span className="mt-3 inline-flex items-center gap-2 text-green-400 text-sm">Learn More <ArrowRight size={14}/></span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
       <section className="py-20">
         <div className="max-w-4xl mx-auto px-5 lg:px-8 text-center">
           <h2 className="font-serif text-3xl md:text-4xl text-white">Ready to discuss your rental?</h2>

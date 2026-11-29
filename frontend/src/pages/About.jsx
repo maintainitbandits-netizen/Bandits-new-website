@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Heart, Award, Users, Sprout, Recycle, Zap, CheckCircle, ArrowRight, Phone } from 'lucide-react';
 import { VALUES, STATS, TEAM_IMAGE, COMPANY } from '../mock';
 import SEO from '../components/SEO';
+import Breadcrumbs from '../components/Breadcrumbs';
 import CTASection from '../components/CTASection';
 
 const VALUE_ICONS = {
@@ -17,10 +18,11 @@ const VALUE_ICONS = {
 const About = () => (
   <div>
     <SEO
-      title="About Maintain It Bandits LLC | 3rd Generation Lawn Care Austin TX"
+      title="About Maintain It Bandits LLC | 3rd Generation Austin TX"
       description="Maintain It Bandits LLC is a 3rd generation family lawn care and home services company serving Austin TX. Locally owned, community driven, and built on decades of experience."
       path="/about"
     />
+    <Breadcrumbs items={[{ name: 'About', path: '/about' }]} />
 
     {/* HERO */}
     <section className="py-16 px-4 text-center border-b border-white/10">

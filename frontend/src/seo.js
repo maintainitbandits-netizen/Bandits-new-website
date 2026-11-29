@@ -110,7 +110,7 @@ export const SERVICE_SEO = {
   'interior-painting': paintingServices['interior-painting'].seo,
   'exterior-painting': paintingServices['exterior-painting'].seo,
   'lawn-mowing': {
-    metaTitle: 'Lawn Mowing Austin TX | Weekly & Bi-Weekly Service | Maintain It Bandits LLC',
+    metaTitle: 'Lawn Mowing Austin TX | Maintain It Bandits LLC',
     metaDesc: 'Professional lawn mowing services in Austin TX. Weekly & bi-weekly schedules, precise edging, premium equipment. Licensed & insured. Free estimates. Call (512) 518-1558.',
     keywords: 'lawn mowing Austin TX, weekly lawn service Austin, lawn maintenance Austin, lawn care company Austin',
     longContent: [
@@ -139,7 +139,7 @@ export const SERVICE_SEO = {
     ],
   },
   'landscaping': {
-    metaTitle: 'Landscaping Austin TX | Custom Landscape Design & Installation | Maintain It Bandits LLC',
+    metaTitle: 'Landscaping Austin TX | Maintain It Bandits LLC',
     metaDesc: 'Custom landscaping in Austin TX. Garden bed design, mulching, hardscaping, and native plant installation. Transform your outdoor space. Free estimates.',
     keywords: 'landscaping Austin TX, landscape design Austin, hardscaping Austin, garden bed installation Austin',
     longContent: [
@@ -155,7 +155,7 @@ export const SERVICE_SEO = {
     ],
   },
   'fertilization': {
-    metaTitle: 'Lawn Fertilization & Weed Control Austin TX | Maintain It Bandits LLC',
+    metaTitle: 'Lawn Fertilization Austin TX | Maintain It Bandits LLC',
     metaDesc: 'Seasonal fertilization & weed control programs for Austin TX lawns. Pre-emergent, post-emergent, and custom feeding plans. Free estimates.',
     keywords: 'lawn fertilization Austin, weed control Austin TX, lawn treatment Austin, fertilizer company Austin',
     longContent: [
@@ -171,7 +171,7 @@ export const SERVICE_SEO = {
     ],
   },
   'sod-installation': {
-    metaTitle: 'Sod Installation Austin TX | Bermuda, St. Augustine, Zoysia | Maintain It Bandits LLC',
+    metaTitle: 'Sod Installation Austin TX | Maintain It Bandits LLC',
     metaDesc: 'Professional sod installation in Austin TX. Premium Bermuda, St. Augustine, and Zoysia varieties. Site prep included. Free estimates.',
     keywords: 'sod installation Austin TX, new sod Austin, Bermuda sod Austin, St Augustine sod, Zoysia sod Austin',
     longContent: [
@@ -187,7 +187,7 @@ export const SERVICE_SEO = {
     ],
   },
   'property-maintenance': {
-    metaTitle: 'Property Maintenance Austin TX | Residential & Commercial | Maintain It Bandits LLC',
+    metaTitle: 'Property Maintenance Austin TX | Maintain It Bandits LLC',
     metaDesc: 'Comprehensive property maintenance in Austin TX for homes and commercial properties. Seasonal cleanups, tree trimming, leaf removal & more.',
     keywords: 'property maintenance Austin TX, commercial landscaping Austin, residential property maintenance Austin',
     longContent: [
@@ -203,7 +203,7 @@ export const SERVICE_SEO = {
     ],
   },
   'cleaning': {
-    metaTitle: 'Cleaning Services Austin TX | Move-In, Move-Out & Deep Clean | Maintain It Bandits LLC',
+    metaTitle: 'Cleaning Services Austin TX | Maintain It Bandits LLC',
     metaDesc: 'Discuss move-in, move-out, deep cleaning, and specialty cleanup in Austin TX. Request an estimate for your property.',
     keywords: 'move out cleaning Austin TX, deep cleaning Austin, move in cleaning Austin, rodent cleanup Austin',
     longContent: [
@@ -219,7 +219,7 @@ export const SERVICE_SEO = {
     ],
   },
   'mulching': {
-    metaTitle: 'Mulching Services Austin TX | Mulch Installation & Refresh | Maintain It Bandits LLC',
+    metaTitle: 'Mulching Austin TX | Maintain It Bandits LLC',
     metaDesc: 'Professional mulch installation in Austin TX. Hardwood, cedar & pine bark mulch supplied and installed. Retains moisture, stops weeds, boosts curb appeal. Free estimates.',
     keywords: 'mulching Austin TX, mulch installation Austin, garden bed mulch Austin, cedar mulch Austin TX',
     longContent: [
@@ -248,7 +248,7 @@ export const SERVICE_SEO = {
     ],
   },
   'shrub-trimming': {
-    metaTitle: 'Shrub & Hedge Trimming Austin TX | Professional Pruning | Maintain It Bandits LLC',
+    metaTitle: 'Shrub Trimming Austin TX | Maintain It Bandits LLC',
     metaDesc: 'Expert shrub and hedge trimming in Austin TX. We shape, prune, and maintain all shrub types. Licensed & insured. Request an estimate.',
     keywords: 'shrub trimming Austin TX, hedge trimming Austin, bush trimming Austin TX, shrub pruning Cedar Park',
     longContent: [
@@ -277,7 +277,7 @@ export const SERVICE_SEO = {
     ],
   },
   'flower-bed-planting': {
-    metaTitle: 'Flower Bed Design & Planting Austin TX | Garden Installation | Maintain It Bandits LLC',
+    metaTitle: 'Flower Bed Planting Austin TX | Maintain It Bandits LLC',
     metaDesc: 'Custom flower bed design and planting in Austin TX. Native and seasonal plants, soil prep, mulching included. Transform your curb appeal. Free estimates.',
     keywords: 'flower bed design Austin TX, garden bed installation Austin, flower bed planting Round Rock Cedar Park, garden installation Austin TX',
     longContent: [
@@ -306,7 +306,7 @@ export const SERVICE_SEO = {
     ],
   },
   'seasonal-cleanup': {
-    metaTitle: 'Seasonal Yard Cleanup Austin TX | Spring & Fall Cleanup | Maintain It Bandits LLC',
+    metaTitle: 'Seasonal Cleanup Austin TX | Maintain It Bandits LLC',
     metaDesc: 'Spring and fall yard cleanup services in Austin TX. Leaf removal, bed cleanouts, debris hauling & more. Licensed & insured. Request an estimate.',
     keywords: 'seasonal yard cleanup Austin TX, spring cleanup Austin, fall yard cleanup Austin TX, leaf removal Austin',
     longContent: [
@@ -335,7 +335,7 @@ export const SERVICE_SEO = {
     ],
   },
   'yard-work': {
-    metaTitle: 'Yard Work Services Austin TX | General Lawn & Yard Maintenance | Maintain It Bandits LLC',
+    metaTitle: 'Yard Work Austin TX | Maintain It Bandits LLC',
     metaDesc: 'Professional yard work in Austin TX. Mowing, edging, raking, trimming, cleanup and more. Licensed & insured. Request an estimate.',
     keywords: 'yard work Austin TX, yard maintenance Austin, general yard cleanup Austin TX, yard workers Austin near me',
     longContent: [
@@ -364,7 +364,7 @@ export const SERVICE_SEO = {
     ],
   },
   'mulch-rock-installation': {
-    metaTitle: 'Mulch & Rock Installation Austin TX | Decorative Groundcover | Maintain It Bandits LLC',
+    metaTitle: 'Mulch & Rock Austin TX | Maintain It Bandits LLC',
     metaDesc: 'Mulch and decorative rock installation in Austin TX. River rock, decomposed granite, and hardwood mulch. Weed suppression and curb appeal. Free estimates.',
     keywords: 'mulch and rock installation Austin TX, decomposed granite Austin TX, river rock landscaping Austin, decorative rock Austin TX',
     longContent: [
@@ -393,7 +393,7 @@ export const SERVICE_SEO = {
     ],
   },
   'junk-haul-off': {
-    metaTitle: 'Junk & Brush Haul-Off Austin TX | Yard Debris Removal | Maintain It Bandits LLC',
+    metaTitle: 'Junk Haul-Off Austin TX | Maintain It Bandits LLC',
     metaDesc: 'Fast junk and brush haul-off in Austin TX. Yard debris, brush piles, storm waste, and junk removed quickly. Request an estimate. Call (512) 518-1558.',
     keywords: 'junk haul off Austin TX, brush removal Austin TX, yard debris removal Austin, storm debris cleanup Austin TX',
     longContent: [
@@ -422,7 +422,7 @@ export const SERVICE_SEO = {
     ],
   },
   'pressure-washing': {
-    metaTitle: 'Pressure Washing Austin TX | Driveways, Patios & More | Maintain It Bandits LLC',
+    metaTitle: 'Pressure Washing Austin TX | Maintain It Bandits LLC',
     metaDesc: 'Professional pressure washing in Austin TX. We remove dirt, mold & grime from driveways, patios, fences & siding. Request an estimate. Call (512) 518-1558.',
     keywords: 'pressure washing Austin TX, power washing Austin, driveway cleaning Austin TX, patio cleaning Austin, soft wash Austin TX',
     longContent: [
@@ -451,7 +451,7 @@ export const SERVICE_SEO = {
     ],
   },
   'make-ready-services': {
-    metaTitle: 'Make Ready Services Austin TX | Maintain It Bandits',
+    metaTitle: 'Make Ready Services Austin TX | Maintain It Bandits LLC',
     metaDesc: 'Rental make-ready services for Austin-area landlords and property managers. Discuss cleaning, touch-ups, haul-off and exterior work for your rental.',
     keywords: 'make ready services Austin TX, rental make ready Austin, make ready cleaning, landlord services Austin, property manager make ready',
     longContent: [
@@ -469,7 +469,7 @@ export const SERVICE_SEO = {
     ],
   },
   'tenant-turnover-services': {
-    metaTitle: 'Tenant Turnover Services Austin TX | Maintain It Bandits',
+    metaTitle: 'Tenant Turnover Austin TX | Maintain It Bandits LLC',
     metaDesc: 'Tenant turnover work for Austin-area landlords and property managers. Share your checklist, locations and desired dates for a custom quote.',
     keywords: 'tenant turnover services Austin TX, rental turnover Austin, apartment turnover, property management turnover Austin',
     longContent: [

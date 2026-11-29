@@ -4,16 +4,18 @@ import { MapPin, ArrowRight } from 'lucide-react';
 import { SERVICE_AREAS, COMPANY } from '../mock';
 import { SERVICE_AREAS_DETAIL } from '../seo';
 import SEO from '../components/SEO';
+import Breadcrumbs from '../components/Breadcrumbs';
 import CTASection from '../components/CTASection';
 
 const ServiceAreas = () => (
   <div>
     <SEO
-      title="Service Areas | Lawn Care & Home Services Austin TX | Maintain It Bandits LLC"
+      title="Service Areas | Lawn Care Austin TX | Maintain It Bandits LLC"
       description="Discuss interior and exterior painting, lawn care and home services in Austin and nearby communities. Contact us to confirm availability for your property."
       keywords="lawn care service areas Austin TX, Round Rock lawn care, Cedar Park landscaping, Georgetown lawn service, Austin metro lawn care"
       path="/service-areas"
     />
+    <Breadcrumbs items={[{ name: 'Service Areas', path: '/service-areas' }]} />
     <section className="py-20 bg-[#0a0a0a] border-b border-[#161616]">
       <div className="max-w-5xl mx-auto px-5 lg:px-8 text-center">
         <span className="chip inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs tracking-widest font-medium uppercase"><MapPin size={14}/> Service Areas</span>
