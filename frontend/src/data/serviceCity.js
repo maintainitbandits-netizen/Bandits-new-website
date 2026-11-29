@@ -356,6 +356,542 @@ export const SERVICE_CITY_NOTES = {
     heading: 'Water-Wise Lawn Fertilization in Dripping Springs',
     body: 'Dripping Springs lots are often larger, with native plantings and natural areas alongside the lawn, and the thin Hill Country soil means feeding has to work with water-wise care. We time fertilizer to Bermuda and native grasses that handle hot, dry summers, with spring and summer applications and a fall feeding, plus weed control where needed. Steady, well-timed feeding helps the lawn stay thick without heavy watering, which matters where water conservation is a priority. Share your grass type and lawn concerns and we will discuss product options.',
   },
+  'fertilization/hutto': {
+    heading: 'Lawn Fertilization for Hutto\'s New Lawns on Williamson County Clay',
+    body: 'Hutto is one of the fastest-growing cities in Williamson County, and many lawns in Star Ranch, Legends of Hutto, and Riverwalk are freshly established turf that needs a steady feeding program to root in on clay soil. We time fertilizer to the grass: Bermuda and St. Augustine green up with spring and summer applications, paired with weed control where needed, and a fall feeding carries the turf through winter. Share your grass type and past treatments and we will discuss product options.',
+  },
+  'fertilization/taylor': {
+    heading: 'Lawn Fertilization for Taylor Lawns on Blackland Prairie Clay',
+    body: 'Taylor sits on Blackland Prairie clay, which holds moisture after rain and turns hard in a dry spell, so feeding has to work with the soil and the season. We time fertilizer to the grass: Bermuda and St. Augustine green up with spring and summer applications, paired with weed control where needed, and a fall feeding carries the turf through winter. New lawns in Taylor Ranch and Heritage Oaks need a steady program to establish, while older lawns near the downtown square need feeding to stay thick.',
+  },
+  'sod-installation/austin': {
+    heading: 'New Sod Installation for Austin Lawns, Same-Day Green',
+    body: 'Whether you are starting fresh, replacing a worn-out lawn, or finishing new construction, we install premium sod that gives you a green lawn the same day. We start with proper prep: removing old grass, grading the soil, and adding topsoil where needed so the new turf roots in evenly. Bermuda suits full-sun yards, St. Augustine handles shade under the oaks, and Zoysia offers a dense, drought-tolerant turf for busy lawns, and after install we walk you through watering-in so the sod establishes well through the Central Texas heat.',
+  },
+  'sod-installation/round-rock': {
+    heading: 'Sod Installation for Round Rock Lawns on Blackland Prairie Clay',
+    body: 'Round Rock lawns sit on Blackland Prairie clay that holds water after rain and bakes hard in summer, so a new sod install starts with grading and soil prep, not just laying turf. We remove old or worn grass, level the ground, and add topsoil where needed so the new sod roots in evenly and drains properly. Bermuda takes the full-sun spots while St. Augustine covers shaded yards in Teravista, Forest Creek, and Paloma Lake, and we water in the new turf and walk you through aftercare.',
+  },
+  'sod-installation/cedar-park': {
+    heading: 'Sod Installation for Cedar Park Lawns in Hill Country Soil',
+    body: 'Cedar Park lawns grow in a Hill Country mix of limestone and clay that drains fast and dries out in summer heat, so new sod needs careful grading and soil prep first. We remove worn turf, level the ground, and add topsoil where needed so the new grass roots in evenly. St. Augustine does well in the shade of the area\'s live oaks while Bermuda takes the full-sun spots, and Zoysia suits yards needing a dense, drought-tolerant turf, and we water in the new sod and walk you through aftercare.',
+  },
+  'sod-installation/georgetown': {
+    heading: 'Sod Installation for Georgetown Lawns, New and Established',
+    body: 'Georgetown is one of the fastest-growing cities in Texas, and many lawns in Wolf Ranch, Berry Creek, and Crystal Falls are new lots that need sod from bare dirt. We grade the soil, add topsoil where needed, and lay the sod so it roots in evenly, then water it in and explain aftercare. Bermuda suits sunny new yards while St. Augustine handles shade, and Zoysia offers a dense turf for busy family lawns, and older lawns near the historic downtown square can be replaced when worn turf no longer recovers.',
+  },
+  'sod-installation/pflugerville': {
+    heading: 'Sod Installation for Pflugerville Lawns on Clay and Sandy Loam',
+    body: 'Pflugerville lawns sit on a mix of Blackland Prairie clay and sandy loam, so one street can hold water while the next dries out, and new sod needs grading and soil prep matched to each lot. We remove worn turf, level the ground, and add topsoil where needed so the new grass roots in evenly. Bermuda and St. Augustine are the common grasses here, with Zoysia a good fit for dense, drought-tolerant turf, and we water in the new sod and walk you through aftercare.',
+  },
+  'sod-installation/leander': {
+    heading: 'Sod Installation for Leander Lawns on the Hill Country Edge',
+    body: 'Leander sits on the edge of the Hill Country, where thin, rocky soil over limestone dries fast and cedar shade changes what grows where, so new sod needs careful grading and soil prep. We remove worn turf, level the ground, and add topsoil where needed so the new grass roots in evenly. St. Augustine handles the shade while Bermuda takes the open sun, and Zoysia suits yards that need a dense, drought-tolerant turf, and we water in the new sod and walk you through aftercare so it establishes well.',
+  },
+  'sod-installation/bee-cave': {
+    heading: 'Sod Installation for Bee Cave Estates and Hill Country Lots',
+    body: 'Bee Cave properties near Falconhead, Spanish Oaks, and Sweetwater often have larger lots and Hill Country terrain, so a sod install here starts with grading and soil prep suited to thin limestone soil. We remove worn turf, level the ground, and add topsoil where needed so the new grass roots in evenly. St. Augustine thrives in the shade of the area\'s oaks while Bermuda covers the sunny slopes, and Zoysia offers a dense, drought-tolerant turf for high-end lawns, and we water in the new sod and walk you through aftercare.',
+  },
+  'sod-installation/west-lake-hills': {
+    heading: 'Sod Installation for West Lake Hills Shaded and Sloped Lots',
+    body: 'West Lake Hills lots are often steep and heavily shaded by mature oaks, so the grass here is usually St. Augustine or shade-tolerant Zoysia rather than sun-loving Bermuda. A sod install on slopes takes careful grading so the new turf roots in evenly and water runs off instead of pooling. We remove worn turf, level and prep the soil, and lay the sod with attention to the slope and shade on each lot, and after install we water in the new grass and walk you through aftercare.',
+  },
+  'sod-installation/lakeway': {
+    heading: 'Sod Installation for Lakeway Lawns Around Oaks and Hill Country Terrain',
+    body: 'Lakeway properties in Rough Hollow, Serene Hills, and Flintrock Falls often pair large lots with mature oaks and Hill Country terrain, so lawns here are a mix of sun and shade. We remove worn turf, grade the soil, and add topsoil where needed so the new sod roots in evenly on thin, rocky ground. Bermuda grows in the open while St. Augustine covers the ground under the trees, and Zoysia offers a dense turf for busy family lawns, and we water in the new sod and walk you through aftercare.',
+  },
+  'sod-installation/dripping-springs': {
+    heading: 'Water-Wise Sod Installation for Dripping Springs Lawns',
+    body: 'Dripping Springs lots are often larger, with native plantings alongside the lawn, and the thin Hill Country soil means new sod needs grading and soil prep that works with water-wise care. We remove worn turf, level the ground, and add topsoil where needed so the new grass roots in evenly. Bermuda and native grasses handle the hot, dry summers best, and Zoysia offers a dense, drought-tolerant turf that holds up without heavy watering. We water in the new sod and walk you through aftercare suited to the season.',
+  },
+  'sod-installation/hutto': {
+    heading: 'Sod Installation for Hutto\'s New Lawns, From Bare Dirt to Green',
+    body: 'Hutto is one of the fastest-growing cities in Williamson County, and many lawns in Star Ranch, Legends of Hutto, and Riverwalk are new lots that need sod from bare dirt. We grade the soil, add topsoil where needed, and lay the sod so it roots in evenly, then water it in and walk you through aftercare. Bermuda suits sunny new yards while St. Augustine handles the shade, and Zoysia offers a dense turf for family lawns, and freshly laid sod needs a watering routine to establish on Williamson County clay.',
+  },
+  'sod-installation/taylor': {
+    heading: 'Sod Installation for Taylor Lawns, New and Established',
+    body: 'Taylor is growing fast with the Samsung plant, and many lawns in Taylor Ranch and Heritage Oaks are new lots that need sod from bare dirt. We grade the Blackland Prairie clay, add topsoil where needed, and lay the sod so it roots in evenly, then water it in and explain aftercare. Bermuda suits sunny new yards while St. Augustine handles the shade, and Zoysia offers a dense, drought-tolerant turf for busy family lawns, and older lawns near the downtown square can be replaced when worn turf no longer recovers.',
+  },
+  'property-maintenance/austin': {
+    heading: 'Ongoing Property Upkeep Across Austin',
+    body: 'Austin homes need steady upkeep through the Central Texas heat, and a regular maintenance visit keeps small problems from becoming big ones. We handle mowing and edging, trimming, yard cleanup, and small repairs around the house, so the property stays tidy between tenants or through the seasons. Older homes in Hyde Park and Tarrytown often need extra attention on worn trim and overgrown beds, while newer condos in Mueller and East Austin usually need a fast exterior tidy and lawn care.',
+  },
+  'property-maintenance/round-rock': {
+    heading: 'Property Maintenance for Round Rock Homes and Rentals',
+    body: 'Round Rock properties turn over steadily, and regular upkeep keeps a home or rental ready to show on short notice. We mow and edge, trim shrubs, clear yard debris, and handle small repairs around the house, from a loose fence board to a scuffed entry. Homes in Teravista, Forest Creek, Paloma Lake, and Sonoma often pair a recurring lawn schedule with seasonal cleanup, so the yard never falls behind. Tell us what needs attention and whether you want a one-time visit or ongoing care.',
+  },
+  'property-maintenance/cedar-park': {
+    heading: 'Recurring Property Care for Cedar Park Homes',
+    body: 'Cedar Park homes in Buttercup Creek, Twin Creeks, and the Ranch at Brushy Creek are often larger family houses with big yards, so upkeep here is a steady routine rather than a one-off job. We mow and edge, trim shrubs, clear beds and debris, and take care of small repairs that keep the property looking sharp. Hill Country limestone and clay soil means beds dry out fast in summer, so regular watering checks and mulch top-ups matter. Share what needs attention and we will set up a schedule that fits.',
+  },
+  'property-maintenance/georgetown': {
+    heading: 'Property Maintenance for Georgetown, New and Established',
+    body: 'Georgetown keeps growing, and its properties split two ways: new homes in Wolf Ranch and Berry Creek that need a steady routine from the start, and established homes near the historic downtown square that need beds refreshed and aging trim repaired. We handle mowing, trimming, yard cleanup, and small repairs, keeping the property show-ready between tenants or through the seasons. Sun City residents often want reliable, low-fuss upkeep without constant scheduling. Tell us what needs attention and how often you want us out.',
+  },
+  'property-maintenance/pflugerville': {
+    heading: 'Steady Property Upkeep for Pflugerville Homes',
+    body: 'Pflugerville families in Blackhawk, Falcon Pointe, Avalon, and Heatherwilde often juggle busy schedules, so a regular maintenance visit keeps the property from slipping behind. We mow and edge, trim shrubs, clear yard debris, and handle small repairs around the house and yard. The mix of clay and sandy loam soil here means lawn care needs vary street by street, and we adjust the routine to each property. Tell us what needs attention and whether you want a one-time visit or ongoing care.',
+  },
+  'property-maintenance/leander': {
+    heading: 'Property Maintenance on the Leander Hill Country Edge',
+    body: 'Leander sits on the edge of the Hill Country, where rocky terrain and cedar shade change what a property needs from one lot to the next. We mow and edge, trim shrubs, clear brush and yard debris, and handle small repairs, keeping the home tidy through the seasons. Homes in Travisso, Crystal Falls, and Bryson range from starter houses to larger estates, and each gets a routine matched to its size and ground. Share what needs attention and we will confirm a schedule that fits.',
+  },
+  'property-maintenance/bee-cave': {
+    heading: 'Property Care for Bee Cave Estates',
+    body: 'Bee Cave properties near Falconhead, Spanish Oaks, Ladera, and Sweetwater are often larger lots with Hill Country terrain and custom landscaping that needs experienced, detail-oriented care. We handle mowing and edging, trimming, yard cleanup, and small repairs, keeping the property looking sharp without constant oversight. Proximity to Lake Travis means water-wise upkeep matters here, and we plan each visit around sun, shade, and soil. Tell us what needs attention and whether you want a one-time visit or ongoing care.',
+  },
+  'property-maintenance/west-lake-hills': {
+    heading: 'Detail-Oriented Property Upkeep in West Lake Hills',
+    body: 'West Lake Hills properties in Rollingwood and Davenport Ranch are steep, heavily shaded by mature oaks, and full of high-end landscape features that need careful handling. We mow on slopes with care, trim shrubs, clear oak leaf litter and yard debris, and handle small repairs around the house. Multi-level layouts and stone steps take extra attention, and we treat every visit as detail work because that is the standard in this community. Share what needs attention and we will confirm the scope and schedule.',
+  },
+  'property-maintenance/lakeway': {
+    heading: 'Property Maintenance for Lakeway Lake-Area Homes',
+    body: 'Lakeway homes in Rough Hollow, Serene Hills, and Flintrock Falls often pair large lots with mature oaks and Hill Country views, so curb appeal matters and upkeep has to keep pace. We mow and edge, trim shrubs, clear yard debris, and handle small repairs, keeping the property show-ready through the seasons. Homes backing to Lake Travis often want a clean front yard and tidy beds that frame the view without constant work. Tell us what needs attention and whether you want a one-time visit or ongoing care.',
+  },
+  'property-maintenance/dripping-springs': {
+    heading: 'Property Upkeep for Dripping Springs Acreage and Homes',
+    body: 'Dripping Springs properties in Belterra, Caliterra, Headwaters, and Howard Ranch often sit on larger lots with native plantings and natural areas alongside the lawn, so upkeep here covers more ground than a suburban lot. We mow and edge, trim shrubs, clear brush and debris, and handle small repairs, working with the rugged Hill Country terrain rather than against it. Water-wise care is a priority here, and a steady routine keeps the property tidy through hot, dry summers. Share what needs attention and we will set up a schedule.',
+  },
+  'property-maintenance/hutto': {
+    heading: 'Property Maintenance for Fast-Growing Hutto',
+    body: 'Hutto is growing fast, and many of its homes in Star Ranch, Legends of Hutto, and Riverwalk are newer builds that need a steady upkeep routine to settle in well. We mow and edge, trim shrubs, clear yard debris, and handle small repairs, keeping the property show-ready between tenants or through the seasons. Freshly established turf on Williamson County clay needs a consistent schedule to root in, so we set up a routine that grows with the neighborhood. Tell us what needs attention and how often you want us out.',
+  },
+  'property-maintenance/taylor': {
+    heading: 'Property Upkeep for Taylor Homes and Rentals',
+    body: 'Taylor is growing fast with the Samsung plant, and properties near the downtown square, Murphy Park, and the developments in Taylor Ranch and Heritage Oaks are seeing turnover. We mow and edge, trim shrubs, clear yard debris, and handle small repairs, keeping a home or rental ready to show. Older homes near downtown often need extra attention on worn trim and overgrown beds, while new lots need a steady routine to establish. Share what needs attention and whether you want a one-time visit or ongoing care.',
+  },
+  'interior-painting/austin': {
+    heading: 'Interior Painting for Austin Homes, Condos, and Rentals',
+    body: 'A fresh coat of paint changes how an Austin home feels, for a lived-in home or a rental between tenants. We paint walls, ceilings, and trim, and we repair drywall scuffs, dings, and nail holes before the paint goes on. Older homes in Hyde Park and Tarrytown often need careful prep on worn plaster and trim, while newer condos in Mueller and East Austin usually need a fast, tidy turnover repaint. Share the rooms and timing and we will confirm the scope.',
+  },
+  'interior-painting/round-rock': {
+    heading: 'Interior Painting for Round Rock Homes and Turnovers',
+    body: 'Round Rock homes in Teravista, Forest Creek, Paloma Lake, and Sonoma see steady turnover, and a repaint between tenants is often what makes a home show well. We paint walls, ceilings, and trim, repair drywall dings and scuffs first, and refresh tired colors for lived-in family homes. Most jobs here cover several rooms at once, so we plan the order room by room and keep the work tidy while you are still living there. Tell us the rooms, colors, and timing and we will confirm the scope.',
+  },
+  'interior-painting/cedar-park': {
+    heading: 'Interior Painting for Cedar Park Family Homes',
+    body: 'Cedar Park homes in Buttercup Creek, Twin Creeks, and the Ranch at Brushy Creek are often larger family houses with kitchens and multiple bedrooms, so a repaint here covers a lot of wall space. We paint walls, ceilings, and trim, repair drywall before painting, and refresh scuffed hallways and rooms that take the most wear. A color refresh can make an older home feel new without a remodel, and we keep the work clean. Share the rooms and your color ideas and we will confirm the scope.',
+  },
+  'interior-painting/georgetown': {
+    heading: 'Interior Painting for Georgetown, New Homes and Old',
+    body: 'Georgetown keeps growing, and painting work here follows two patterns: new owners in Wolf Ranch and Berry Creek wanting builder-grade walls warmed up with real color, and Sun City residents refreshing a home they have lived in for years. We paint walls, ceilings, and trim, repair drywall scuffs and nail holes first, and take extra care in older homes near the historic downtown square, where worn plaster and older trim need patient prep. Tell us the rooms, the existing paint condition, and your timing and we will confirm the scope.',
+  },
+  'interior-painting/pflugerville': {
+    heading: 'Interior Painting for Pflugerville Homes and Rentals',
+    body: 'Pflugerville landlords in Blackhawk, Falcon Pointe, Avalon, and Heatherwilde often repaint between tenants, and a clean, neutral finish helps a home lease fast. We paint walls, ceilings, and trim, repair drywall dings and scuffs before painting, and refresh lived-in family homes that need a color update rather than a full remodel. Most turnover repaints here cover the whole home, so we plan the work room by room and keep the schedule tight. Share the rooms, colors, and target date and we will confirm the scope.',
+  },
+  'interior-painting/leander': {
+    heading: 'Interior Painting for Leander Homes, New and Lived-In',
+    body: 'Leander homes in Travisso, Crystal Falls, and Bryson range from new builds to starter houses that have seen a few years of family life, and both benefit from a careful repaint. We paint walls, ceilings, and trim, repair drywall dings, cracks, and nail holes first, and refresh scuffed hallways and bedrooms. Newer builds often want builder white replaced with warmer color, while lived-in homes need the wear of daily life covered properly. Tell us the rooms, colors, and timing and we will confirm the scope.',
+  },
+  'interior-painting/bee-cave': {
+    heading: 'Interior Painting for Bee Cave Homes and Estates',
+    body: 'Bee Cave homes near Falconhead, Spanish Oaks, Ladera, and Sweetwater are often larger properties with tall ceilings, big kitchens, and custom finishes that show wear fast. We paint walls, ceilings, and trim, repair drywall before painting, and take care with detailed trim work and high walls. A color refresh here can warm up a large open space or brighten rooms shaded by the area\'s mature oaks. Share the rooms, the existing paint condition, and your timing and we will confirm the scope and availability.',
+  },
+  'interior-painting/west-lake-hills': {
+    heading: 'Careful Interior Painting for West Lake Hills Homes',
+    body: 'West Lake Hills homes in Rollingwood and Davenport Ranch are high-end properties, and interior painting here means careful, detail-oriented work from prep to final coat. We paint walls, ceilings, and trim, repair drywall scuffs and dings first, and protect floors, built-ins, and custom finishes throughout the job. Steep lots and multi-level layouts mean tall stairwells and vaulted ceilings, and we take the time to cut clean lines on every one. Share the rooms and colors and we will confirm the scope.',
+  },
+  'interior-painting/lakeway': {
+    heading: 'Interior Painting for Lakeway Lake-Area Homes',
+    body: 'Lakeway homes in Rough Hollow, Serene Hills, and Flintrock Falls are often larger lake-area properties with big living spaces, multiple bedrooms, and tall ceilings. We paint walls, ceilings, and trim, repair drywall before painting, and refresh rooms that have faded or scuffed over years of use. A color update can make a large home feel warmer and more current, especially in rooms with Hill Country views that deserve a clean backdrop. Tell us the rooms, colors, and timing and we will confirm the scope.',
+  },
+  'interior-painting/dripping-springs': {
+    heading: 'Interior Painting for Dripping Springs Homes',
+    body: 'Dripping Springs homes in Belterra, Caliterra, Headwaters, and Howard Ranch often sit on larger lots with spacious rooms, guest houses, and ranch-style layouts that add up to a lot of wall space. We paint walls, ceilings, and trim, repair drywall dings and cracks first, and refresh lived-in homes that need a color update rather than a remodel. Guest houses and extra bedrooms are common here, so share the full room count up front. Tell us the rooms, colors, and timing and we will confirm the scope.',
+  },
+  'interior-painting/hutto': {
+    heading: 'Interior Painting for Hutto Homes and Turnovers',
+    body: 'Hutto is growing fast, and much of our painting work follows a move: new owners in Star Ranch, Legends of Hutto, and Riverwalk wanting builder-grade walls given real color, or renters leaving a home that needs a turnover repaint. We paint walls, ceilings, and trim, repair drywall scuffs and nail holes before painting, and keep turnover jobs on a tight schedule. Newer builds usually need a fast, clean repaint between tenants. Share the rooms, colors, and target date and we will confirm the scope.',
+  },
+  'interior-painting/taylor': {
+    heading: 'Interior Painting for Taylor Homes, Old and New',
+    body: 'Taylor homes near the downtown square, Murphy Park, and the new developments in Taylor Ranch and Heritage Oaks are seeing steady turnover as the city grows with the Samsung plant. We paint walls, ceilings, and trim, repair drywall before painting, and refresh both older homes near downtown and new builds that need builder white warmed up. Older homes often need extra prep on worn plaster and trim before the paint goes on. Tell us the rooms, colors, and timing and we will confirm the scope.',
+  },
+  'exterior-painting/austin': {
+    heading: 'Exterior Painting for Austin Homes, Built for Texas Sun',
+    body: 'Austin homes take a beating from Central Texas sun, summer storms, and oak pollen, so a lasting exterior paint job starts with prep \u2014 power washing, scraping loose paint, caulking gaps, and priming bare wood before a single coat goes on. We paint siding, trim, doors, and shutters with weather-resistant finishes built for heat and humidity, and older bungalows in Hyde Park and Tarrytown often need extra work on cracked trim and worn wood. The result is a clean, even finish that protects the home and lifts curb appeal.',
+  },
+  'exterior-painting/round-rock': {
+    heading: 'Exterior Painting for Round Rock Homes and Rentals',
+    body: 'Round Rock homes in Teravista, Forest Creek, and Paloma Lake face the same Central Texas sun and hail-season storms as the rest of the metro, and a good paint job starts with careful prep \u2014 washing, scraping, caulking, and priming before the finish coats. We paint siding, trim, doors, and shutters with weather-resistant finishes that hold up to heat and heavy rain, and newer builds here often need touch-ups where builder-grade paint has already faded. Tell us the surfaces and condition, and we will confirm the scope before we start.',
+  },
+  'exterior-painting/cedar-park': {
+    heading: 'Exterior Painting for Cedar Park Homes in Hill Country Air',
+    body: 'Cedar Park homes in Buttercup Creek, Twin Creeks, and the Ranch at Brushy Creek sit in Hill Country air full of limestone dust and oak pollen, which wears paint down fast if the surface is not prepped first. We wash, scrape, caulk, and prime siding, trim, doors, and shutters, then apply weather-resistant finishes made for Central Texas sun and storms. Shaded lots under the area\u2019s oaks often need extra attention on trim and north-facing walls where moisture lingers.',
+  },
+  'exterior-painting/georgetown': {
+    heading: 'Exterior Painting for Georgetown Homes, New and Historic',
+    body: 'Georgetown splits two ways \u2014 new homes in Wolf Ranch and Berry Creek that need a fresh coat done right, and older homes near the historic downtown square where worn siding and cracked trim need real prep first. We wash, scrape, caulk, and prime every surface, then paint siding, trim, doors, and shutters with weather-resistant finishes built for Central Texas heat and storms. Sun City homeowners often ask for a full refresh that holds up year after year without constant touch-ups.',
+  },
+  'exterior-painting/pflugerville': {
+    heading: 'Exterior Painting for Pflugerville Homes and Rentals',
+    body: 'Pflugerville homes in Blackhawk, Falcon Pointe, Avalon, and Heatherwilde see the same hard sun and storm seasons as the rest of Central Texas, and a paint job that lasts starts with prep \u2014 washing off clay dust and pollen, scraping loose paint, caulking gaps, and priming bare wood. We paint siding, trim, doors, and shutters with weather-resistant finishes that stand up to heat and heavy rain. Tell us the surfaces, the condition, and your color preferences, and we will confirm the scope and timing.',
+  },
+  'exterior-painting/leander': {
+    heading: 'Exterior Painting for Leander Homes on the Hill Country Edge',
+    body: 'Leander homes in Travisso, Crystal Falls, and Bryson sit on the Hill Country edge, where rocky terrain, cedar shade, and wide-open sun all wear on exterior paint in different ways. We prep every surface first \u2014 washing, scraping loose paint, caulking gaps, and priming bare wood \u2014 then apply weather-resistant finishes to siding, trim, doors, and shutters. Homes with heavy cedar cover often need extra work on shaded trim where moisture lingers, while sunny lots fade fastest on south-facing walls.',
+  },
+  'exterior-painting/bee-cave': {
+    heading: 'Exterior Painting for Bee Cave Estates and Custom Homes',
+    body: 'Bee Cave homes near Falconhead, Spanish Oaks, and Sweetwater are often larger properties with custom finishes, and a paint job here needs the same care as the rest of the home. We wash, scrape, caulk, and prime siding, trim, doors, and shutters, then apply weather-resistant finishes built for Hill Country sun and storms. Lake Travis proximity means strong sun exposure on open lots, so we use finishes that resist fading and peeling through the hottest months.',
+  },
+  'exterior-painting/west-lake-hills': {
+    heading: 'Exterior Painting for West Lake Hills Homes, Done with Care',
+    body: 'West Lake Hills homes in Rollingwood and Davenport Ranch are high-end properties on steep, heavily shaded lots, and exterior painting here takes a careful touch \u2014 washing off oak pollen and leaf residue, scraping loose paint, caulking gaps, and priming bare wood before any finish coat. We paint siding, trim, doors, and shutters with weather-resistant finishes that hold up to Central Texas sun and storms. Shaded, north-facing walls often need extra prep where moisture and mildew collect.',
+  },
+  'exterior-painting/lakeway': {
+    heading: 'Exterior Painting for Lakeway Homes by the Lake',
+    body: 'Lakeway homes in Rough Hollow, Serene Hills, and Flintrock Falls pair large lots and Hill Country views with strong sun and lake humidity, both of which wear exterior paint down over time. We prep every surface \u2014 washing, scraping, caulking, and priming \u2014 then paint siding, trim, doors, and shutters with weather-resistant finishes made for Central Texas heat and storms. Homes backing to Lake Travis often need extra attention on sun-exposed walls and trim that fade fastest.',
+  },
+  'exterior-painting/dripping-springs': {
+    heading: 'Exterior Painting for Dripping Springs Ranch and Hill Country Homes',
+    body: 'Dripping Springs homes in Belterra, Caliterra, and Headwaters often sit on larger lots with native plantings and open Hill Country sky, so exterior paint takes the full force of sun, wind, and summer storms. We wash, scrape, caulk, and prime siding, trim, doors, and shutters, then apply weather-resistant finishes built to hold color through the heat. Ranch-style homes with long rooflines and wide trim often need extra prep on weathered wood before the finish coats go on.',
+  },
+  'exterior-painting/hutto': {
+    heading: 'Exterior Painting for Hutto Homes, New Builds Included',
+    body: 'Hutto is growing fast, and many homes in Star Ranch, Legends of Hutto, and Riverwalk are newer builds where builder-grade paint is already fading in the Central Texas sun. We wash off construction dust, scrape loose paint, caulk gaps, and prime bare wood, then paint siding, trim, doors, and shutters with weather-resistant finishes made for heat and storms. A fresh exterior coat is one of the fastest ways to lift a newer home\u2019s curb appeal.',
+  },
+  'exterior-painting/taylor': {
+    heading: 'Exterior Painting for Taylor Homes, Old and New',
+    body: 'Taylor homes split two ways \u2014 older houses near the historic downtown square and Murphy Park where worn siding and cracked trim need real prep, and new builds in Taylor Ranch and Heritage Oaks where builder-grade paint is already fading. We wash, scrape, caulk, and prime every surface, then paint siding, trim, doors, and shutters with weather-resistant finishes built for Central Texas heat and storms. As the city grows, a fresh exterior coat is one of the fastest ways to lift curb appeal.',
+  },
+  'mulching/austin': {
+    heading: 'Mulching Austin Beds for Heat, Weeds, and Curb Appeal',
+    body: 'Austin summers are brutal on plant roots, and a proper layer of fresh mulch keeps soil cooler, holds moisture between waterings, and blocks the sunlight weed seeds need to sprout. We clean out beds, edge crisp borders between turf and beds, and lay mulch at an even depth around trees and plantings, keeping it away from stems and trunks to prevent rot. Older lots in Hyde Park and Tarrytown with mature oaks benefit most, since deep mulch also feeds the soil as it breaks down.',
+  },
+  'mulching/round-rock': {
+    heading: 'Mulching Round Rock Beds on Blackland Prairie Clay',
+    body: 'Round Rock beds sit on Blackland Prairie clay that holds water after rain and bakes hard in summer, so fresh mulch does real work here \u2014 holding moisture, suppressing weeds, and keeping soil temperatures steady. We clean out beds in Teravista, Forest Creek, and Paloma Lake, edge clean borders, and lay mulch at an even depth around trees and plantings, keeping it clear of stems and trunks. A spring refresh before the heat arrives is the best timing for most Round Rock homes.',
+  },
+  'mulching/cedar-park': {
+    heading: 'Mulching Cedar Park Beds in Hill Country Soil',
+    body: 'Cedar Park beds grow in a Hill Country mix of limestone and clay that drains fast and dries out in summer heat, so a deep layer of fresh mulch matters \u2014 it holds moisture, suppresses weeds, and keeps roots cool. We clean out beds in Buttercup Creek, Twin Creeks, and the Ranch at Brushy Creek, edge crisp borders, and lay mulch evenly around trees and plantings, keeping it away from stems and trunks. A spring refresh sets beds up before the hottest months arrive.',
+  },
+  'mulching/georgetown': {
+    heading: 'Mulching Georgetown Beds, New Lots and Established Yards',
+    body: 'Georgetown beds split two ways \u2014 new lots in Wolf Ranch and Berry Creek that need mulch from bare dirt, and established homes near the historic downtown square where old mulch has thinned out and weeds have moved in. We clean out beds, edge clean borders, and lay fresh mulch at an even depth around trees and plantings, keeping it clear of stems and trunks to prevent rot. Sun City residents often ask for low-maintenance beds that look tidy year-round with a spring and fall refresh.',
+  },
+  'mulching/pflugerville': {
+    heading: 'Mulching Pflugerville Beds for Clay and Sandy Loam',
+    body: 'Pflugerville soil is a mix of Blackland Prairie clay and sandy loam that changes street by street, so mulch has to work with each bed \u2014 holding moisture where soil dries fast and keeping weeds down where it stays damp. We clean out beds in Blackhawk, Falcon Pointe, and Avalon, edge crisp borders, and lay fresh mulch evenly around trees and plantings, keeping it away from stems and trunks. A spring refresh before summer heat is the best timing for most Pflugerville homes.',
+  },
+  'mulching/leander': {
+    heading: 'Mulching Leander Beds on the Hill Country Edge',
+    body: 'Leander beds sit on the Hill Country edge, where thin, rocky soil over limestone dries fast and cedar shade changes what grows where. Fresh mulch holds moisture, suppresses weeds, and keeps roots cool through the summer heat, and we lay it at an even depth around trees and plantings in Travisso, Crystal Falls, and Bryson, keeping it clear of stems and trunks. We edge clean borders first so the finished beds look sharp against the turf.',
+  },
+  'mulching/bee-cave': {
+    heading: 'Mulching Bee Cave Beds for Estates and Native Plantings',
+    body: 'Bee Cave properties near Falconhead, Spanish Oaks, and Sweetwater often have larger beds, Hill Country terrain, and native plantings that need mulch to hold moisture through the dry summer. We clean out beds, edge crisp borders, and lay fresh mulch at an even depth around trees and plantings, keeping it away from stems and trunks to prevent rot. Lake Travis proximity means water-wise planting matters here, and a deep mulch layer is one of the simplest ways to keep beds healthy without constant watering.',
+  },
+  'mulching/west-lake-hills': {
+    heading: 'Mulching West Lake Hills Beds on Steep, Shaded Lots',
+    body: 'West Lake Hills lots in Rollingwood and Davenport Ranch are steep and heavily shaded by mature oaks, so mulch has to do more than look tidy \u2014 it holds moisture, suppresses weeds, and keeps soil from washing down slopes in heavy rain. We clean out beds, edge crisp borders, and lay fresh mulch evenly around trees and plantings, keeping it clear of stems and trunks. Oak leaf litter means beds here also need a thorough cleanout before the new mulch goes down.',
+  },
+  'mulching/lakeway': {
+    heading: 'Mulching Lakeway Beds for Large Lots and Lake Views',
+    body: 'Lakeway properties in Rough Hollow, Serene Hills, and Flintrock Falls often pair large lots with mature oaks and Hill Country views, so beds here are bigger and need more mulch to stay covered through the season. We clean out beds, edge crisp borders, and lay fresh mulch at an even depth around trees and plantings, keeping it away from stems and trunks to prevent rot. A spring refresh frames the front yard nicely before lake season, when curb appeal matters most.',
+  },
+  'mulching/dripping-springs': {
+    heading: 'Mulching Dripping Springs Beds, Water-Wise by Design',
+    body: 'Dripping Springs lots in Belterra, Caliterra, and Headwaters are often larger, with native plantings and natural areas alongside the lawn, and water-wise care is a priority here. Fresh mulch holds moisture in thin Hill Country soil, suppresses weeds, and keeps roots cool through hot, dry summers, and we lay it evenly around trees and plantings after a full bed cleanout and crisp edging. A spring refresh sets beds up for the season without constant watering.',
+  },
+  'mulching/hutto': {
+    heading: 'Mulching Hutto Beds for New Lots and Growing Neighborhoods',
+    body: 'Hutto is growing fast, and many beds in Star Ranch, Legends of Hutto, and Riverwalk are new lots that need mulch from bare dirt to hold moisture and keep weeds down while plantings establish. We clean out beds, edge clean borders, and lay fresh mulch at an even depth around trees and plantings, keeping it clear of stems and trunks to prevent rot. A spring refresh is the best timing for newer homes, setting beds up before the summer heat arrives.',
+  },
+  'mulching/taylor': {
+    heading: 'Mulching Taylor Beds on Blackland Prairie Clay',
+    body: 'Taylor beds sit on Blackland Prairie clay that holds moisture after rain and turns hard in a dry spell, so fresh mulch does real work here \u2014 keeping soil temperatures steady, suppressing weeds, and holding moisture through the summer. We clean out beds near the downtown square, Murphy Park, and the new developments in Taylor Ranch and Heritage Oaks, edge crisp borders, and lay mulch evenly around trees and plantings, keeping it away from stems and trunks. A spring refresh is the best timing for most Taylor homes.',
+  },
+  'shrub-trimming/austin': {
+    heading: 'Shaping Austin Shrubs and Hedges, Season by Season',
+    body: 'Austin shrubs grow fast in the heat, and Ligustrum, Photinia, and Indian Hawthorn can crowd walkways, block windows, and shade out the beds below them in a single season. We shape overgrown shrubs back to a clean line, clear growth from entries and paths, and time cuts so flowering varieties keep their buds. Every visit ends with clippings hauled away and hard surfaces blown clean, so front yards in Hyde Park, Mueller, and Circle C look tidy from the street again.',
+  },
+  'shrub-trimming/round-rock': {
+    heading: 'Shrub Trimming for Round Rock Hedges on Clay Soil',
+    body: 'Round Rock hedges take off on Blackland Prairie clay, and Ligustrum and Boxwood along driveways in Teravista, Forest Creek, and Paloma Lake can close over sidewalks and block light from front windows by midsummer. We shape shrubs to a level line, cut back growth that crowds entries and paths, and reduce overgrown plants in stages so they recover instead of being hacked back all at once. Clippings are hauled away on every visit, leaving beds and walkways clean.',
+  },
+  'shrub-trimming/cedar-park': {
+    heading: 'Shaping Cedar Park Hedges in Hill Country Soil',
+    body: 'Cedar Park shrubs grow in Hill Country limestone and clay, and Yaupon Holly, Boxwood, and Photinia in Buttercup Creek, Twin Creeks, and the Ranch at Brushy Creek can quickly crowd rock borders and shade out the beds beneath them. We shape hedges to a clean, level line, clear growth from walkways and windows, and cut back overgrown plants in stages so they fill back in healthy. Every visit includes haul-away of clippings and a blow-off of paths and driveways.',
+  },
+  'shrub-trimming/georgetown': {
+    heading: 'Shrub and Hedge Trimming for Georgetown Yards',
+    body: 'Georgetown shrubs split two ways: established Ligustrum and Indian Hawthorn near the historic downtown square that need steady shaping, and fast-growing plantings in Wolf Ranch and Berry Creek that can crowd new walkways within a season. We shape hedges to a clean line, clear growth from entries and windows, and reduce overgrown shrubs in stages so they recover well in the clay and limestone soil. Clippings are hauled away on every visit, and paths are blown clean.',
+  },
+  'shrub-trimming/pflugerville': {
+    heading: 'Shrub Trimming for Pflugerville Hedges and Entries',
+    body: 'Pflugerville shrubs grow fast in the mix of clay and sandy loam, and Ligustrum, Photinia, and Boxwood in Blackhawk, Falcon Pointe, and Avalon can close over sidewalks and block front windows by midsummer. We shape hedges to a level line, cut back growth that crowds entries and paths, and reduce overgrown plants in stages so they fill back in instead of being cut too hard at once. Every visit ends with clippings hauled away and hard surfaces blown clean.',
+  },
+  'shrub-trimming/leander': {
+    heading: 'Shaping Leander Shrubs on the Hill Country Edge',
+    body: 'Leander shrubs grow on the Hill Country edge, where cedar shade and thin, rocky soil change how fast each plant fills in, and Yaupon Holly and Boxwood in Travisso, Crystal Falls, and Bryson can crowd stone paths and block windows in a single season. We shape hedges to a clean line, clear growth from walkways and entries, and cut back overgrown shrubs in stages so they recover on rocky ground. Clippings are hauled away on every visit, leaving beds and paths tidy.',
+  },
+  'shrub-trimming/bee-cave': {
+    heading: 'Shrub Trimming for Bee Cave Estates and Privacy Hedges',
+    body: 'Bee Cave estates near Falconhead, Spanish Oaks, and Sweetwater often have large formal hedges and privacy screens that need steady, careful shaping to stay level and full. We trim Ligustrum, Boxwood, and Yaupon Holly to a clean line, clear growth from entries, windows, and stone paths, and reduce overgrown shrubs in stages so they recover well in thin Hill Country soil. Every visit ends with clippings hauled away and driveways and patios blown clean.',
+  },
+  'shrub-trimming/west-lake-hills': {
+    heading: 'Shrub Trimming for West Lake Hills Shaded Lots',
+    body: 'West Lake Hills shrubs grow under mature oaks on steep lots, where shade keeps hedges damp and Ligustrum and Boxwood in Rollingwood and Davenport Ranch can close over stone steps and narrow walkways fast. We shape hedges to a clean, level line, clear growth from entries and windows, and cut back overgrown plants in stages so they stay full without being cut too hard. Clippings are hauled away on every visit, and steps and paths are blown clean.',
+  },
+  'shrub-trimming/lakeway': {
+    heading: 'Shaping Lakeway Shrubs Around Oaks and Patios',
+    body: 'Lakeway shrubs grow around mature oaks and Hill Country terrain, and Ligustrum, Photinia, and Yaupon Holly in Rough Hollow, Serene Hills, and Flintrock Falls can crowd patios, pool decks, and stone paths in a single season. We shape hedges to a clean line, clear growth from walkways and windows, and reduce overgrown shrubs in stages so they recover well in thin, rocky soil. Every visit ends with clippings hauled away and hard surfaces blown clean.',
+  },
+  'shrub-trimming/dripping-springs': {
+    heading: 'Shrub Trimming for Dripping Springs Larger Lots',
+    body: 'Dripping Springs shrubs grow on larger lots with native plantings nearby, and Ligustrum, Yaupon Holly, and ornamental grasses in Belterra, Caliterra, and Headwaters can crowd driveways and block windows fast in the growing season. We shape hedges to a clean line, clear growth from entries and paths, and cut back overgrown shrubs in stages so they fill back in healthy in thin Hill Country soil. Clippings are hauled away on every visit, leaving the property tidy.',
+  },
+  'shrub-trimming/hutto': {
+    heading: 'Shrub Trimming for New Hutto Neighborhoods',
+    body: 'Hutto shrubs grow fast in new neighborhoods, and Ligustrum, Photinia, and Boxwood in Star Ranch, Legends of Hutto, and Riverwalk can crowd fresh sidewalks and block front windows within a season of planting. We shape hedges to a level line, clear growth from entries and paths, and cut back overgrown plants in stages so young shrubs establish well on Williamson County clay. Every visit ends with clippings hauled away and hard surfaces blown clean.',
+  },
+  'shrub-trimming/taylor': {
+    heading: 'Shrub and Hedge Trimming for Taylor Yards',
+    body: 'Taylor shrubs grow on Blackland Prairie clay, and Ligustrum, Indian Hawthorn, and Boxwood near the downtown square, Murphy Park, and Taylor Ranch can crowd walkways and block windows fast in the growing season. We shape hedges to a clean line, clear growth from entries and paths, and reduce overgrown shrubs in stages so they recover well in clay soil that holds water after rain. Clippings are hauled away on every visit, and paths are blown clean.',
+  },
+  'flower-bed-planting/austin': {
+    heading: 'Flower Bed Planting for Austin Front Yards',
+    body: 'Austin flower beds work best with plants built for Central Texas heat, so we plant heat-tolerant color like Lantana, Salvia, and Black-Eyed Susan alongside seasonal annuals that change with the season. We prep each bed by amending the soil, setting plants at proper spacing for sun and shade, and finishing with crisp edging and a fresh mulch layer to hold moisture. Front beds in Hyde Park, Mueller, and Circle C get a clean, finished look that frames the entry without constant watering.',
+  },
+  'flower-bed-planting/round-rock': {
+    heading: 'Seasonal Flower Beds for Round Rock Homes',
+    body: 'Round Rock flower beds sit on Blackland Prairie clay that holds water after rain and bakes hard in summer, so we start with soil prep and choose plants that tolerate both extremes. Heat-tolerant perennials like Lantana, Salvia, and Black-Eyed Susan give lasting color, while seasonal annuals add a fresh pop each season in beds across Teravista, Forest Creek, and Paloma Lake. We finish every bed with crisp edging and mulch to hold moisture and keep the front yard looking polished.',
+  },
+  'flower-bed-planting/cedar-park': {
+    heading: 'Flower Bed Planting for Cedar Park Yards',
+    body: 'Cedar Park flower beds grow in a Hill Country mix of limestone and clay that drains fast, so we amend the soil and choose drought-tolerant plants that hold up through summer heat. Salvia, Lantana, and Black-Eyed Susan give lasting color in sunny beds, while seasonal annuals add fresh pops of color in Buttercup Creek, Twin Creeks, and the Ranch at Brushy Creek. Every bed is finished with crisp edging and a mulch layer that holds moisture and keeps the planting looking clean.',
+  },
+  'flower-bed-planting/georgetown': {
+    heading: 'Flower Beds for New and Established Georgetown Yards',
+    body: 'Georgetown flower beds split two ways: new lots in Wolf Ranch and Berry Creek that need beds built from bare dirt, and established homes near the historic downtown square where tired beds need a refresh. We prep the soil for Georgetown clay and limestone, plant heat-tolerant perennials like Salvia, Lantana, and Black-Eyed Susan with seasonal color, and finish with edging and mulch. Sun City residents often want low-maintenance beds that look good year-round without constant upkeep.',
+  },
+  'flower-bed-planting/pflugerville': {
+    heading: 'Flower Bed Planting for Pflugerville Front Yards',
+    body: 'Pflugerville flower beds sit on a mix of clay and sandy loam that changes street by street, so we assess each bed before choosing plants and amending the soil. Heat-tolerant perennials like Lantana, Salvia, and Black-Eyed Susan give lasting color, while seasonal annuals add fresh color in Blackhawk, Falcon Pointe, and Avalon. We finish every bed with crisp edging and a mulch layer to hold moisture through summer heat and keep the front yard looking polished.',
+  },
+  'flower-bed-planting/leander': {
+    heading: 'Flower Bed Planting for Leander Sun and Shade',
+    body: 'Leander flower beds sit on the Hill Country edge, where thin, rocky soil and cedar shade change what grows where, so we prep the soil and plant for sun and shade the way each lot actually falls. Heat-tolerant perennials like Salvia, Lantana, and Black-Eyed Susan take the open sun in Travisso, Crystal Falls, and Bryson, while shade-tolerant color fills the beds under the trees. Every bed is finished with crisp edging and mulch to hold moisture and keep the planting looking clean.',
+  },
+  'flower-bed-planting/bee-cave': {
+    heading: 'Flower Bed Planting for Bee Cave Estates',
+    body: 'Bee Cave flower beds near Falconhead, Spanish Oaks, and Sweetwater often frame large entries and Hill Country terrain, so we design plantings that suit the lot and hold up in thin limestone soil. We prep each bed with soil amendments, plant heat-tolerant perennials like Salvia, Lantana, and Mountain Laurel with seasonal color, and finish with crisp edging and mulch. Lake Travis proximity makes water-wise planting a priority, so beds are planned to look polished without constant watering.',
+  },
+  'flower-bed-planting/west-lake-hills': {
+    heading: 'Flower Beds for West Lake Hills Shaded Yards',
+    body: 'West Lake Hills flower beds grow in steep, heavily shaded yards under mature oaks, so we plant shade-tolerant color where the sun rarely reaches and save heat-tolerant perennials for the open spots. We prep the soil, set plants at proper spacing for Rollingwood and Davenport Ranch lots, and finish with crisp edging and mulch to hold moisture on slopes. Every bed is designed to look polished from the street while fitting the careful, detail-oriented standard of the neighborhood.',
+  },
+  'flower-bed-planting/lakeway': {
+    heading: 'Flower Bed Planting for Lakeway Lots and Views',
+    body: 'Lakeway flower beds in Rough Hollow, Serene Hills, and Flintrock Falls often frame large lots with Hill Country views, so curb appeal matters and the planting has to work with sun, shade, and rocky soil. We prep each bed with soil amendments, plant heat-tolerant perennials like Salvia, Lantana, and Black-Eyed Susan with seasonal color, and finish with edging and mulch. Homes backing to Lake Travis often want tidy beds that frame the view without constant upkeep.',
+  },
+  'flower-bed-planting/dripping-springs': {
+    heading: 'Water-Wise Flower Beds for Dripping Springs',
+    body: 'Dripping Springs flower beds in Belterra, Caliterra, and Headwaters often sit on larger lots with native plantings nearby, so we design with water-wise, heat-tolerant plants that fit the rugged Hill Country setting. We prep the thin soil, plant perennials like Salvia, Lantana, and Black-Eyed Susan with seasonal color, and finish with crisp edging and mulch to hold moisture. A front-yard bed here is planned to look good year-round without constant watering.',
+  },
+  'flower-bed-planting/hutto': {
+    heading: 'Flower Bed Planting for New Hutto Yards',
+    body: 'Hutto flower beds in Star Ranch, Legends of Hutto, and Riverwalk are often new lots that need beds built from bare dirt, so we start with soil prep suited to Williamson County clay. We plant heat-tolerant perennials like Salvia, Lantana, and Black-Eyed Susan with seasonal annuals for fresh color, and finish with crisp edging and mulch to hold summer moisture. A new bed here is planned to root in and grow with the neighborhood.',
+  },
+  'flower-bed-planting/taylor': {
+    heading: 'Flower Bed Planting for Taylor Yards, New and Established',
+    body: 'Taylor flower beds split two ways: new lots in Taylor Ranch and Heritage Oaks that need beds built from bare dirt, and established homes near the downtown square and Murphy Park where tired beds need a refresh. We prep the soil for Blackland Prairie clay, plant heat-tolerant perennials like Salvia, Lantana, and Black-Eyed Susan with seasonal color, and finish with edging and mulch. A front-yard bed is one of the fastest ways to lift curb appeal as the city grows.',
+  },
+  'seasonal-cleanup/austin': {
+    heading: 'Seasonal Cleanup for Austin Yards Under the Oaks',
+    body: 'Austin yards collect oak leaves, fallen limbs, and storm debris fast, especially in older neighborhoods like Hyde Park, Tarrytown, and Travis Heights, where mature trees drop material most of the year. A seasonal cleanup clears leaves from lawns and beds, cuts back overgrowth, and hauls away the debris so grass and plantings can breathe again. We work through the whole property, from the front walk to the back fence, and leave it tidy heading into the next season.',
+  },
+  'seasonal-cleanup/round-rock': {
+    heading: 'Spring and Fall Cleanup for Round Rock Properties',
+    body: 'Round Rock yards in Teravista, Forest Creek, and Paloma Lake build up leaves, dead growth, and windblown debris between seasons, and clay soil holds that mess in place after rain. Our seasonal cleanup clears beds, cuts back overgrown shrubs and perennials, and removes fallen limbs and leaf piles from lawns, walkways, and patios. The result is a yard that drains better, looks cared for, and is ready for regular mowing again.',
+  },
+  'seasonal-cleanup/cedar-park': {
+    heading: 'Seasonal Cleanup for Cedar Park Yards in Hill Country',
+    body: 'Cedar Park homes in Buttercup Creek, Twin Creeks, and the Ranch at Brushy Creek sit under live oaks and cedars that shed leaves, twigs, and pollen through much of the year. A seasonal cleanup clears that buildup from lawns, beds, and patios, cuts back overgrowth along fences and walkways, and hauls away storm debris after heavy wind and rain. We leave the yard open, tidy, and ready for the next round of growth.',
+  },
+  'seasonal-cleanup/georgetown': {
+    heading: 'Seasonal Yard Cleanup for Georgetown, New and Established',
+    body: 'Georgetown yards split between established homes near the historic downtown square and newer lots in Wolf Ranch and Berry Creek, and both collect leaves, dead growth, and construction dust between seasons. Our cleanup clears beds, cuts back overgrown plantings, and removes limbs and debris from lawns, sidewalks, and patios. Sun City residents often book the same visit to get a low-maintenance yard back in shape before the next season starts.',
+  },
+  'seasonal-cleanup/pflugerville': {
+    heading: 'Seasonal Cleanup for Pflugerville Yards and Beds',
+    body: 'Pflugerville homes in Blackhawk, Falcon Pointe, Avalon, and Heatherwilde see leaves pile up in beds and along fences after every windy stretch, and summer growth quickly gets ahead of a busy household. A seasonal cleanup clears leaves and dead plant material, cuts back overgrowth, and hauls away branches and yard debris from the whole property. We finish by tidying walkways and patios so the yard looks cared for from the street.',
+  },
+  'seasonal-cleanup/leander': {
+    heading: 'Seasonal Cleanup for Leander Yards on the Hill Country Edge',
+    body: 'Leander properties in Travisso, Crystal Falls, and Bryson sit on rocky Hill Country ground where cedar and oak debris collects in beds, along stone borders, and in low spots after storms. Our seasonal cleanup clears leaves and fallen limbs, cuts back overgrown native plantings and shrubs, and hauls away the debris so the yard is usable again. Larger lots and sloped ground take extra care, and we work through each area methodically.',
+  },
+  'seasonal-cleanup/bee-cave': {
+    heading: 'Seasonal Cleanup for Bee Cave Estates and Hill Country Lots',
+    body: 'Bee Cave properties near Falconhead, Spanish Oaks, and Sweetwater have larger lots and Hill Country terrain where oak leaves, fallen limbs, and storm debris collect in beds, along paths, and around patios. A seasonal cleanup clears that buildup, cuts back overgrowth, and hauls away debris so the landscape and outdoor living areas are usable again. We take care around custom plantings and stonework, and leave the property tidy heading into the next season.',
+  },
+  'seasonal-cleanup/west-lake-hills': {
+    heading: 'Seasonal Cleanup for West Lake Hills Shaded Lots',
+    body: 'West Lake Hills lots in Rollingwood and Davenport Ranch sit under mature oaks on steep ground, so leaves, twigs, and fallen limbs collect in beds, on steps, and along walkways through much of the year. Our seasonal cleanup clears leaves and debris, cuts back overgrowth, and hauls away storm material, with careful footing on slopes and around stonework. The work restores a tidy, usable yard without disturbing the established landscape that gives these properties their character.',
+  },
+  'seasonal-cleanup/lakeway': {
+    heading: 'Seasonal Cleanup for Lakeway Yards Around the Lake',
+    body: 'Lakeway homes in Rough Hollow, Serene Hills, and Flintrock Falls pair large lots with mature oaks, so leaves, fallen limbs, and Hill Country debris build up in beds, on patios, and along driveways between seasons. A seasonal cleanup clears that material, cuts back overgrown shrubs and plantings, and hauls away the debris so outdoor spaces are ready to use again. We work carefully around lake-facing views and stonework, and leave the property clean heading into the next season.',
+  },
+  'seasonal-cleanup/dripping-springs': {
+    heading: 'Seasonal Cleanup for Dripping Springs Acreage and Lots',
+    body: 'Dripping Springs properties in Belterra, Caliterra, and Headwaters often have larger lots with native plantings and natural areas, where leaves, fallen limbs, and storm debris collect along fence lines and in low spots. Our seasonal cleanup clears debris from lawns, beds, and paths, cuts back overgrown native growth, and hauls away what the season left behind. The result is a property that looks tended and is easier to maintain through the next stretch of growth.',
+  },
+  'seasonal-cleanup/hutto': {
+    heading: 'Seasonal Cleanup for Fast-Growing Hutto Neighborhoods',
+    body: 'Hutto homes in Star Ranch, Legends of Hutto, and Riverwalk are often newer lots where leaves, construction debris, and fast summer growth pile up between seasons. A seasonal cleanup clears leaves and dead growth from beds and lawns, cuts back overgrown shrubs and edges, and hauls away branches and yard debris. For freshly established yards, the visit also gives the lawn and plantings a clean start so regular mowing and care can keep up.',
+  },
+  'seasonal-cleanup/taylor': {
+    heading: 'Seasonal Cleanup for Taylor Yards, Downtown to New Builds',
+    body: 'Taylor yards range from established homes near the downtown square and Murphy Park to new lots in Taylor Ranch and Heritage Oaks, and both collect leaves, dead growth, and storm debris between seasons. Our seasonal cleanup clears beds and lawns, cuts back overgrowth along fences and walkways, and hauls away fallen limbs and yard waste. As new neighborhoods keep filling in, a clean yard is a simple way to keep a property looking cared for.',
+  },
+  'yard-work/austin': {
+    heading: 'General Yard Work for Austin Homes and Rentals',
+    body: 'Austin yard work covers the jobs that pile up between mowings: clearing brush, hauling limbs, weeding beds, raking leaves, and tidying up after a storm. Older lots in Hyde Park and Tarrytown often need help around mature trees and tight side yards, while newer homes in Mueller and East Austin need regular upkeep to stay ahead of fast growth. Tell us the tasks on your list and we will work through them in one visit.',
+  },
+  'yard-work/round-rock': {
+    heading: 'Yard Work and Brush Clearing in Round Rock',
+    body: 'Round Rock yard work often means clearing brush along fences, hauling limbs after a storm, weeding beds, and tidying lots in Teravista, Forest Creek, and Paloma Lake. Clay soil and fast summer growth can turn a small job into a big one quickly, especially on properties near the Brushy Creek corridor. We bring the tools and the haul-off, work through your list, and leave the yard tidy and usable again.',
+  },
+  'yard-work/cedar-park': {
+    heading: 'Yard Work for Cedar Park Homes and Hill Country Lots',
+    body: 'Cedar Park yard work covers clearing brush, hauling limbs, weeding beds, and tidying up properties in Buttercup Creek, Twin Creeks, and the Ranch at Brushy Creek. Rocky Hill Country ground and oak shade make some jobs harder than they look, from roots in the beds to debris caught along stone borders. We handle the outdoor labor, haul away what we clear, and leave the yard neat and ready for regular care.',
+  },
+  'yard-work/georgetown': {
+    heading: 'Yard Work for Georgetown Homes, New and Established',
+    body: 'Georgetown yard work ranges from clearing brush and hauling debris on new lots in Wolf Ranch and Berry Creek to weeding beds and tidying established yards near the historic downtown square. Sun City residents often ask for help with the heavier outdoor jobs that are hard to manage alone, from brush piles to overgrown edges. Tell us what needs doing and we will work through the list and haul away the material.',
+  },
+  'yard-work/pflugerville': {
+    heading: 'Yard Work and Outdoor Cleanup in Pflugerville',
+    body: 'Pflugerville yard work covers the steady outdoor jobs: weeding beds, clearing brush, hauling limbs, raking leaves, and tidying lots in Blackhawk, Falcon Pointe, Avalon, and Heatherwilde. Fast growth in the warm months can overwhelm a yard quickly, especially along fences and in side yards that are easy to overlook. We work through your list in one visit and haul away what we clear so the property stays tidy.',
+  },
+  'yard-work/leander': {
+    heading: 'Yard Work for Leander Properties on Rocky Ground',
+    body: 'Leander yard work often means clearing brush, hauling limbs, weeding beds, and tidying rocky lots in Travisso, Crystal Falls, and Bryson. Thin soil over limestone and cedar shade make weeding and clearing slower work, and debris collects along rock borders and uneven ground. We bring the labor and the haul-off, work through the tasks on your list, and leave the yard clean and easier to keep up.',
+  },
+  'yard-work/bee-cave': {
+    heading: 'Yard Work for Bee Cave Estates and Large Lots',
+    body: 'Bee Cave yard work covers clearing brush, hauling limbs, weeding beds, and tidying large lots near Falconhead, Spanish Oaks, and Sweetwater. Bigger properties mean more ground to cover, from beds along the house to brush along fence lines and paths through Hill Country terrain. We handle the outdoor labor carefully around custom plantings and stonework, haul away what we clear, and leave the property neat.',
+  },
+  'yard-work/west-lake-hills': {
+    heading: 'Careful Yard Work for West Lake Hills Steep Lots',
+    body: 'West Lake Hills yard work takes a careful touch: clearing brush, hauling limbs, weeding beds, and tidying steep, shaded lots in Rollingwood and Davenport Ranch. Mature oaks drop leaves and limbs year-round, and slopes make hauling and footing harder than on flat ground. We work methodically around stonework and established plantings, remove what we clear, and leave the yard tidy without disturbing the landscape.',
+  },
+  'yard-work/lakeway': {
+    heading: 'Yard Work for Lakeway Homes and Lake-Area Lots',
+    body: 'Lakeway yard work covers clearing brush, hauling limbs, weeding beds, and tidying large lots in Rough Hollow, Serene Hills, and Flintrock Falls. Mature oaks and Hill Country terrain mean debris collects in beds, along driveways, and around patios, and lake-area properties need steady upkeep to hold their curb appeal. We work through your list, haul away what we clear, and leave the yard neat and ready to enjoy.',
+  },
+  'yard-work/dripping-springs': {
+    heading: 'Yard Work for Dripping Springs Lots and Acreage',
+    body: 'Dripping Springs yard work often covers more ground than a suburban lot: clearing brush, hauling limbs, weeding beds, and tidying properties in Belterra, Caliterra, and Headwaters. Native plantings and natural areas need a lighter touch, while fence lines and paths collect debris after wind and rain. We work through the tasks on your list, haul away what we clear, and leave the property tidy and easier to maintain.',
+  },
+  'yard-work/hutto': {
+    heading: 'Yard Work for Hutto Homes and New Neighborhoods',
+    body: 'Hutto yard work covers the outdoor jobs on new and growing lots: clearing brush, hauling limbs, weeding beds, and tidying yards in Star Ranch, Legends of Hutto, and Riverwalk. Newer neighborhoods along SH-130 often have freshly established lawns and beds that need steady help to stay ahead of weeds and fast growth. Tell us the tasks on your list and we will work through them and haul away the material.',
+  },
+  'yard-work/taylor': {
+    heading: 'Yard Work for Taylor Homes and Growing Neighborhoods',
+    body: 'Taylor yard work covers clearing brush, hauling limbs, weeding beds, and tidying lots near the downtown square, Murphy Park, Taylor Ranch, and Heritage Oaks. Established yards need help with overgrowth and debris around mature trees, while new lots need regular upkeep as lawns and beds settle in. We work through your list in one visit, haul away what we clear, and leave the property neat and ready for the next season.',
+  },
+  'mulch-rock-installation/austin': {
+    heading: 'Mulch and Decorative Rock for Austin Yards',
+    body: 'Austin beds dry out fast in the summer heat, so fresh mulch and rock do real work here \u2014 holding moisture, blocking weeds, and keeping soil cooler under the sun. We install hardwood and cedar mulch in beds around Hyde Park, Mueller, and Circle C, and lay river rock, gravel, and decomposed granite where a permanent, low-water ground cover fits better. Clean borders and edging finish the job, and we shape beds and dry creek areas so heavy rain drains away from the house instead of pooling.',
+  },
+  'mulch-rock-installation/round-rock': {
+    heading: 'Mulch and Rock Ground Cover for Round Rock Yards',
+    body: 'Round Rock clay holds water after rain and bakes hard in a dry summer, so beds here need ground cover that manages both extremes. We spread hardwood mulch in beds in Teravista, Forest Creek, and Paloma Lake to hold moisture and keep weeds down, and install river rock and decomposed granite on slopes and in drainage paths where mulch would wash away. Fresh edging gives each bed a clean border, and we grade ground cover so water moves away from foundations and walkways.',
+  },
+  'mulch-rock-installation/cedar-park': {
+    heading: 'Mulch and Rock Installation for Cedar Park Beds',
+    body: 'Cedar Park beds sit in a Hill Country mix of limestone and clay that drains fast and dries out in summer heat, so deep mulch makes a real difference here. We install hardwood and cedar mulch in beds in Buttercup Creek, Twin Creeks, and the Ranch at Brushy Creek, keeping it clear of stems and trunks, and lay decomposed granite and river rock on paths and in sunny, low-water areas. Crisp edging separates beds from turf, and rock borders hold their shape through rain and foot traffic.',
+  },
+  'mulch-rock-installation/georgetown': {
+    heading: 'Mulch and Rock for Georgetown Yards, New and Established',
+    body: 'Georgetown yards split two ways, and each needs a different ground cover: new lots in Wolf Ranch and Berry Creek often start as bare dirt, while established homes near the historic downtown square need tired beds refreshed. We install fresh mulch, decomposed granite, and river rock to suit the lot, with clean edging and borders that define each bed. Deep mulch holds moisture in the area\u2019s clay and limestone soil, and rock in drainage areas helps heavy rain move away from the house.',
+  },
+  'mulch-rock-installation/pflugerville': {
+    heading: 'Mulch and Decorative Rock for Pflugerville Yards',
+    body: 'Pflugerville soil changes street by street, a mix of Blackland Prairie clay and sandy loam, so we match ground cover to each yard rather than using one pattern everywhere. We spread hardwood mulch in beds in Blackhawk, Falcon Pointe, and Avalon to hold moisture and block weeds, and install river rock and decomposed granite where drainage or foot traffic calls for a tougher surface. Fresh borders and edging finish each bed, and we shape rock areas so rain drains away from foundations.',
+  },
+  'mulch-rock-installation/leander': {
+    heading: 'Mulch and Rock for Leander Hill Country Yards',
+    body: 'Leander sits on the Hill Country edge, where thin, rocky soil over limestone dries fast and cedar shade changes what grows where. We install deep mulch in beds in Travisso, Crystal Falls, and Bryson to hold moisture around shade-tolerant plantings, and lay river rock and decomposed granite on slopes and paths where mulch would slide or wash away. Stone borders and crisp edging suit the rocky terrain, and we shape drainage areas so summer storms move water away from the house.',
+  },
+  'mulch-rock-installation/bee-cave': {
+    heading: 'Mulch and Rock Installation for Bee Cave Estates',
+    body: 'Bee Cave properties near Falconhead, Spanish Oaks, and Sweetwater often pair larger lots with Hill Country terrain, so ground cover here has to look finished and handle heat and drought. We install deep hardwood and cedar mulch in beds to hold moisture and keep weeds down, and lay decomposed granite paths and river rock accents that suit the rocky setting. Clean stone borders and edging frame each bed, and rock in drainage swales helps guide heavy rain away from patios and foundations.',
+  },
+  'mulch-rock-installation/west-lake-hills': {
+    heading: 'Mulch and Rock for West Lake Hills Shaded Lots',
+    body: 'West Lake Hills lots in Rollingwood and Davenport Ranch are steep and heavily shaded by mature oaks, so beds here need mulch that holds moisture without smothering roots. We install hardwood mulch under the oaks, keeping it clear of trunks, and use river rock and decomposed granite on slopes, steps, and drainage paths where mulch would wash downhill. Stone borders and crisp edging hold beds in place, and we shape ground cover so rain moves away from foundations on sloped ground.',
+  },
+  'mulch-rock-installation/lakeway': {
+    heading: 'Mulch and Rock Installation for Lakeway Homes',
+    body: 'Lakeway homes in Rough Hollow, Serene Hills, and Flintrock Falls pair large lots with mature oaks and Hill Country views, so beds and paths need to look polished and hold up in heat. We install deep mulch in beds to hold moisture and block weeds, and lay decomposed granite and river rock on paths, patios, and drainage areas where a permanent surface fits better. Clean edging and stone borders frame each bed, and we grade rock areas so rain drains away from the house and toward safe runoff.',
+  },
+  'mulch-rock-installation/dripping-springs': {
+    heading: 'Water-Wise Mulch and Rock for Dripping Springs Lots',
+    body: 'Dripping Springs lots in Belterra, Caliterra, and Headwaters are often larger, with native plantings and natural areas where water-wise ground cover matters most. We install deep mulch around native beds to hold moisture in thin Hill Country soil, and lay river rock and decomposed granite in dry creek beds, paths, and sunny areas that need a permanent, low-water surface. Crisp edging defines each bed, and rock drainage areas help guide heavy rain away from the house without washing out.',
+  },
+  'mulch-rock-installation/hutto': {
+    heading: 'Mulch and Rock for New Hutto Yards',
+    body: 'Hutto is growing fast, and many yards in Star Ranch, Legends of Hutto, and Riverwalk start as bare dirt that needs ground cover from the beginning. We install fresh mulch in new beds to hold moisture and keep weeds down while plantings establish, and lay decomposed granite and river rock on paths and in drainage areas where a tougher surface fits better. Clean edging and borders give each new bed a finished shape, and we grade ground cover so rain drains away from foundations and walkways.',
+  },
+  'mulch-rock-installation/taylor': {
+    heading: 'Mulch and Rock Installation for Taylor Yards',
+    body: 'Taylor yards split two ways: new lots in Taylor Ranch and Heritage Oaks that need ground cover from bare dirt, and established homes near the downtown square and Murphy Park that need tired beds refreshed. We install fresh hardwood mulch to hold moisture in the city\u2019s Blackland Prairie clay, and lay river rock and decomposed granite on paths and in drainage areas where mulch would wash away. Clean borders and edging finish each bed, and we shape ground cover so heavy rain moves away from the house.',
+  },
+  'junk-haul-off/austin': {
+    heading: 'Junk Removal for Austin Homes and Rentals',
+    body: 'Austin move-outs, remodels, and garage cleanouts leave behind furniture, appliances, and debris that need a crew to load and clear in one visit. We handle removal from homes in Hyde Park, Mueller, East Austin, and Circle C, including bulky items, construction debris, and yard waste left after a project. Tell us what needs to go and where it sits, and we will load it, clear the space, and leave the property ready for its next use.',
+  },
+  'junk-haul-off/round-rock': {
+    heading: 'Junk Removal for Round Rock Homes and Rentals',
+    body: 'Round Rock families moving between Teravista, Forest Creek, and Paloma Lake often need leftover furniture, appliances, and boxes cleared fast between tenants or before a sale. We load and remove bulky items, construction debris, and garage cleanout material, working around driveways and tight garage access. Share what needs to go and where it is located, and we will clear the space and leave it ready for the next move.',
+  },
+  'junk-haul-off/cedar-park': {
+    heading: 'Junk and Debris Removal in Cedar Park',
+    body: 'Cedar Park homes in Buttercup Creek, Twin Creeks, and the Ranch at Brushy Creek are often larger family houses, so a cleanout can mean several rooms of furniture, old appliances, and remodel debris. We load and remove bulky items, construction material, and garage or attic cleanout loads, clearing each space in one visit where access allows. Tell us the items, the amount, and where they sit, and we will confirm the scope and clear the property.',
+  },
+  'junk-haul-off/georgetown': {
+    heading: 'Junk Removal for Georgetown Moves and Cleanouts',
+    body: 'Georgetown growth means constant moving, with new owners in Wolf Ranch and Berry Creek and Sun City residents downsizing, and each move leaves furniture, appliances, and boxes behind. We load and remove bulky items, estate cleanout material, and construction debris, clearing garages, spare rooms, and storage areas in one visit where access allows. Share what needs to go and where it is located, and we will clear the space so the home is ready to show or move into.',
+  },
+  'junk-haul-off/pflugerville': {
+    heading: 'Junk Removal for Pflugerville Homes and Rentals',
+    body: 'Pflugerville landlords in Blackhawk, Falcon Pointe, and Avalon often juggle several turnovers at once, and each unit can leave behind furniture, appliances, and debris that must go before the next tenant. We load and remove bulky items, construction debris, and garage cleanout material, clearing single units or several properties when the schedule allows. Tell us the items, the amount, and the location, and we will clear each space and leave it ready for its next use.',
+  },
+  'junk-haul-off/leander': {
+    heading: 'Junk and Brush Removal for Leander Properties',
+    body: 'Leander properties in Travisso, Crystal Falls, and Bryson often pair Hill Country terrain with larger lots, so a cleanout can include brush piles, limbs, and yard debris as well as furniture and appliances. We load and remove bulky household items, construction debris, and brush, clearing garages, yards, and storage areas in one visit where access allows. Share what needs to go and where it sits, and we will clear the space and leave the property ready for its next use.',
+  },
+  'junk-haul-off/bee-cave': {
+    heading: 'Junk Removal for Bee Cave Homes and Estates',
+    body: 'Bee Cave homes near Falconhead, Spanish Oaks, and Sweetwater are often larger properties, so a cleanout can mean several rooms of furniture, old appliances, and remodel debris. We load and remove bulky items, construction material, and garage or storage cleanout loads, working carefully around custom finishes and Hill Country terrain. Tell us the items, the amount, and where they sit, and we will clear each space and leave the property ready for its next use.',
+  },
+  'junk-haul-off/west-lake-hills': {
+    heading: 'Junk Removal for West Lake Hills Homes',
+    body: 'West Lake Hills homes in Rollingwood and Davenport Ranch are often multi-level, with steep driveways and mature oak shade, so a cleanout needs a crew that works carefully around stairs, entries, and landscaping. We load and remove furniture, appliances, and remodel debris, clearing garages, storage rooms, and patios in one visit where access allows. Share what needs to go and where it is located, and we will clear the space and leave the property ready for its next use.',
+  },
+  'junk-haul-off/lakeway': {
+    heading: 'Junk and Debris Removal for Lakeway Homes',
+    body: 'Lakeway homes in Rough Hollow, Serene Hills, and Flintrock Falls are often larger lake-area properties, so a cleanout can include furniture, appliances, patio items, and yard debris from outdoor living spaces. We load and remove bulky items, construction debris, and brush, clearing garages, patios, and storage areas in one visit where access allows. Tell us the items, the amount, and where they sit, and we will clear each space and leave the property ready for its next use.',
+  },
+  'junk-haul-off/dripping-springs': {
+    heading: 'Junk and Brush Removal for Dripping Springs Lots',
+    body: 'Dripping Springs properties in Belterra, Caliterra, and Headwaters often sit on larger lots, so a cleanout can mean brush piles, limbs, and storm debris across more ground than a suburban yard. We load and remove bulky household items, construction debris, and brush, clearing yards, garages, and storage areas in one visit where access allows. Share what needs to go and where it sits, and we will clear the space and leave the property ready for its next use.',
+  },
+  'junk-haul-off/hutto': {
+    heading: 'Junk Removal for Hutto Moves and Cleanouts',
+    body: 'Hutto is growing fast, with new tenants moving into Star Ranch, Legends of Hutto, and Riverwalk, and each move can leave behind furniture, appliances, and boxes that need clearing before the next occupant. We load and remove bulky items, construction debris, and garage cleanout material, clearing single homes or several properties when the schedule allows. Tell us the items, the amount, and the location, and we will clear each space and leave it ready for its next use.',
+  },
+  'junk-haul-off/taylor': {
+    heading: 'Junk Removal for Taylor Homes and Rentals',
+    body: 'Taylor rentals near the downtown square, Murphy Park, and the developments in Taylor Ranch and Heritage Oaks are turning over as the city grows, and each turnover can leave furniture, appliances, and debris behind. We load and remove bulky items, construction debris, and garage cleanout material, clearing single homes or several properties when the schedule allows. Share what needs to go and where it is located, and we will clear the space so the home is ready to show or move into.',
+  },
 };
 
 // ---- City-name swapping for shared SEO copy ---------------------------
