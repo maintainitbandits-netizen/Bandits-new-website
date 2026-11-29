@@ -156,6 +156,206 @@ export const SERVICE_CITY_NOTES = {
     heading: 'Make-Ready Services for Pflugerville Rentals',
     body: 'Pflugerville landlords in Blackhawk, Falcon Pointe, Avalon, and Heatherwilde often juggle several turnovers at once, and a make-ready crew has to keep pace \u2014 deep cleaning kitchens and baths, hauling off leftover furniture and debris, touching up walls and trim, and tidying the yard and entry. We take your checklist or build the scope with you, confirm the date up front, and work through single units or multiple properties when the schedule allows. Send the property details and target date and we will respond within 24 hours.',
   },
+  'cleaning/leander': {
+    heading: 'Deep and Move-Out Cleaning in Leander',
+    body: 'Leander homes in Travisso, Crystal Falls, Bryson, and Mason Hills range from starter houses to Hill Country estates, and the cleaning work changes with the property. A move-out clean covers kitchens and baths first, then bedrooms and living areas, inside cabinets and appliances, baseboards, blinds, fixtures, and floors last. Larger homes with multiple baths need real time on ovens, showers, and tile grout, while newer builds need a fast, thorough turnover between tenants. Share the room count, condition, and target date, and we will confirm the scope before we start.',
+  },
+  'cleaning/bee-cave': {
+    heading: 'Move-Out and Deep Cleaning for Bee Cave Homes',
+    body: 'Bee Cave homes near Falconhead, Spanish Oaks, Ladera, and Sweetwater are often larger properties with big kitchens, multiple baths, and custom finishes that show dust and buildup fast. A deep clean here means serious time on ovens, stone counters, showers, and tile, plus baseboards, blinds, and light fixtures throughout. Move-out cleans follow the same top-to-bottom order so the final walkthrough holds up, with floors finished last. Tell us the room count and property condition and we will confirm the scope and availability.',
+  },
+  'cleaning/west-lake-hills': {
+    heading: 'Deep Cleaning for West Lake Hills Homes',
+    body: 'West Lake Hills homes in Rollingwood, Davenport Ranch, and Pemberton Heights have large kitchens, multiple baths, and mature oak shade that keeps interiors dusty, so a deep clean starts where it shows most. We clean kitchens and baths first, then bedrooms and living spaces, working inside cabinets and appliances, over baseboards and blinds, and down to floors last. Steep lots and multi-level layouts take extra care with stairs and landings. Share the room count and condition and we will confirm the scope before the work begins.',
+  },
+  'cleaning/lakeway': {
+    heading: 'Move-Out and Deep Cleaning in Lakeway',
+    body: 'Lakeway homes in Rough Hollow, Serene Hills, Flintrock Falls, and Lakeway Highlands are often larger lake-area properties with multiple baths, big kitchens, and outdoor living spaces that track in Hill Country dust. A move-out clean covers kitchens and baths first, then bedrooms and living areas, inside cabinets and appliances, baseboards, blinds, and fixtures, with floors last. Deep cleans for lived-in homes add extra time on showers, ovens, and tile grout. Tell us the room count, the condition, and your target date and we will confirm the scope.',
+  },
+  'cleaning/dripping-springs': {
+    heading: 'Deep and Move-Out Cleaning in Dripping Springs',
+    body: 'Dripping Springs homes in Belterra, Caliterra, Headwaters, and Howard Ranch often sit on larger lots with big kitchens and multiple baths, and a move-out clean here is a full top-to-bottom job. We start with kitchens and baths, then work through bedrooms and living areas, cleaning inside cabinets and appliances, scrubbing baseboards and fixtures, and finishing floors last so the home is walk-through ready. Ranch-style layouts and guest houses add rooms, so share the full room count and condition up front and we will confirm the scope and date.',
+  },
+  'cleaning/hutto': {
+    heading: 'Move-Out and Deep Cleaning for Hutto Homes',
+    body: 'Hutto is growing fast, and much of our work follows a move: new owners in Star Ranch, Legends of Hutto, and Riverwalk wanting a fresh start, or renters leaving a home that needs a turnover clean. We clean kitchens and baths first, then bedrooms and living spaces, inside cabinets and appliances, over baseboards and blinds, and down to floors last. Newer builds need a fast clean between tenants, while lived-in homes get time on ovens and showers. Share the room count and target date and we will confirm the scope.',
+  },
+  'cleaning/taylor': {
+    heading: 'Deep and Move-Out Cleaning in Taylor',
+    body: 'Taylor homes near the downtown square, Murphy Park, and the new developments in Taylor Ranch and Heritage Oaks are seeing steady turnover as the city grows, and a move-out clean here covers the checklist. We start with kitchens and baths, then bedrooms and living areas, inside cabinets and appliances, baseboards, blinds, and fixtures, with floors finished last so the home shows well. Older homes near downtown need extra attention on worn fixtures and built-up grime. Tell us the room count, condition, and target date and we will confirm the scope.',
+  },
+  'pressure-washing/leander': {
+    heading: 'Pressure Washing Leander Driveways, Patios, and Siding',
+    body: 'Leander homes in Travisso, Crystal Falls, and Bryson sit on the Hill Country edge, where rocky terrain and cedar shade keep driveways and patios damp and algae-prone. We wash driveways, sidewalks, patios, and pool decks, degrease oil stains first, and soft wash siding and wood fencing where high pressure would cause damage. Homes with heavy cedar cover usually need a wash twice a year, while sunnier lots do well with one spring cleaning before outdoor season.',
+  },
+  'pressure-washing/bee-cave': {
+    heading: 'Pressure Washing Bee Cave Homes and Outdoor Surfaces',
+    body: 'Bee Cave properties near Falconhead, Spanish Oaks, and Sweetwater pair large driveways and patios with Hill Country terrain, and limestone dust settles into concrete pores and stone joints fast. We wash driveways, sidewalks, patios, and pool decks, treat algae on shaded or north-facing surfaces, and soft wash siding, stone, and wood fencing to protect the finish. A spring wash clears winter grime before outdoor season, and heavily shaded lots under the area\'s oaks often need a second cleaning in fall.',
+  },
+  'pressure-washing/west-lake-hills': {
+    heading: 'Pressure Washing West Lake Hills Driveways and Patios',
+    body: 'West Lake Hills lots in Rollingwood and Davenport Ranch are steep and heavily shaded by mature oaks, so driveways, walkways, and patios grow slippery algae and collect leaf litter year-round. We wash driveways, sidewalks, patios, and stone steps, degrease oil spots first, and soft wash siding and wood fencing where pressure alone would damage the finish. Shaded, north-facing surfaces here often need a wash twice a year, while sunnier entries do well with one spring cleaning.',
+  },
+  'pressure-washing/lakeway': {
+    heading: 'Pressure Washing Lakeway Driveways, Patios, and Pool Decks',
+    body: 'Lakeway homes in Rough Hollow, Serene Hills, and Flintrock Falls have large driveways, patios, and pool decks that collect Hill Country dust, oak pollen, and algae under the area\'s mature trees. We wash driveways, sidewalks, patios, and pool decks, degrease oil stains before the main pass, and soft wash siding and wood fencing to avoid damage. A spring wash clears winter grime before lake season, and heavily shaded lots usually need a second cleaning in fall.',
+  },
+  'pressure-washing/dripping-springs': {
+    heading: 'Pressure Washing Dripping Springs Driveways and Patios',
+    body: 'Dripping Springs properties in Belterra, Caliterra, and Headwaters often have long driveways, big patios, and native plantings that shed debris onto outdoor surfaces. We wash driveways, sidewalks, patios, and pool decks, treat algae on shaded surfaces, and soft wash siding and fencing where high pressure would cause damage. Larger lots mean more surface to keep clean, so most homes here do well with a spring wash and a second pass in fall for shaded or north-facing areas.',
+  },
+  'pressure-washing/hutto': {
+    heading: 'Pressure Washing Hutto Driveways, Patios, and Walkways',
+    body: 'Hutto\'s fast-growing neighborhoods, Star Ranch, Legends of Hutto, Riverwalk, and Hutto Highlands, are full of newer concrete that shows every oil stain, tire mark, and algae streak, and construction dust makes it worse. We wash driveways, sidewalks, patios, and garage floors, degrease oil spots first, and soft wash siding and fences where pressure alone would cause damage. Most Hutto homes do well with one wash each spring, while lots with heavy shade usually need a second cleaning before fall.',
+  },
+  'pressure-washing/taylor': {
+    heading: 'Pressure Washing Taylor Driveways and Patios',
+    body: 'Taylor driveways near the historic downtown square, Murphy Park, and the new developments in Taylor Ranch and Heritage Oaks collect Blackland Prairie clay after rain, plus pollen and algae in the summer humidity. We wash driveways, sidewalks, patios, and garage floors, degrease oil stains before the main pass, and soft wash siding and wood fencing to protect the finish. Most Taylor homes do well with one wash each spring, while shaded entries and north-facing patios usually need a second cleaning in fall.',
+  },
+  'landscaping/leander': {
+    heading: 'Hill Country Landscaping for Leander Yards',
+    body: 'Leander yards sit on the Hill Country edge, where thin, rocky soil over limestone and cedar shade change what grows where. St. Augustine handles the shade while native grasses and drought-tolerant plants take the open sun. We refresh beds with fresh mulch and crisp edging, plant for sun and shade the way each lot actually falls, and build stone walkways and dry creek beds that suit the rocky terrain. Homes in Travisso, Crystal Falls, and Bryson often ask for a front-yard refresh that holds up through summer without constant watering.',
+  },
+  'landscaping/bee-cave': {
+    heading: 'Premium Landscaping for Bee Cave Estates',
+    body: 'Bee Cave properties near Falconhead, Spanish Oaks, Ladera, and Sweetwater often have larger lots, Hill Country terrain, and custom landscapes that need experienced care. We design with native and drought-tolerant plants like Mountain Laurel, Mexican Feather Grass, and Salvia greggii, refresh beds with deep mulch, and build decomposed granite paths, stone walkways, and dry creek beds with proper drainage. Lake Travis proximity means water-wise planting matters here, and we plan every bed for sun, shade, and soil the way the lot actually falls.',
+  },
+  'landscaping/west-lake-hills': {
+    heading: 'Landscaping West Lake Hills Yards, Built for Shade and Slopes',
+    body: 'West Lake Hills yards in Rollingwood and Davenport Ranch are steep, heavily shaded by mature oaks, and full of high-end landscape features that need careful handling. We plant shade-tolerant natives under the oaks, refresh beds with deep mulch and crisp edging, and build stone steps, walkways, and dry creek beds that manage water on slopes. Open sunny spots take drought-tolerant varieties like Salvia greggii and Lantana, while shaded beds get plants that thrive without direct sun. Every visit is careful and detail-oriented, because that is the standard in this community.',
+  },
+  'landscaping/lakeway': {
+    heading: 'Lakeway Landscaping for Large Lots and Hill Country Views',
+    body: 'Lakeway properties in Rough Hollow, Serene Hills, and Flintrock Falls often pair large lots with mature oaks and Hill Country views, so curb appeal matters and the planting has to work with sun, shade, and rocky soil. We design with native, drought-tolerant plants like Mountain Laurel, Mexican Feather Grass, and Yaupon Holly, refresh beds with deep mulch, and add stone walkways and dry creek beds with proper drainage. Homes backing to Lake Travis often want a clean front-yard refresh and tidy beds that frame the view without constant upkeep.',
+  },
+  'landscaping/dripping-springs': {
+    heading: 'Native and Water-Wise Landscaping in Dripping Springs',
+    body: 'Dripping Springs lots in Belterra, Caliterra, Headwaters, and Howard Ranch are often larger, with native plantings and natural areas alongside the lawn, and water-wise design is a priority here. We plant native, drought-tolerant varieties like Salvia greggii, Mexican Feather Grass, and Yaupon Holly, mulch deep to hold moisture in thin Hill Country soil, and build dry creek beds and stone walkways that fit the rugged terrain. A front-yard refresh here means beds that look good year-round without constant watering.',
+  },
+  'landscaping/hutto': {
+    heading: 'Landscaping New Hutto Yards from the Ground Up',
+    body: 'Hutto is one of the fastest-growing cities in Williamson County, and many of its yards in Star Ranch, Legends of Hutto, and Riverwalk are new lots that need a full landscape from bare dirt. We plant native, drought-tolerant varieties suited to Williamson County clay, mulch deep to hold summer moisture, and add edging, walkways, and dry creek beds with proper drainage. Freshly established turf and new beds need a steady routine to root in, so we set up a planting plan that grows in with the neighborhood.',
+  },
+  'landscaping/taylor': {
+    heading: 'Landscaping Taylor Yards, New and Established',
+    body: 'Taylor yards split two ways: new lots in Taylor Ranch and Heritage Oaks that need a full landscape from bare dirt, and established homes near the downtown square and Murphy Park that need beds refreshed and aging plantings replaced. We plant native, drought-tolerant varieties for Taylor\'s Blackland Prairie clay, mulch deep to hold summer moisture, and add walkways, edging, and dry creek beds with proper drainage. As the city grows with the Samsung plant, a front-yard refresh is one of the fastest ways to lift a home\'s curb appeal.',
+  },
+  'make-ready-services/leander': {
+    heading: 'Rental Make-Ready Services in Leander',
+    body: 'Leander rentals turn over steadily as the city grows, and landlords and property managers here usually need the same thing: a crew that can clean, haul, touch up, and tidy the exterior on a tight schedule between tenants. We deep clean kitchens and baths, clear leftover furniture and debris, handle minor touch-ups, and freshen the yard and entry so the home shows well. Travisso, Crystal Falls, and Bryson see regular turnover, and we can take on single units or several at once when the dates line up.',
+  },
+  'make-ready-services/bee-cave': {
+    heading: 'Make-Ready Services for Bee Cave Rentals',
+    body: 'Bee Cave rentals near Falconhead, Spanish Oaks, and Sweetwater are larger homes, so a make-ready here is a bigger job: a deep clean through multiple baths, haul-off of leftover items, touch-ups on walls and trim, and exterior work to bring the yard and entry back to showing condition. We work from your checklist or build the scope together, and we confirm timing up front so the unit is ready on the date you need. Send the property details and target date and we will respond within 24 hours.',
+  },
+  'make-ready-services/west-lake-hills': {
+    heading: 'Rental Make-Ready in West Lake Hills',
+    body: 'West Lake Hills rentals in Rollingwood and Davenport Ranch are high-end homes, and a make-ready here means careful, detail-oriented work: a deep clean of kitchens and baths, haul-off of what was left behind, touch-ups on scuffed walls and trim, and a yard tidy so the first showing lands well. Steep lots and multi-level layouts take extra care with stairs and entries. We work from your checklist, confirm the scope and date up front, and respond within 24 hours so you can lock in the next lease without a gap.',
+  },
+  'make-ready-services/lakeway': {
+    heading: 'Make-Ready Services for Lakeway Rentals',
+    body: 'Lakeway rentals in Rough Hollow, Serene Hills, and Flintrock Falls are larger homes, so a make-ready here covers a deep clean through multiple baths, haul-off of leftover furniture and debris, touch-ups on walls and trim, and exterior work to bring the yard, patio, and entry back to showing condition. We take your checklist or build the scope with you, confirm the date up front, and work through single units or several properties when the schedule allows. Send the property details and target date and we will respond within 24 hours.',
+  },
+  'make-ready-services/dripping-springs': {
+    heading: 'Dripping Springs Rental Make-Ready, On Schedule',
+    body: 'Dripping Springs rentals in Belterra, Caliterra, and Headwaters sit on larger lots, so a make-ready here means a deep clean of kitchens and baths, haul-off of what was left behind, touch-ups on scuffed walls and trim, and a yard tidy across more ground than a suburban lot. We work from your checklist, confirm the scope and date up front, and respond within 24 hours so you can lock in the next lease without a gap. Ranch-style layouts and guest houses add rooms, so share details when you reach out.',
+  },
+  'make-ready-services/hutto': {
+    heading: 'Make-Ready Services for Hutto Rentals',
+    body: 'Hutto\'s fast growth means constant rental turnover, with new tenants moving into Star Ranch, Legends of Hutto, and Riverwalk, and landlords needing units refreshed between residents. A make-ready here usually means a deep clean of kitchens and baths, haul-off of what was left behind, touch-ups on scuffed walls and trim, and a yard tidy so the first showing lands well. We work from your checklist, confirm the scope and date up front, and respond within 24 hours so you can lock in the next lease without a gap.',
+  },
+  'make-ready-services/taylor': {
+    heading: 'Rental Make-Ready Services in Taylor',
+    body: 'Taylor rentals near the downtown square, Murphy Park, and the developments in Taylor Ranch and Heritage Oaks are turning over steadily as the city grows with the Samsung plant. A make-ready here means a deep clean of kitchens and baths, haul-off of what was left behind, touch-ups on scuffed walls and trim, and a yard tidy so the first showing lands well. We work from your checklist, confirm the scope and date up front, and respond within 24 hours so you can lock in the next lease without a gap.',
+  },
+  'tenant-turnover-services/austin': {
+    heading: 'Tenant Turnover Cleans and Make-Ready for Austin Rentals',
+    body: 'Austin rentals turn over, and a tenant turnover here means moving fast without cutting corners: a deep clean of kitchens and baths, haul-off of furniture and debris, touch-ups on walls, and a yard and entry tidy so the unit shows well. We work from your checklist or build the scope with you, and we handle single and multi-unit turnovers across the city, from East Austin and Mueller to Circle C and Hyde Park. Send the property details and target date and we will respond within 24 hours to discuss it.',
+  },
+  'tenant-turnover-services/round-rock': {
+    heading: 'Tenant Turnover Services for Round Rock Rentals',
+    body: 'Round Rock rentals in Teravista, Forest Creek, Paloma Lake, and Sonoma turn over, and managers here need a crew that can clean, haul, and tidy on a tight schedule between tenants. A turnover here means a deep clean of kitchens and baths, clearing furniture and debris, touch-ups on walls and trim, and freshening the yard and entry so the home shows well. We take single units or several at once when the dates line up, and we confirm timing upfront so the unit is ready on the date you need.',
+  },
+  'tenant-turnover-services/cedar-park': {
+    heading: 'Tenant Turnover Services for Cedar Park Rentals',
+    body: 'Cedar Park rentals in Buttercup Creek, Twin Creeks, and the Ranch at Brushy Creek are larger homes, so a turnover here is a bigger job: a deep clean through multiple baths, haul-off of items, touch-ups on walls and trim, and exterior work to bring the yard and entry back to showing condition. We work from your checklist or build the scope together, and we confirm timing up front so the unit is ready on the date you need. Send details and target date and we will respond within 24 hours.',
+  },
+  'tenant-turnover-services/georgetown': {
+    heading: 'Tenant Turnover Services in Georgetown',
+    body: 'Georgetown\'s growth means constant rental turnover, with new tenants moving into Wolf Ranch and Berry Creek, and Sun City owners needing a unit refreshed between residents. A turnover here usually means a deep clean of kitchens and baths, haul-off of what was left behind, touch-ups on scuffed walls and trim, and a yard tidy so the first showing lands well. We work from your checklist, confirm the scope and date up front, and respond within 24 hours so you can lock in the next lease without a gap.',
+  },
+  'tenant-turnover-services/pflugerville': {
+    heading: 'Tenant Turnover Services for Pflugerville Rentals',
+    body: 'Pflugerville landlords in Blackhawk, Falcon Pointe, Avalon, and Heatherwilde often juggle several turnovers at once, and a turnover crew has to keep pace, deep cleaning kitchens and baths, hauling off leftover furniture and debris, touching up walls and trim, and tidying the yard and entry. We take your checklist or build the scope with you, confirm the date up front, and work through single units or multiple properties when the schedule allows. Send the property details and target date and we will respond within 24 hours.',
+  },
+  'tenant-turnover-services/leander': {
+    heading: 'Tenant Turnover Services for Leander Rentals',
+    body: 'Leander rentals in Travisso, Crystal Falls, and Bryson turn over as it grows, and managers here need a crew that can clean, haul, and tidy on a tight schedule between tenants. A turnover here means a deep clean of kitchens and baths, clearing furniture and debris, touch-ups on walls and trim, and freshening the yard and entry so the home shows well. We take single units or several at once when the dates line up, and we confirm timing upfront so the unit is ready on the date you need.',
+  },
+  'tenant-turnover-services/bee-cave': {
+    heading: 'Tenant Turnover Services for Bee Cave Rentals',
+    body: 'Bee Cave rentals near Falconhead, Spanish Oaks, and Sweetwater are larger homes, so a turnover here is a bigger job: a deep clean through multiple baths, haul-off of items, touch-ups on walls and trim, and exterior work to bring the yard and entry back to showing condition. We work from your checklist or build the scope together, and we confirm timing up front so the unit is ready on the date you need. Send details and target date and we will respond within 24 hours.',
+  },
+  'tenant-turnover-services/west-lake-hills': {
+    heading: 'Tenant Turnover Services in West Lake Hills',
+    body: 'West Lake Hills rentals in Rollingwood and Davenport Ranch are high-end homes, and a turnover here means careful, detail-oriented work: a deep clean of kitchens and baths, haul-off of what was left behind, touch-ups on scuffed walls and trim, and a yard tidy so the first showing lands well. Steep lots and multi-level layouts take extra care with stairs and entries. We work from your checklist, confirm the scope and date up front, and respond within 24 hours so you can lock in the next lease without a gap.',
+  },
+  'tenant-turnover-services/lakeway': {
+    heading: 'Tenant Turnover Services for Lakeway Rentals',
+    body: 'Lakeway rentals in Rough Hollow, Serene Hills, and Flintrock Falls are larger homes, so a turnover here covers a deep clean through multiple baths, haul-off of leftover furniture and debris, touch-ups on walls and trim, and exterior work to bring the yard, patio, and entry back to showing condition. We take your checklist or build the scope with you, confirm the date up front, and work through single units or several properties when the schedule allows. Send the property details and target date and we will respond within 24 hours.',
+  },
+  'tenant-turnover-services/dripping-springs': {
+    heading: 'Tenant Turnover Services in Dripping Springs',
+    body: 'Dripping Springs rentals in Belterra, Caliterra, and Headwaters sit on larger lots, so a turnover here means a deep clean of kitchens and baths, haul-off of what was left behind, touch-ups on scuffed walls and trim, and a yard tidy across more ground than a suburban lot. We work from your checklist, confirm the scope and date up front, and respond within 24 hours so you can lock in the next lease without a gap. Ranch-style layouts and guest houses add rooms, so share the details when you reach out.',
+  },
+  'tenant-turnover-services/hutto': {
+    heading: 'Tenant Turnover Services for Hutto Rentals',
+    body: 'Hutto\'s fast growth means constant rental turnover, with new tenants moving into Star Ranch, Legends of Hutto, and Riverwalk, and landlords needing units refreshed between residents. A turnover here usually means a deep clean of kitchens and baths, haul-off of what was left behind, touch-ups on scuffed walls and trim, and a yard tidy so the first showing lands well. We work from your checklist, confirm the scope and date up front, and respond within 24 hours so you can lock in the next lease without a gap.',
+  },
+  'tenant-turnover-services/taylor': {
+    heading: 'Tenant Turnover Services for Taylor Rentals',
+    body: 'Taylor rentals near the downtown square, Murphy Park, and the developments in Taylor Ranch and Heritage Oaks are turning over as the city grows with the Samsung plant. A turnover here means a deep clean of kitchens and baths, haul-off of what was left behind, touch-ups on scuffed walls and trim, and a yard tidy so the first showing lands well. We work from your checklist, confirm the scope and date up front, and respond within 24 hours so you can lock in the next lease without a gap.',
+  },
+  'fertilization/austin': {
+    heading: 'Lawn Fertilization for Austin Grass, Timed to the Season',
+    body: 'Austin lawns need feeding on a schedule that matches the grass and the season: Bermuda and Zoysia green up with spring applications, while St. Augustine needs steady nutrition to stay thick through the heat. We apply fertilizer timed to local growth, with weed control where needed, adjusting for sun, shade, and soil the way each lot falls. Most Austin lawns do best with applications in spring and summer, then in fall to carry the turf through winter. Share your grass type and lawn concerns and we will discuss product options.',
+  },
+  'fertilization/round-rock': {
+    heading: 'Lawn Fertilization for Round Rock Lawns on Clay Soil',
+    body: 'Round Rock lawns sit on Blackland Prairie clay that holds water and bakes hard in summer, so feeding has to work with the soil, not against it. We time fertilizer to the grass: Bermuda and St. Augustine green up with spring and summer applications, paired with weed control where needed, adjusting for sun, shade, and drainage. Round Rock lawns do best with spring and summer feeding, then a fall application to carry the turf through winter. Share your grass type and past treatments and we will discuss product options.',
+  },
+  'fertilization/cedar-park': {
+    heading: 'Fertilization for Cedar Park Lawns in Hill Country Soil',
+    body: 'Cedar Park lawns grow in a Hill Country mix of limestone and clay that drains fast and dries out in heat, so feeding has to help the grass hold moisture and stay thick. We time fertilizer to the grass: St. Augustine in the shade of the oaks, Bermuda in the full-sun spots, paired with weed control where needed. Lawns do best with spring and summer applications, then a fall feeding to carry the turf through the cooler months. Share your grass type and concerns and we will discuss product options.',
+  },
+  'fertilization/georgetown': {
+    heading: 'Lawn Fertilization for Georgetown Lawns, New and Established',
+    body: 'Georgetown has a mix of established lawns and newly laid turf in its neighborhoods, and the two need different feeding: new grass needs a steady program to root in, while older lawns need nutrition to stay thick. We time fertilizer to Bermuda and St. Augustine on the area\'s clay and limestone soils, with weed control where needed, adjusting for sun and shade. Georgetown lawns do best with spring and summer applications, then a fall feeding. Share your grass type and past treatments and we will discuss product options.',
+  },
+  'fertilization/pflugerville': {
+    heading: 'Fertilization for Pflugerville Lawns on Clay and Sandy Loam',
+    body: 'Pflugerville lawns sit on a mix of Blackland Prairie clay and sandy loam, so one street can hold water while the next dries out. We feed to the grass and the conditions on each property rather than a fixed pattern. Bermuda and St. Augustine are the common grasses here, and both do best with spring and summer applications, then a fall feeding to carry the turf through winter, with weed control where needed. Share your grass type, lawn concerns, and past treatments, and we will discuss product options and instructions.',
+  },
+  'fertilization/leander': {
+    heading: 'Lawn Fertilization for Leander Lawns on the Hill Country Edge',
+    body: 'Leander sits on the edge of the Hill Country, where thin, rocky soil dries fast and cedar shade changes what grows where: St. Augustine handles the shade while Bermuda takes the open sun. We time fertilizer to the grass, with spring and summer applications to green up the turf and a fall feeding to carry it through winter, plus weed control where needed. Steady feeding helps thin-soil lawns hold up through summer heat without constant watering. Share your grass type and past treatments and we will discuss product options.',
+  },
+  'fertilization/bee-cave': {
+    heading: 'Fertilization for Bee Cave Lawns in Thin Hill Country Soil',
+    body: 'Bee Cave lawns grow in thin limestone soil that dries in the summer heat, so feeding has to help the grass hold moisture and stay thick when water is scarce. St. Augustine thrives in the shade of the area\'s oaks while Bermuda covers the sunny slopes, and both do best with spring and summer applications, then a fall feeding to carry the turf through the cooler months. Larger lots here pair fertilization with a steady mowing schedule. Share your grass type and lawn concerns and we will discuss product options.',
+  },
+  'fertilization/west-lake-hills': {
+    heading: 'Lawn Fertilization for West Lake Hills Shaded Lawns',
+    body: 'West Lake Hills lots are steep and shaded by mature oaks, so the grass here is St. Augustine or shade-tolerant Zoysia rather than sun-loving Bermuda, and feeding has to match the shade. We time fertilizer to the grass, with spring and summer applications to keep shaded turf thick and a fall feeding to carry it through winter, plus weed control where needed. Oak leaf litter and slope runoff mean careful, even application matters. Share your grass type and lawn concerns and we will discuss product options.',
+  },
+  'fertilization/lakeway': {
+    heading: 'Fertilization for Lakeway Lawns Around Oaks and Hill Country Terrain',
+    body: 'Lakeway properties pair large lots with mature oaks and Hill Country terrain, so lawns here are a mix of sun and shade: Bermuda grows in the open while St. Augustine covers the ground under the trees. We time fertilizer to the grass, with spring and summer applications and a fall feeding to carry the turf through winter, plus weed control where needed, adjusting for sun, shade, and thin rocky soil. Steady feeding keeps lawns thick through summer. Share your grass type and past treatments and we will discuss product options.',
+  },
+  'fertilization/dripping-springs': {
+    heading: 'Water-Wise Lawn Fertilization in Dripping Springs',
+    body: 'Dripping Springs lots are often larger, with native plantings and natural areas alongside the lawn, and the thin Hill Country soil means feeding has to work with water-wise care. We time fertilizer to Bermuda and native grasses that handle hot, dry summers, with spring and summer applications and a fall feeding, plus weed control where needed. Steady, well-timed feeding helps the lawn stay thick without heavy watering, which matters where water conservation is a priority. Share your grass type and lawn concerns and we will discuss product options.',
+  },
 };
 
 // ---- City-name swapping for shared SEO copy ---------------------------
