@@ -7,8 +7,13 @@
         <link rel="icon" type="image/png" href="/logo.png" />
         <link rel="apple-touch-icon" href="/logo.png" />
         <!-- PERF (seo-repair): preload the homepage hero (LCP element) so the browser
-             discovers it at HTML parse time instead of after the JS bundle mounts React. -->
-        <link rel="preload" as="image" href="/gallery/house-exterior-fresh-mulch-beds.webp" imagesrcset="/gallery/house-exterior-fresh-mulch-beds-800.webp 800w, /gallery/house-exterior-fresh-mulch-beds.webp 1189w" imagesizes="100vw" fetchpriority="high" />
+             discovers it at HTML parse time instead of after the JS bundle mounts React.
+             PERF (speed round 4): media-matched — mobile (<=768px) preloads the 480w
+             hero (35 KiB); the emulated Moto G DPR (~2.6x) would otherwise pick the
+             1189w file (251 KiB) out of the srcset for a 412 CSS-px slot. Desktop
+             keeps the 800w/1189w srcset. -->
+        <link rel="preload" as="image" media="(max-width: 768px)" href="/gallery/house-exterior-fresh-mulch-beds-480.webp" fetchpriority="high" />
+        <link rel="preload" as="image" media="(min-width: 769px)" href="/gallery/house-exterior-fresh-mulch-beds.webp" imagesrcset="/gallery/house-exterior-fresh-mulch-beds-800.webp 800w, /gallery/house-exterior-fresh-mulch-beds.webp 1189w" imagesizes="100vw" fetchpriority="high" />
 
         <meta data-rh="true" name="description" content="Interior and exterior painting, lawn care, landscaping, cleaning and make-ready services in greater Austin. Free estimates. Licensed and insured." />
         <meta data-rh="true" name="robots" content="index, follow" />

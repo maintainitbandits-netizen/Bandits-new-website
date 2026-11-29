@@ -5,7 +5,12 @@ import { HelmetProvider } from 'react-helmet-async';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import StickyCallButton from './components/StickyCallButton';
-import ExitIntent from './components/ExitIntent';
+// PERF (speed round 4): ExitIntent renders null until triggered (exit intent
+// on desktop, 45s timer on mobile), so it is code-split out of the main
+// bundle — its chunk loads after first paint and the modal still appears
+// on schedule (the timer starts when the chunk mounts, ~instantly after
+// the main bundle). Prerendered HTML is unaffected: it renders null.
+const ExitIntent = lazy(() => import('./components/ExitIntent'));
 import PromoBanner from './components/PromoBanner';
 import Home from './pages/Home';
 // PERF (speed round): every route except Home is code-split with React.lazy,
@@ -72,7 +77,9 @@ function App() {
           </Suspense>
           <Footer />
           <StickyCallButton />
-          <ExitIntent />
+          <Suspense fallback={null}>
+            <ExitIntent />
+          </Suspense>
           <Toaster />
         </BrowserRouter>
       </div>

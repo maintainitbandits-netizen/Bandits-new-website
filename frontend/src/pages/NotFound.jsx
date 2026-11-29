@@ -14,7 +14,7 @@ const NotFound = () => {
   return (
     <div className="min-h-[70vh] flex items-center">
       <SEO
-        title="Page Not Found | Maintain It Bandits LLC"
+        title="Page Not Found | Maintain It Bandits"
         description="The page you were looking for doesn’t exist or has moved. Browse our lawn care, painting, cleaning and make-ready services in greater Austin."
         path="/"
         robots="noindex, follow"

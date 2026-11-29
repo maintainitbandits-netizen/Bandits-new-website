@@ -33,7 +33,16 @@ const Home = () => {
       {/* HERO */}
       <section className="relative overflow-hidden hero-gradient">
         <div className="absolute inset-0">
-          <img src={HERO_IMAGE} srcSet={srcSetFor(HERO_IMAGE)} sizes={SIZES_FULL} alt="Professional lawn care Austin TX" fetchpriority="high" width={1189} height={862} decoding="async" className="w-full h-full object-cover opacity-70" />
+          {/* PERF (speed round 4): mobile gets a dedicated 480w hero (35 KiB)
+              via <picture> — at the emulated Moto G DPR (~2.6x) the srcset
+              alone would pick the 1189w file (251 KiB) for a 412 CSS-px slot.
+              The 480w file is the same image at 480x348; the hero sits under
+              a dark gradient at opacity-70, so the upscale is not visible.
+              The preload in public/index.html is media-matched to this. */}
+          <picture>
+            <source media="(max-width: 768px)" srcSet="/gallery/house-exterior-fresh-mulch-beds-480.webp" />
+            <img src={HERO_IMAGE} srcSet={srcSetFor(HERO_IMAGE)} sizes={SIZES_FULL} alt="Professional lawn care Austin TX" fetchpriority="high" width={1189} height={862} decoding="async" className="w-full h-full object-cover opacity-70" />
+          </picture>
         </div>
         <div className="relative max-w-6xl mx-auto px-5 lg:px-8 py-32 md:py-44 z-10">
           <div className="flex flex-col items-center text-center fade-in">
