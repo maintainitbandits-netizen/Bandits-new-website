@@ -6,11 +6,12 @@ import Breadcrumbs from '../components/Breadcrumbs';
 import CTASection from '../components/CTASection';
 import BeforeAfterPhoto from '../components/BeforeAfterPhoto';
 import BeforeAfterSlider from '../components/BeforeAfterSlider';
+import { srcSetFor, SIZES_CARD } from '../lib/responsiveImage';
 
 const Showcase = ({ image, alt, fullFrame, badge = 'Recent Job', width, height }) => (
   <div className={`relative overflow-hidden rounded-xl bg-[#0a0a0a] ${fullFrame ? '' : 'aspect-[4/5]'}`}>
     <img
-      src={image}
+      src={image} srcSet={srcSetFor(image)} sizes={SIZES_CARD}
       alt={alt}
       width={width}
       height={height}

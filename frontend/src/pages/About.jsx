@@ -5,6 +5,7 @@ import { VALUES, STATS, TEAM_IMAGE, COMPANY } from '../mock';
 import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
 import CTASection from '../components/CTASection';
+import { srcSetFor, SIZES_FULL } from '../lib/responsiveImage';
 
 const VALUE_ICONS = {
   'Reliability': Award,
@@ -62,7 +63,7 @@ const About = () => (
         </div>
         <div className="rounded-2xl overflow-hidden">
           <img
-            src={TEAM_IMAGE}
+            src={TEAM_IMAGE} srcSet={srcSetFor(TEAM_IMAGE)} sizes={SIZES_FULL}
             alt="Maintain It Bandits LLC team - 3rd generation lawn care Austin TX"
             className="w-full h-full object-cover rounded-2xl"
           />

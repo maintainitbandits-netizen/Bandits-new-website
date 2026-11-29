@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { srcSetFor, SIZES_FULL } from '../lib/responsiveImage';
 
 // A single slider is shared by the gallery and the sod service page. Images can
 // opt into a full-frame aspect ratio when preserving the complete comparison is
@@ -39,9 +40,9 @@ const BeforeAfterSlider = ({ before, after, alt, beforeAlt, afterAlt, aspectRati
       onClick={event => handleMove(event.clientX, event.currentTarget)}
       onKeyDown={handleKeyDown}
     >
-      <img src={after} alt={afterAlt || `${alt} – after`} className="absolute inset-0 w-full h-full" style={{ objectFit: imageFit }} draggable={false} loading="lazy" />
+      <img src={after} srcSet={srcSetFor(after)} sizes={SIZES_FULL} alt={afterAlt || `${alt} – after`} className="absolute inset-0 w-full h-full" style={{ objectFit: imageFit }} draggable={false} loading="lazy" />
       <img
-        src={before}
+        src={before} srcSet={srcSetFor(before)} sizes={SIZES_FULL}
         alt={beforeAlt || `${alt} – before`}
         draggable={false}
         className="absolute inset-0 w-full h-full"

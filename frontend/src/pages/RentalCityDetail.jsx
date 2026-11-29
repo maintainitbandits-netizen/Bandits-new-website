@@ -9,6 +9,7 @@ import { BUSINESS_SCHEMA_ID } from '../config/site';
 import { BLOG_POSTS } from '../data/blog';
 import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
+import { srcSetFor, SIZES_CARD, SIZES_FULL } from '../lib/responsiveImage';
 
 // Dedicated rental copy prevents the lawn-specific city template from being
 // shown to people looking for make-ready or tenant turnover work.
@@ -89,7 +90,7 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
               <a href={`tel:${COMPANY.phoneRaw}`} className="btn-dark inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold"><Phone size={18} className="text-green-400" /> {COMPANY.phone}</a>
             </div>
           </div>
-          <img src={service.image} alt={service.imageAlt || `${label} in ${cityMeta.fullName}`} width={service.imageWidth} height={service.imageHeight} className="w-full aspect-[4/3] object-cover rounded-3xl border border-[#26392a]" />
+          <img src={service.image} srcSet={srcSetFor(service.image)} sizes={SIZES_FULL} alt={service.imageAlt || `${label} in ${cityMeta.fullName}`} width={service.imageWidth} height={service.imageHeight} className="w-full aspect-[4/3] object-cover rounded-3xl border border-[#26392a]" />
         </div>
       </section>
       <section className="py-20">
@@ -144,7 +145,7 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
               {relatedGuides.map(post => (
                 <Link to={`/blog/${post.slug}`} key={post.slug} className="bg-[#0f0f0f] border border-[#222] rounded-2xl overflow-hidden group hover:border-green-500/30 transition-colors">
                   <div className="aspect-[16/10] overflow-hidden">
-                    <img src={post.image} alt={post.imageAlt || post.title} width={post.imageWidth} height={post.imageHeight} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
+                    <img src={post.image} srcSet={srcSetFor(post.image)} sizes={SIZES_CARD} alt={post.imageAlt || post.title} width={post.imageWidth} height={post.imageHeight} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
                   </div>
                   <div className="p-5">
                     <h3 className="text-white font-semibold group-hover:text-green-400 transition-colors">{post.title}</h3>
