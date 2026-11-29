@@ -78,6 +78,14 @@ const BlogPost = () => {
   const related = [...BLOG_POSTS.filter(p => p.slug !== slug && p.category === post.category), ...BLOG_POSTS.filter(p => p.slug !== slug && p.category !== post.category)].slice(0, 3);
   const quoteLink = rentalPost ? `/contact?service=${slug === 'tenant-turnover-timeline-austin-tx' ? 'tenant-turnover-services' : 'make-ready-services'}` : '/contact';
   const imageUrl = new URL(post.image, 'https://www.maintainitbandits.com').href;
+  // Intrinsic dimensions for the two JSON-imported posts (their JSON files
+  // carry no width/height fields); every inline post carries imageWidth /
+  // imageHeight in blog.js. Measured with PIL from the gallery files.
+  const JSON_POST_IMAGE_DIMS = {
+    'room-cleanup-before-after-make-ready-guide': [1448, 1086],
+    'fall-cleanup-austin-rental-properties': [574, 971],
+  };
+  const heroDims = post.imageWidth ? [post.imageWidth, post.imageHeight] : JSON_POST_IMAGE_DIMS[post.slug];
 
   const schema = {
     '@context': 'https://schema.org',
@@ -118,7 +126,7 @@ const BlogPost = () => {
         {post.imageLayout === 'before-after' ? (
           <BeforeAfterPhoto src={post.image} alt={post.imageAlt} caption={post.imageCaption} loading="eager" className="mt-8" />
         ) : (
-          <img src={post.image} alt={post.imageAlt || post.title} className="w-full rounded-2xl border border-[#1a1a1a] mt-8 aspect-[16/9] object-cover" />
+          <img src={post.image} alt={post.imageAlt || post.title} width={heroDims?.[0]} height={heroDims?.[1]} className="w-full rounded-2xl border border-[#1a1a1a] mt-8 aspect-[16/9] object-cover" />
         )}
         <div className="mt-8">
           {post.content.map(renderBlock)}
@@ -144,7 +152,7 @@ const BlogPost = () => {
             {related.map(p => (
               <Link to={`/blog/${p.slug}`} key={p.slug} className="bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group hover:border-green-500/30 transition-colors">
                 <div className="aspect-[16/10] overflow-hidden">
-                  <img src={p.image} alt={p.imageAlt || p.title} className={`w-full h-full transition-transform duration-700 ${p.imageLayout === 'before-after' ? 'object-contain bg-[#111]' : 'object-cover group-hover:scale-105'}`} loading="lazy"/>
+                  <img src={p.image} alt={p.imageAlt || p.title} width={p.imageWidth} height={p.imageHeight} className={`w-full h-full transition-transform duration-700 ${p.imageLayout === 'before-after' ? 'object-contain bg-[#111]' : 'object-cover group-hover:scale-105'}`} loading="lazy"/>
                 </div>
                 <div className="p-5">
                   <h3 className="text-white font-semibold text-base group-hover:text-green-400 transition-colors">{p.title}</h3>

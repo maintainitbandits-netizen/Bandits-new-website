@@ -108,7 +108,7 @@ const ServiceCityDetail = () => {
             </div>
           </div>
           <div className="relative">
-            <img src={svc.image} alt={svc.imageAlt || `${svc.title} in ${cityMeta.fullName}`} className="w-full aspect-[4/3] object-cover rounded-2xl border border-[#1a1a1a]"/>
+            <img src={svc.image} alt={svc.imageAlt || `${svc.title} in ${cityMeta.fullName}`} width={svc.imageWidth} height={svc.imageHeight} className="w-full aspect-[4/3] object-cover rounded-2xl border border-[#1a1a1a]"/>
             <ServiceImageDisclosure label={svc.imageLabel} />
           </div>
         </div>
@@ -222,7 +222,7 @@ const ServiceCityDetail = () => {
               {relatedGuides.map(post => (
                 <Link to={`/blog/${post.slug}`} key={post.slug} className="bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group hover:border-green-500/30 transition-colors">
                   <div className="aspect-[16/10] overflow-hidden">
-                    <img src={post.image} alt={post.imageAlt || post.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
+                    <img src={post.image} alt={post.imageAlt || post.title} width={post.imageWidth} height={post.imageHeight} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
                   </div>
                   <div className="p-5">
                     <h3 className="text-white font-semibold group-hover:text-green-400 transition-colors">{post.title}</h3>

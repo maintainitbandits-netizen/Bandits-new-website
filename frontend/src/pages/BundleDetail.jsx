@@ -16,6 +16,16 @@ const BundleDetail = () => {
 
   const includedServices = bundle.services.map(s => SERVICES.find(svc => svc.slug === s)).filter(Boolean);
   const otherBundles = BUNDLES.filter(b => b.slug !== slug).slice(0, 2);
+  // Bundle images live in bundles.js (no dimension fields), so intrinsic
+  // sizes are mapped here from measured gallery files.
+  const BUNDLE_IMAGE_DIMS = {
+    'healthy-lawn': [960, 432],
+    'complete-yard': [1320, 857],
+    'full-yard-makeover': [1320, 861],
+    'property-refresh': [1536, 2048],
+    'spring-starter': [1200, 900],
+    'rapid-turnover': [720, 960],
+  };
   const quoteLink = bundle.quoteService ? `/contact?service=${bundle.quoteService}` : '/contact';
   const rentalBundle = ['make-ready-services', 'tenant-turnover-services'].includes(bundle.quoteService);
 
@@ -69,7 +79,7 @@ const BundleDetail = () => {
 
           <div className="relative">
             <div className="absolute -inset-3 bg-green-500/10 rounded-3xl blur-xl"/>
-            <img src={bundle.image} alt={bundle.imageAlt || bundle.name} className="relative w-full aspect-[4/3] object-cover rounded-2xl border border-[#1a1a1a]"/>
+            <img src={bundle.image} alt={bundle.imageAlt || bundle.name} width={BUNDLE_IMAGE_DIMS[bundle.slug]?.[0]} height={BUNDLE_IMAGE_DIMS[bundle.slug]?.[1]} className="relative w-full aspect-[4/3] object-cover rounded-2xl border border-[#1a1a1a]"/>
           </div>
         </div>
       </section>
@@ -106,7 +116,7 @@ const BundleDetail = () => {
             {includedServices.map(s => (
               <Link to={`/services/${s.slug}`} key={s.slug} className="svc-card bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group">
                 <div className="relative aspect-[4/3] overflow-hidden">
-                  <img src={s.image} alt={s.imageAlt || s.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
+                  <img src={s.image} alt={s.imageAlt || s.title} width={s.imageWidth} height={s.imageHeight} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
                   <ServiceImageDisclosure label={s.imageLabel} />
                 </div>
                 <div className="p-5">
@@ -144,7 +154,7 @@ const BundleDetail = () => {
             {otherBundles.map(b => (
               <Link to={`/bundles/${b.slug}`} key={b.slug} className="svc-card bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group hover:border-green-500/30 transition-colors">
                 <div className="aspect-[16/9] overflow-hidden">
-                  <img src={b.image} alt={b.imageAlt || b.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
+                  <img src={b.image} alt={b.imageAlt || b.name} width={BUNDLE_IMAGE_DIMS[b.slug]?.[0]} height={BUNDLE_IMAGE_DIMS[b.slug]?.[1]} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
                 </div>
                 <div className="p-5">
                   <h3 className="text-white font-semibold">{b.name}</h3>
