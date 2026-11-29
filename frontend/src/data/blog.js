@@ -50,8 +50,8 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: '4 min read',
     category: 'Seasonal',
-    image: '/gallery/hedge-row-finished.jpg',
-    imageAlt: 'Finished landscaping around a home exterior',
+    image: '/gallery/nashville-christmas-lights-2.jpg',
+    imageAlt: 'Warm-white Christmas lights along the rooflines of a white house at night',
     keywords: 'Christmas light installation Austin, holiday lights Austin TX, Christmas lights installer Austin',
     content: [
       { type: 'p', text: 'Christmas lights are one of the most requested holiday jobs in Austin — and one of the easiest to leave too late. Installers book up weeks before Thanksgiving, and the best dates go first. Whether you hire it out or tackle it yourself, a little planning goes a long way.' },
@@ -568,7 +568,7 @@ export const BLOG_POSTS = [
     author: 'Maintain It Bandits Team',
     readTime: "3 min read",
     category: 'Cleaning',
-    image: '/gallery/rodent-feces-cleanup-austin-tx-what-to-know.jpg',
+    image: '/gallery/nashville-clean-attic-2.jpg',
     keywords: 'rodent feces cleanup Austin TX, mouse droppings cleanup Austin, rat cleanup service Texas, rodent sanitation Austin',
     content: [
       { type: "p", text: "Rodent droppings, urine and nesting materials can carry health risks. Avoid disturbing affected areas and review current public-health guidance before deciding how to proceed." },
