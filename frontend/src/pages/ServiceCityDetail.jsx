@@ -5,6 +5,7 @@ import { SERVICES, COMPANY } from '../mock';
 import { SERVICE_AREAS_DETAIL, SERVICE_SEO } from '../seo';
 import { serviceCityIntro, SERVICE_CITY_NOTES, withCity } from '../data/serviceCity';
 import { SERVICE_CITY_DESCRIPTIONS } from '../data/serviceCityDescriptions';
+import { SERVICE_CITY_LONGFORM } from '../data/serviceCityLongForm';
 import { BLOG_POSTS } from '../data/blog';
 import { BUSINESS_SCHEMA_ID } from '../config/site';
 import SEO from '../components/SEO';
@@ -25,6 +26,10 @@ const ServiceCityDetail = () => {
   }
 
   const seo = SERVICE_SEO[slug] || {};
+  // Unique long-form copy for this service/city; falls back to the shared
+  // service text (city-swapped) only if a combo is missing from the map.
+  const localLongForm = SERVICE_CITY_LONGFORM[`${slug}/${city}`];
+  const longForm = localLongForm || seo.longContent;
   const cityNote = SERVICE_CITY_NOTES[`${slug}/${city}`];
   // Use the written SEO title/description for this service, with the city
   // name swapped in; fall back to the templated versions when absent.
@@ -160,13 +165,13 @@ const ServiceCityDetail = () => {
       </section>
 
       {/* SEO LONG-FORM CONTENT */}
-      {seo.longContent && (
+      {longForm && (
         <section className="py-16 bg-[#080808]">
           <div className="max-w-4xl mx-auto px-5 lg:px-8 space-y-12">
-            {seo.longContent.map((block, i) => (
+            {longForm.map((block, i) => (
               <article key={i} className="prose-invert">
-                <h2 className="font-serif text-3xl md:text-4xl text-white">{withCity(block.heading, cityMeta)}</h2>
-                <p className="text-neutral-300 mt-4 leading-relaxed text-lg">{withCity(block.body, cityMeta)}</p>
+                <h2 className="font-serif text-3xl md:text-4xl text-white">{localLongForm ? block.heading : withCity(block.heading, cityMeta)}</h2>
+                <p className="text-neutral-300 mt-4 leading-relaxed text-lg">{localLongForm ? block.body : withCity(block.body, cityMeta)}</p>
               </article>
             ))}
           </div>

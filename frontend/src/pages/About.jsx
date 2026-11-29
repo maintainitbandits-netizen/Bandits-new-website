@@ -20,7 +20,7 @@ const About = () => (
   <div>
     <SEO
       title="About Maintain It Bandits LLC | 3rd Generation Austin TX"
-      description="Maintain It Bandits LLC is a 3rd generation family lawn care and home services company serving Austin TX. Locally owned, community driven, and built on decades of experience."
+      description="Maintain It Bandits LLC is a 3rd generation family lawn care and home services company serving Austin TX. Locally owned and community driven."
       path="/about"
     />
     <Breadcrumbs items={[{ name: 'About', path: '/about' }]} />

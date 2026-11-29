@@ -6,6 +6,7 @@ import { MAKE_READY_CHECKLIST } from '../data/makeReady';
 import { SERVICE_SEO } from '../seo';
 import { SERVICE_CITY_NOTES, withCity } from '../data/serviceCity';
 import { SERVICE_CITY_DESCRIPTIONS } from '../data/serviceCityDescriptions';
+import { SERVICE_CITY_LONGFORM } from '../data/serviceCityLongForm';
 import { BUSINESS_SCHEMA_ID } from '../config/site';
 import { BLOG_POSTS } from '../data/blog';
 import SEO from '../components/SEO';
@@ -23,6 +24,10 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
   const description = SERVICE_CITY_DESCRIPTIONS[`${service.slug}/${citySlug}`] || `Rental ${isTurnover ? 'turnover' : 'make-ready'} services in ${cityMeta.fullName} for property managers and landlords. Discuss your checklist, location and desired date.`;
 
   const seo = SERVICE_SEO[service.slug] || {};
+  // Unique long-form copy for this service/city; falls back to the shared
+  // service text (city-swapped) only if a combo is missing from the map.
+  const localLongForm = SERVICE_CITY_LONGFORM[`${service.slug}/${citySlug}`];
+  const longForm = localLongForm || seo.longContent;
   // City-specific note for this service/city when one exists (e.g. the
   // make-ready content notes in SERVICE_CITY_NOTES). Renders only when
   // present, exactly like ServiceCityDetail.
@@ -117,13 +122,13 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
         </div>
       </section>
       {/* SEO LONG-FORM CONTENT */}
-      {seo.longContent && (
+      {longForm && (
         <section className="py-16 bg-[#080808]">
           <div className="max-w-4xl mx-auto px-5 lg:px-8 space-y-12">
-            {seo.longContent.map((block, i) => (
+            {longForm.map((block, i) => (
               <article key={i} className="prose-invert">
-                <h2 className="font-serif text-3xl md:text-4xl text-white">{withCity(block.heading, cityMeta)}</h2>
-                <p className="text-neutral-300 mt-4 leading-relaxed text-lg">{withCity(block.body, cityMeta)}</p>
+                <h2 className="font-serif text-3xl md:text-4xl text-white">{localLongForm ? block.heading : withCity(block.heading, cityMeta)}</h2>
+                <p className="text-neutral-300 mt-4 leading-relaxed text-lg">{localLongForm ? block.body : withCity(block.body, cityMeta)}</p>
               </article>
             ))}
           </div>

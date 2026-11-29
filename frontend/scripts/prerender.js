@@ -204,7 +204,11 @@ async function renderRoute(route, port, loader) {
       const root = document.querySelector('#root');
       if (!root) continue;
       const html = root.innerHTML;
-      const hasContent = !!root.querySelector('h1') || html.length > 2000;
+      // The App layout shell alone is >2000 chars, so length must NOT count
+      // as content: require the page's h1, otherwise a slow lazy chunk
+      // leaves a shell-only file that looks "rendered" (seen on this VM:
+      // 2-3 routes per run written without any page content).
+      const hasContent = !!root.querySelector('h1');
       if (!hasContent) { lastHtml = html; continue; }
       if (!firstContentAt) firstContentAt = Date.now();
       if (html === lastHtml) {
