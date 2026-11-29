@@ -72,7 +72,7 @@ const FAQ = () => {
   return (
     <div>
       <SEO
-        title="FAQ | Lawn Care & Home Services Questions | Maintain It Bandits LLC Austin TX"
+        title="FAQ | Lawn Care & Home Services | Maintain It Bandits LLC"
         description="Answers to common questions about interior and exterior painting, lawn care, cleaning and make-ready services in the Austin area."
         keywords="lawn care faq Austin, landscaping questions Austin, home services faq Texas"
         path="/faq"

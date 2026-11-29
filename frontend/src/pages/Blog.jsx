@@ -46,6 +46,26 @@ const Blog = () => (
       </div>
     </section>
 
+    {/* RELATED SERVICES */}
+    <section className="py-16 bg-[#080808] border-t border-[#161616]">
+      <div className="max-w-6xl mx-auto px-5 lg:px-8">
+        <h2 className="font-serif text-3xl md:text-4xl text-white text-center">Related Services</h2>
+        <p className="text-neutral-400 mt-4 text-center max-w-2xl mx-auto">Need help with the work in these guides? Explore the services behind them.</p>
+        <div className="flex flex-wrap justify-center gap-3 mt-9">
+          {[
+            { label: 'Lawn Mowing & Maintenance', to: '/services/lawn-mowing' },
+            { label: 'Landscaping & Design', to: '/services/landscaping' },
+            { label: 'Cleaning Services', to: '/services/cleaning' },
+            { label: 'Rental Make Ready Services', to: '/services/make-ready-services' },
+            { label: 'Interior Painting', to: '/services/interior-painting' },
+            { label: 'Pressure Washing', to: '/services/pressure-washing' },
+          ].map(s => (
+            <Link key={s.to} to={s.to} className="px-5 py-2.5 rounded-full bg-[#0f0f0f] border border-[#1f1f1f] text-neutral-300 hover:text-green-400 hover:border-green-500/40 transition-colors text-sm inline-flex items-center gap-2">{s.label} <ArrowRight size={14}/></Link>
+          ))}
+        </div>
+      </div>
+    </section>
+
     <CTASection />
   </div>
 );

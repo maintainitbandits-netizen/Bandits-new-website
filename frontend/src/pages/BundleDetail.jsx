@@ -7,7 +7,7 @@ import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
 import CTASection from '../components/CTASection';
 import ServiceImageDisclosure from '../components/ServiceImageDisclosure';
-import { SITE_ORIGIN } from '../config/site';
+import { SITE_ORIGIN, BUSINESS_SCHEMA_ID } from '../config/site';
 
 const BundleDetail = () => {
   const { slug } = useParams();
@@ -25,14 +25,14 @@ const BundleDetail = () => {
     name: bundle.name,
     description: bundle.description,
     image: new URL(bundle.image, SITE_ORIGIN).href,
-    provider: { '@type': 'LocalBusiness', name: COMPANY.name },
+    provider: { '@type': 'LocalBusiness', '@id': BUSINESS_SCHEMA_ID, name: COMPANY.name },
   };
 
   return (
     <div>
       <SEO
         title={`${bundle.name} | Custom Quote | Maintain It Bandits`}
-        description={`${bundle.description.slice(0, 155)}...`}
+        description={bundle.description.length > 155 ? `${bundle.description.slice(0, 155)}...` : bundle.description}
         keywords={`${bundle.name.toLowerCase()} Austin TX, property service bundle, custom quote`}
         path={`/bundles/${slug}`}
         image={bundle.image}

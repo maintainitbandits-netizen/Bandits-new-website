@@ -5,6 +5,7 @@ import { SERVICES, COMPANY, SERVICE_AREAS } from '../mock';
 import { SERVICE_AREAS_DETAIL } from '../seo';
 import { BUSINESS_SCHEMA_ID } from '../config/site';
 import SEO from '../components/SEO';
+import Breadcrumbs from '../components/Breadcrumbs';
 import CTASection from '../components/CTASection';
 import ServiceImageDisclosure from '../components/ServiceImageDisclosure';
 
@@ -14,7 +15,7 @@ const ServiceAreaDetail = () => {
   const area = SERVICE_AREAS.find(a => a.slug === slug);
   if (!meta || !area) return <Navigate to="/service-areas" replace />;
 
-  const title = `Lawn Care & Home Services in ${meta.fullName} | ${COMPANY.name}`;
+  const title = `Lawn Care in ${meta.fullName} | ${COMPANY.name}`;
   const description = `Explore painting, lawn care, landscaping, cleaning, and property services in ${meta.fullName}. Tell us about your property and request an estimate.`;
   const quoteLink = `/contact?city=${slug}`;
 
@@ -43,6 +44,10 @@ const ServiceAreaDetail = () => {
         path={`/service-areas/${slug}`}
         schema={schema}
       />
+      <Breadcrumbs items={[
+        { name: 'Service Areas', path: '/service-areas' },
+        { name: meta.fullName, path: `/service-areas/${slug}` },
+      ]} />
 
       {/* HERO */}
       <section className="py-20 bg-[#0a0a0a] border-b border-[#161616]">

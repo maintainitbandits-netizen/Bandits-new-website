@@ -12,6 +12,8 @@ import BeforeAfterSlider from '../components/BeforeAfterSlider';
 import ServiceImageDisclosure from '../components/ServiceImageDisclosure';
 import { GALLERY } from '../data/gallery';
 import { BLOG_POSTS } from '../data/blog';
+import { BUNDLES } from '../data/bundles';
+import { BUSINESS_SCHEMA_ID } from '../config/site';
 import paintingServices from '../data/paintingServices.json';
 import interiorPaintingProjects from '../data/paintingProjects.json';
 import exteriorPaintingProjects from '../data/exteriorPaintingProjects.json';
@@ -35,6 +37,7 @@ const ServiceDetail = () => {
     'serviceType': svc.title,
     'provider': {
       '@type': 'LocalBusiness',
+      '@id': BUSINESS_SCHEMA_ID,
       'name': COMPANY.name,
       'telephone': COMPANY.phone,
       'email': COMPANY.email,
@@ -90,6 +93,9 @@ const ServiceDetail = () => {
   const relatedGuides = (RELATED_GUIDES[slug] || [])
     .map(blogSlug => BLOG_POSTS.find(post => post.slug === blogSlug))
     .filter(Boolean);
+
+  // Bundles that genuinely include this service, from data/bundles.js.
+  const relatedBundles = BUNDLES.filter(b => b.services.includes(slug));
 
   return (
     <div>
@@ -313,6 +319,30 @@ const ServiceDetail = () => {
           </div>
         </div>
       </section>
+
+      {/* SERVICE BUNDLES */}
+      {relatedBundles.length > 0 && (
+        <section className="py-20">
+          <div className="max-w-6xl mx-auto px-5 lg:px-8">
+            <h2 className="font-serif text-3xl md:text-4xl text-white text-center">Ways to Combine This Service</h2>
+            <p className="text-neutral-400 mt-4 max-w-2xl mx-auto text-center">Combine {svc.title.toLowerCase()} with other work for your property and request one custom quote.</p>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
+              {relatedBundles.map(b => (
+                <Link to={`/bundles/${b.slug}`} key={b.slug} className="svc-card bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group">
+                  <div className="relative aspect-[16/9] overflow-hidden">
+                    <img src={b.image} alt={b.imageAlt || b.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+                  </div>
+                  <div className="p-6">
+                    <h3 className="text-white font-semibold text-lg">{b.name}</h3>
+                    <p className="text-neutral-400 text-sm mt-2 leading-relaxed">{b.tagline}</p>
+                    <span className="mt-3 inline-flex items-center gap-2 text-green-400 font-medium text-sm">View Bundle <ArrowRight size={16} /></span>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {isRental ? (
         <section className="py-20 bg-[#0a0a0a]"><div className="max-w-4xl mx-auto px-5 lg:px-8 text-center">

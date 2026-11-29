@@ -3,17 +3,19 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Phone } from 'lucide-react';
 import { SERVICES, COMPANY } from '../mock';
 import SEO from '../components/SEO';
+import Breadcrumbs from '../components/Breadcrumbs';
 import CTASection from '../components/CTASection';
 import ServiceImageDisclosure from '../components/ServiceImageDisclosure';
 
 const ServicesPage = () => (
   <div>
     <SEO
-      title="Painting, Lawn Care & Home Services Austin TX | Maintain It Bandits"
+      title="All Services Austin TX | Maintain It Bandits LLC"
       description="Interior and exterior painting, lawn care, landscaping, make-readys and cleaning for Austin-area properties. Licensed and insured. Free estimates."
       keywords="interior painting Austin, exterior painting Austin, lawn care services Austin, make ready services Austin TX"
       path="/services"
     />
+    <Breadcrumbs items={[{ name: 'Services', path: '/services' }]} />
     <section className="py-20 bg-[#0a0a0a] border-b border-[#161616]">
       <div className="max-w-5xl mx-auto px-5 lg:px-8 text-center">
         <span className="chip inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs tracking-widest font-medium uppercase">Our Services</span>

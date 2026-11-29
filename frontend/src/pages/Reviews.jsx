@@ -9,7 +9,7 @@ const Reviews = () => (
   <div>
     <SEO
       title="Customer Reviews | Maintain It Bandits LLC Austin TX"
-      description="Find customer reviews of Maintain It Bandits LLC on Google, or share feedback about your experience."
+      description="Read customer reviews of Maintain It Bandits LLC on Google, or share feedback about your Austin-area lawn care, painting or cleaning experience."
       keywords="Maintain It Bandits reviews, Austin home services reviews"
       path="/reviews"
     />

@@ -18,6 +18,7 @@ const SEO = ({ title, description, keywords, path = '/', image, imageAlt, type =
       {keywords && <meta name="keywords" content={keywords} />}
       <link rel="canonical" href={url} />
       {/* Open Graph */}
+      <meta property="og:locale" content="en_US" />
       <meta property="og:type" content={type} />
       <meta property="og:site_name" content={SITE} />
       <meta property="og:title" content={fullTitle} />
