@@ -1,5 +1,5 @@
 {
-  "buildCommand": "npm run build && node scripts/prerender-fall-cleanup.cjs && node scripts/prerender-make-ready.cjs && node scripts/prerender-room-cleanup.cjs && node scripts/prerender-painting.cjs",
+  "buildCommand": "npm run build && node scripts/prerender-fall-cleanup.cjs && node scripts/prerender-make-ready.cjs && node scripts/prerender-room-cleanup.cjs && node scripts/prerender-painting.cjs && node scripts/inline-critical-css.cjs",
   "functions": {
     "api/crm-quote.js": { "maxDuration": 150 }
   },
@@ -202,10 +202,6 @@
     {
       "source": "/services/exterior-painting/",
       "destination": "/_prerendered/exterior-painting.html"
-    },
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
     }
   ]
 }

@@ -2,4 +2,63 @@ User-agent: *
 Allow: /
 Disallow: /crm
 
+# AI crawlers and search assistants are welcome. They may crawl the full
+# public site; see /llms.txt for a machine-readable summary and
+# /llms-full.txt for the complete page list.
+User-agent: GPTBot
+Allow: /
+Disallow: /crm
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /crm
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /crm
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /crm
+
+User-agent: Claude-Web
+Allow: /
+Disallow: /crm
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /crm
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /crm
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /crm
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /crm
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /crm
+
+User-agent: CCBot
+Allow: /
+Disallow: /crm
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /crm
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /crm
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /crm
+
 Sitemap: https://www.maintainitbandits.com/sitemap.xml

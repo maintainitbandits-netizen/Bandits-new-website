@@ -24,7 +24,7 @@ const Home = () => {
   return (
     <div>
       <SEO
-        title="Lawn Care & Home Services Austin TX | Maintain It Bandits LLC"
+        title="Lawn Care & Home Services Austin TX | Maintain It Bandits"
         description="Interior and exterior painting, lawn care, landscaping, cleaning and make-ready services in greater Austin. Free estimates. Licensed and insured."
         keywords="interior painting Austin TX, exterior painting Austin, lawn care Austin TX, landscaping Austin, make ready services Austin TX, tenant turnover Austin"
         path="/"

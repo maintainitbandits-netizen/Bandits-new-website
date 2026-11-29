@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { X, MessageSquare, ArrowRight, Phone } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import { COMPANY } from '../mock';
@@ -8,6 +8,9 @@ const KEY = 'mib_exit_intent_dismissed';
 const ExitIntent = () => {
   const [open, setOpen] = useState(false);
   const { pathname } = useLocation();
+  const dialogRef = useRef(null);
+  const closeBtnRef = useRef(null);
+  const prevFocusRef = useRef(null);
 
   useEffect(() => {
     if (pathname === '/contact' || sessionStorage.getItem(KEY)) return;
@@ -39,12 +42,43 @@ const ExitIntent = () => {
     setOpen(false);
   };
 
+  // Dialog semantics: move focus into the modal when it opens, Escape to
+  // close, Tab trapped inside it, and focus back to where the visitor was
+  // when it closes.
+  useEffect(() => {
+    if (!open) return;
+    prevFocusRef.current = document.activeElement;
+    closeBtnRef.current?.focus();
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') { close(); return; }
+      if (e.key !== 'Tab' || !dialogRef.current) return;
+      const focusable = dialogRef.current.querySelectorAll(
+        'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])'
+      );
+      if (!focusable.length) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault(); last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault(); first.focus();
+      }
+    };
+    document.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.removeEventListener('keydown', onKeyDown);
+      if (prevFocusRef.current && typeof prevFocusRef.current.focus === 'function') {
+        prevFocusRef.current.focus();
+      }
+    };
+  }, [open]);
+
   if (!open || pathname === '/contact') return null;
 
   return (
     <div className="fixed inset-0 z-[100] bg-black/70 backdrop-blur-sm grid place-items-center px-4 animate-in fade-in duration-300" onClick={close}>
-      <div className="bg-[#0f0f0f] border border-green-500/30 rounded-2xl max-w-md w-full p-8 relative shadow-2xl shadow-green-500/20" onClick={e => e.stopPropagation()}>
-        <button onClick={close} className="absolute top-3 right-3 h-8 w-8 rounded-full bg-[#161616] border border-[#2a2a2a] text-neutral-400 grid place-items-center hover:text-white">
+      <div ref={dialogRef} role="dialog" aria-modal="true" aria-label="Have a project in mind?" className="bg-[#0f0f0f] border border-green-500/30 rounded-2xl max-w-md w-full p-8 relative shadow-2xl shadow-green-500/20" onClick={e => e.stopPropagation()}>
+        <button ref={closeBtnRef} onClick={close} aria-label="Close" className="absolute top-3 right-3 h-8 w-8 rounded-full bg-[#161616] border border-[#2a2a2a] text-neutral-400 grid place-items-center hover:text-white">
           <X size={14}/>
         </button>
         <div className="h-16 w-16 rounded-full bg-green-500/15 border border-green-500/40 grid place-items-center mx-auto">

@@ -199,10 +199,6 @@
     {
       "source": "/crm/",
       "destination": "/crm.html"
-    },
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
     }
   ]
 }

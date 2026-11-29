@@ -35,14 +35,22 @@ const ServiceCityDetail = () => {
   // Use the written SEO title/description for this service, with the city
   // name swapped in; fall back to the templated versions when absent.
   const baseTitle = withCity(seo.metaTitle, cityMeta) || `${svc.title} in ${cityMeta.fullName} | ${COMPANY.name}`;
+  // Austin city pages would otherwise duplicate the service-page title:
+  // withCity() is an identity operation for Austin, so the city title
+  // equals the service metaTitle. Make it distinct ("in Austin, TX") while
+  // keeping the service and city keywords first. Non-Austin cities differ
+  // already because withCity swaps in their name.
+  const distinctTitle = city === 'austin'
+    ? baseTitle.replace(' Austin TX |', ' in Austin, TX |')
+    : baseTitle;
   // Drop "LLC" from the brand suffix only when the title would otherwise
   // run over 60 characters in search results; the service and city stay
   // first, so truncation never cuts the keywords.
   // A per-combo override wins when the title would still run over 60 even
   // after the LLC drop (see data/serviceCityTitleOverrides.js).
-  const title = SERVICE_CITY_TITLE_OVERRIDES[`${slug}/${city}`] || (baseTitle.length > 60
-    ? baseTitle.replace(' | Maintain It Bandits LLC', ' | Maintain It Bandits')
-    : baseTitle);
+  const title = SERVICE_CITY_TITLE_OVERRIDES[`${slug}/${city}`] || (distinctTitle.length > 60
+    ? distinctTitle.replace(' | Maintain It Bandits LLC', ' | Maintain It Bandits')
+    : distinctTitle);
   const description = SERVICE_CITY_DESCRIPTIONS[`${slug}/${city}`] || withCity(seo.metaDesc, cityMeta) || `Explore ${svc.title.toLowerCase()} in ${cityMeta.fullName}. Fully licensed and insured. Request an estimate and confirm availability for your property.`;
   const quoteLink = `/contact?service=${slug}&city=${city}`;
 

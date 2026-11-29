@@ -26,6 +26,24 @@ const MultiStepQuote = ({ form, setField }) => {
     return false;
   };
 
+  // What is still missing for the current step, so the disabled
+  // Continue/Send button can say why via aria-describedby.
+  const missingHint = () => {
+    if (step === 1 && !form.service) return 'Choose a service to continue.';
+    if (step === 2) {
+      if (!form.city) return 'Choose a city to continue.';
+      if (form.city === 'Other' && !form.customCity.trim()) return 'Enter your city to continue.';
+    }
+    if (step === 3 && !form.propertyType) return 'Choose a property type to continue.';
+    if (step === 4) {
+      if (!form.name.trim()) return 'Enter your name to continue.';
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) return 'Enter a valid email address to continue.';
+      if (!form.phone.trim()) return 'Enter your phone number to continue.';
+    }
+    return null;
+  };
+  const hint = missingHint();
+
   const submit = async () => {
     if (!canAdvance() || loading) return;
     setLoading(true);
@@ -59,29 +77,29 @@ const MultiStepQuote = ({ form, setField }) => {
 
   return (
     <div className="bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl p-7 md:p-9">
-      <div className="flex justify-between items-center text-xs text-neutral-400 mb-3"><span>Step {step} of {totalSteps}</span><span>{Math.round(progress)}% complete</span></div>
+      <div aria-live="polite" className="flex justify-between items-center text-xs text-neutral-400 mb-3"><span>Step {step} of {totalSteps}</span><span>{Math.round(progress)}% complete</span></div>
       <div className="h-1.5 bg-[#161616] rounded-full overflow-hidden"><div className="h-full bg-gradient-to-r from-green-500 to-green-400 transition-all duration-500" style={{ width: `${progress}%` }}/></div>
       <div className="mt-8 min-h-[260px]">
         {step === 1 && <div>
-          <h3 className="font-serif text-2xl text-white">What service do you need?</h3>
+          <h3 id="msq-service-label" className="font-serif text-2xl text-white">What service do you need?</h3>
           <p className="text-neutral-400 text-sm mt-2">Pick the option closest to what you&apos;re looking for.</p>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-5">
+          <div role="group" aria-labelledby="msq-service-label" className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-5">
             {SERVICES.map(s => <button type="button" key={s.slug} aria-pressed={form.service === s.title} onClick={() => setField('service', s.title)} className={`text-left p-4 rounded-xl border transition-colors ${form.service === s.title ? 'border-green-500/60 bg-green-500/5 text-white' : 'border-[#222] bg-[#0a0a0a] text-neutral-300 hover:border-green-500/40'}`}><div className="font-semibold">{s.title}</div></button>)}
           </div>
         </div>}
         {step === 2 && <div>
-          <h3 className="font-serif text-2xl text-white">Where is your property?</h3>
+          <h3 id="msq-city-label" className="font-serif text-2xl text-white">Where is your property?</h3>
           <p className="text-neutral-400 text-sm mt-2">{expanded ? 'Choose a city or enter another nearby location. Availability depends on the property and project.' : 'Select your city in the Austin metro area.'}</p>
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mt-5">
+          <div role="group" aria-labelledby="msq-city-label" className="grid grid-cols-2 sm:grid-cols-3 gap-3 mt-5">
             {cities.map(a => <button type="button" key={a.slug} aria-pressed={form.city === a.name} onClick={() => setField('city', a.name)} className={`p-3 rounded-xl border transition-colors text-sm ${form.city === a.name ? 'border-green-500/60 bg-green-500/5 text-white' : 'border-[#222] bg-[#0a0a0a] text-neutral-300 hover:border-green-500/40'}`}>{a.name}</button>)}
             {expanded && <button type="button" aria-pressed={form.city === 'Other'} onClick={() => setField('city', 'Other')} className={`p-3 rounded-xl border transition-colors text-sm ${form.city === 'Other' ? 'border-green-500/60 bg-green-500/5 text-white' : 'border-[#222] bg-[#0a0a0a] text-neutral-300 hover:border-green-500/40'}`}>Other nearby city</button>}
           </div>
           {expanded && form.city === 'Other' && <label className="block text-sm text-neutral-300 mt-5">Your city <span className="text-green-400">*</span><input autoComplete="address-level2" maxLength={100} value={form.customCity} onChange={e => setField('customCity', e.target.value)} className={`${inputClass} mt-2`} placeholder="Enter your city" /></label>}
         </div>}
         {step === 3 && <div>
-          <h3 className="font-serif text-2xl text-white">Property type?</h3>
+          <h3 id="msq-property-label" className="font-serif text-2xl text-white">Property type?</h3>
           <p className="text-neutral-400 text-sm mt-2">This helps us understand your project.</p>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-5">
+          <div role="group" aria-labelledby="msq-property-label" className="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-5">
             {(expanded ? RENTAL_PROPERTY_TYPES : PROPERTY_TYPES).map(t => <button type="button" key={t} aria-pressed={form.propertyType === t} onClick={() => setField('propertyType', t)} className={`p-4 rounded-xl border transition-colors ${form.propertyType === t ? 'border-green-500/60 bg-green-500/5 text-white' : 'border-[#222] bg-[#0a0a0a] text-neutral-300 hover:border-green-500/40'}`}>{t}</button>)}
           </div>
           {expanded && <div className="grid sm:grid-cols-2 gap-4 mt-7">
@@ -106,8 +124,9 @@ const MultiStepQuote = ({ form, setField }) => {
       </div>
       <div className="mt-8 flex justify-between items-center">
         <button type="button" onClick={() => setStep(s => Math.max(1, s - 1))} disabled={step === 1} className="text-neutral-400 text-sm inline-flex items-center gap-2 hover:text-white disabled:opacity-30 disabled:cursor-not-allowed"><ArrowLeft size={14}/> Back</button>
-        {step < totalSteps ? <button type="button" onClick={() => setStep(s => s + 1)} disabled={!canAdvance()} className="btn-green inline-flex items-center gap-2 px-6 py-3 rounded-full font-semibold disabled:opacity-50 disabled:cursor-not-allowed">Continue <ArrowRight size={16}/></button> : <button type="button" onClick={submit} disabled={!canAdvance() || loading} className="btn-green inline-flex items-center gap-2 px-6 py-3 rounded-full font-semibold disabled:opacity-50 disabled:cursor-not-allowed">{loading ? (<>Sending... <Loader2 size={16} className="animate-spin"/></>) : (<>Send Request <Send size={16}/></>)}</button>}
+        {step < totalSteps ? <button type="button" onClick={() => setStep(s => s + 1)} disabled={!canAdvance()} aria-describedby={hint ? 'msq-continue-hint' : undefined} className="btn-green inline-flex items-center gap-2 px-6 py-3 rounded-full font-semibold disabled:opacity-50 disabled:cursor-not-allowed">Continue <ArrowRight size={16}/></button> : <button type="button" onClick={submit} disabled={!canAdvance() || loading} aria-describedby={hint ? 'msq-continue-hint' : undefined} className="btn-green inline-flex items-center gap-2 px-6 py-3 rounded-full font-semibold disabled:opacity-50 disabled:cursor-not-allowed">{loading ? (<>Sending... <Loader2 size={16} className="animate-spin"/></>) : (<>Send Request <Send size={16}/></>)}</button>}
       </div>
+      {hint && <p id="msq-continue-hint" className="text-sm text-neutral-400 mt-3">{hint}</p>}
     </div>
   );
 };

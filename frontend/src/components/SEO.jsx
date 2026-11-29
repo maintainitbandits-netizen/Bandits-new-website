@@ -6,7 +6,10 @@ const SITE = 'Maintain It Bandits LLC';
 const DEFAULT_OG_IMAGE = `${ORIGIN}/gallery/lush-lawn-after.webp`;
 
 const SEO = ({ title, description, keywords, path = '/', image, imageAlt, type = 'website', schema, robots = 'index, follow' }) => {
-  const fullTitle = title ? `${title}` : `${SITE} | Lawn Care & Home Services Austin TX`;
+  // Fallback when a page passes no title: same default as the homepage,
+  // without "LLC" so it stays at 58 characters (under the 60-char limit).
+  // SITE itself keeps "LLC" — it is also the og:site_name brand name.
+  const fullTitle = title ? `${title}` : 'Maintain It Bandits | Lawn Care & Home Services Austin TX';
   const desc = description || 'Home and property services in greater Austin. Fully licensed and insured.';
   const url = `${ORIGIN}${path}`;
   const ogImage = image ? new URL(image, ORIGIN).href : DEFAULT_OG_IMAGE;

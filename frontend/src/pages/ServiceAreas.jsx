@@ -10,7 +10,7 @@ import CTASection from '../components/CTASection';
 const ServiceAreas = () => (
   <div>
     <SEO
-      title="Service Areas | Lawn Care Austin TX | Maintain It Bandits LLC"
+      title="Service Areas | Lawn Care Austin TX | Maintain It Bandits"
       description="Discuss interior and exterior painting, lawn care and home services in Austin and nearby communities. Contact us to confirm availability for your property."
       keywords="lawn care service areas Austin TX, Round Rock lawn care, Cedar Park landscaping, Georgetown lawn service, Austin metro lawn care"
       path="/service-areas"

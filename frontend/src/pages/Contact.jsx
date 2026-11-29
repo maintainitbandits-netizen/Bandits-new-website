@@ -90,10 +90,10 @@ const Contact = () => {
           <div className="lg:col-span-2">
             {/* Tab switcher */}
             <div className="bg-[#0a0a0a] border border-[#1c1c1c] rounded-full p-1 inline-flex gap-1 mb-6">
-              <button onClick={() => setMode('quick')} className={`px-5 py-2 rounded-full text-sm font-medium inline-flex items-center gap-2 transition-colors ${mode === 'quick' ? 'btn-green' : 'text-neutral-400 hover:text-white'}`}>
+              <button onClick={() => setMode('quick')} aria-pressed={mode === 'quick'} className={`px-5 py-2 rounded-full text-sm font-medium inline-flex items-center gap-2 transition-colors ${mode === 'quick' ? 'btn-green' : 'text-neutral-400 hover:text-white'}`}>
                 <Zap size={14}/> Step-by-Step Request
               </button>
-              <button onClick={() => setMode('detailed')} className={`px-5 py-2 rounded-full text-sm font-medium inline-flex items-center gap-2 transition-colors ${mode === 'detailed' ? 'btn-green' : 'text-neutral-400 hover:text-white'}`}>
+              <button onClick={() => setMode('detailed')} aria-pressed={mode === 'detailed'} className={`px-5 py-2 rounded-full text-sm font-medium inline-flex items-center gap-2 transition-colors ${mode === 'detailed' ? 'btn-green' : 'text-neutral-400 hover:text-white'}`}>
                 <FileText size={14}/> Detailed Message
               </button>
             </div>
@@ -102,22 +102,22 @@ const Contact = () => {
             <form onSubmit={handleSubmit} className="bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl p-8 space-y-5">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                 <div>
-                  <label className="block text-sm text-neutral-300 mb-2">Full Name *</label>
-                  <input name="name" required value={form.name} onChange={handleChange} className="w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60" placeholder="John Doe"/>
+                  <label className="block text-sm text-neutral-300 mb-2" htmlFor="contact-name">Full Name *</label>
+                  <input id="contact-name" name="name" required autoComplete="name" value={form.name} onChange={handleChange} className="w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60" placeholder="John Doe"/>
                 </div>
                 <div>
-                  <label className="block text-sm text-neutral-300 mb-2">Email *</label>
-                  <input type="email" name="email" required value={form.email} onChange={handleChange} className="w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60" placeholder="you@email.com"/>
+                  <label className="block text-sm text-neutral-300 mb-2" htmlFor="contact-email">Email *</label>
+                  <input id="contact-email" type="email" name="email" required autoComplete="email" value={form.email} onChange={handleChange} className="w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60" placeholder="you@email.com"/>
                 </div>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                 <div>
-                  <label className="block text-sm text-neutral-300 mb-2">Phone</label>
-                  <input name="phone" value={form.phone} onChange={handleChange} className="w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60" placeholder="(512) 555-1234"/>
+                  <label className="block text-sm text-neutral-300 mb-2" htmlFor="contact-phone">Phone</label>
+                  <input id="contact-phone" type="tel" name="phone" autoComplete="tel" value={form.phone} onChange={handleChange} className="w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60" placeholder="(512) 555-1234"/>
                 </div>
                 <div>
-                  <label className="block text-sm text-neutral-300 mb-2">Service Needed *</label>
-                  <select name="service" required value={form.service} onChange={handleChange} className="w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60">
+                  <label className="block text-sm text-neutral-300 mb-2" htmlFor="contact-service">Service Needed *</label>
+                  <select id="contact-service" name="service" required value={form.service} onChange={handleChange} className="w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60">
                     <option value="">Select a service</option>
                     {SERVICES.map(s => <option key={s.slug} value={s.title}>{s.title}</option>)}
                     <option value="Other">Other</option>
@@ -145,8 +145,8 @@ const Contact = () => {
               <button type="submit" disabled={loading} className="btn-green inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-semibold disabled:opacity-70 disabled:cursor-not-allowed">
                 {loading ? (<>Sending... <Loader2 size={16} className="animate-spin"/></>) : (<>Send Request <Send size={16}/></>)}
               </button>
-              {submitted && <p className="text-green-400 text-sm flex items-center gap-2"><Check size={16}/> Your request was received. We&apos;ll be in touch within 24 hours!</p>}
-              {error && <p className="text-red-400 text-sm">{error}</p>}
+              {submitted && <p role="status" className="text-green-400 text-sm flex items-center gap-2"><Check size={16}/> Your request was received. We&apos;ll be in touch within 24 hours!</p>}
+              {error && <p role="alert" className="text-red-400 text-sm">{error}</p>}
             </form>
             )}
           </div>

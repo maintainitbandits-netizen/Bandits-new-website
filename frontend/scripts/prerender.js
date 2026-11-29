@@ -294,6 +294,22 @@ async function main() {
         console.log(`[prerender] ${done}/${routes.length} routes done in ${((Date.now() - started) / 1000).toFixed(0)}s`);
       }
     }
+    // --- 404 page ---------------------------------------------------------
+    // Render the NotFound page (path `*` in App.js) for a bogus route and
+    // write it as build/404.html. Vercel serves 404.html with a 404 status
+    // for unmatched paths, and the Edge Middleware fetches it for the 404
+    // response body. A failure here only warns — the middleware falls back
+    // to its inline 404 page, and the build is not failed.
+    try {
+      const r404 = await renderRoute('/__404__', port, loader);
+      const from = path.join(buildDir, '__404__', 'index.html');
+      const to = path.join(buildDir, '404.html');
+      fs.renameSync(from, to);
+      fs.rmdirSync(path.join(buildDir, '__404__'));
+      console.log(`[prerender] 404 page emitted (${r404.chars} chars)`);
+    } catch (err) {
+      console.log(`[prerender] WARNING: 404 page NOT emitted (${err.message})`);
+    }
   } finally {
     server.close();
   }

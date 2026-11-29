@@ -5,10 +5,12 @@ import SEO from '../components/SEO';
 import { COMPANY } from '../mock';
 
 const NotFound = () => {
-  // The SPA returns HTTP 200 for unknown routes, so this page is a soft 404:
-  // canonical points at the homepage and robots is noindex, follow, both
-  // managed by the SEO component (react-helmet-async) so the rendered page
-  // carries exactly one robots tag.
+  // Unknown routes are served with a real HTTP 404: the Edge Middleware
+  // (middleware.js) returns this prerendered page (build/404.html) for any
+  // path not in the sitemap, and Vercel serves 404.html with a 404 status
+  // if the middleware is ever bypassed. Canonical points at the homepage
+  // and robots is noindex, follow, both managed by the SEO component
+  // (react-helmet-async) so the rendered page carries exactly one robots tag.
   return (
     <div className="min-h-[70vh] flex items-center">
       <SEO

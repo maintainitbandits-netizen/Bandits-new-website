@@ -39,9 +39,12 @@ const ZipChecker = () => {
       </div>
 
       <form onSubmit={check} className="flex flex-col sm:flex-row gap-3">
+        <label htmlFor="zip-code" className="sr-only">ZIP code</label>
         <input
+          id="zip-code"
           type="text"
           inputMode="numeric"
+          autoComplete="postal-code"
           pattern="\d{5}"
           maxLength={5}
           value={zip}
@@ -55,7 +58,7 @@ const ZipChecker = () => {
       </form>
 
       {result && (
-        <div className={`mt-5 p-5 rounded-xl border ${result.ok ? 'bg-green-500/5 border-green-500/30' : 'bg-orange-500/5 border-orange-500/30'}`}>
+        <div role="status" className={`mt-5 p-5 rounded-xl border ${result.ok ? 'bg-green-500/5 border-green-500/30' : 'bg-orange-500/5 border-orange-500/30'}`}>
           {result.ok ? (
             <div className="flex items-start gap-3">
               <CheckCircle2 className="text-green-400 mt-0.5 flex-shrink-0" size={22}/>

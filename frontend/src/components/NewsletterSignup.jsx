@@ -46,11 +46,12 @@ const NewsletterSignup = () => {
         </div>
       </div>
       {done ? (
-        <div className="mt-5 flex items-center gap-2 text-green-400 text-sm"><Check size={16}/> Thanks! You&apos;re on the list.</div>
+        <div role="status" className="mt-5 flex items-center gap-2 text-green-400 text-sm"><Check size={16}/> Thanks! You&apos;re on the list.</div>
       ) : (
         <form onSubmit={submit} className="mt-5 flex gap-2">
-          <input type="email" required value={email} onChange={e => setEmail(e.target.value)} placeholder="you@email.com" className="flex-1 bg-[#0a0a0a] border border-[#222] rounded-full px-4 py-2.5 text-sm text-white focus:outline-none focus:border-green-500/60"/>
-          <button disabled={loading} type="submit" className="btn-green inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full font-semibold text-sm disabled:opacity-70">
+          <label htmlFor="newsletter-email" className="sr-only">Email address</label>
+          <input id="newsletter-email" type="email" required autoComplete="email" value={email} onChange={e => setEmail(e.target.value)} placeholder="you@email.com" className="flex-1 bg-[#0a0a0a] border border-[#222] rounded-full px-4 py-2.5 text-sm text-white focus:outline-none focus:border-green-500/60"/>
+          <button disabled={loading} type="submit" aria-label="Subscribe to newsletter" className="btn-green inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full font-semibold text-sm disabled:opacity-70">
             {loading ? <Loader2 size={14} className="animate-spin"/> : <Send size={14}/>}
           </button>
         </form>
