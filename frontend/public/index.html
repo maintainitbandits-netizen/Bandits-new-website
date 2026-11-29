@@ -6,6 +6,9 @@
         <meta name="theme-color" content="#16a34a" />
         <link rel="icon" type="image/png" href="/logo.png" />
         <link rel="apple-touch-icon" href="/logo.png" />
+        <!-- PERF (seo-repair): preload the homepage hero (LCP element) so the browser
+             discovers it at HTML parse time instead of after the JS bundle mounts React. -->
+        <link rel="preload" as="image" href="/gallery/house-exterior-fresh-mulch-beds.jpg" fetchpriority="high" />
 
         <meta data-rh="true" name="description" content="Interior and exterior painting, lawn care, landscaping, cleaning and make-ready services in greater Austin. Free estimates. Licensed and insured." />
         <meta data-rh="true" name="robots" content="index, follow" />
@@ -32,7 +35,10 @@
 
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap" rel="stylesheet" />
+        <!-- NOTE (seo-repair): the Inter:wght@600-only stylesheet link was removed here.
+             It was redundant — the built CSS starts with an @import for
+             Inter 300–700 + Playfair Display, a strict superset — and it was a
+             render-blocking request. Fonts still load via that @import. -->
 
         <title>Lawn Care, Painting & Make Ready Austin TX | Maintain It Bandits</title>
 
