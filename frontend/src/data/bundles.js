@@ -12,7 +12,7 @@ export const BUNDLES = [
     customQuote: true,
     quoteService: 'lawn-mowing',
     duration: 'Timing discussed per project',
-    image: '/gallery/atlanta-lawn-striped.jpg',
+    image: '/gallery/atlanta-lawn-striped.webp',
     includes: [
       'Mowing, edging and trimming',
       'Service frequency and timing',
@@ -31,7 +31,7 @@ export const BUNDLES = [
     customQuote: true,
     quoteService: 'landscaping',
     duration: 'Timing discussed per project',
-    image: '/gallery/flower-bed-planting.jpg',
+    image: '/gallery/flower-bed-planting.webp',
     imageAlt: 'A planted flower bed with dark mulch and a stone border',
     includes: [
       'Landscape ideas and bed work',
@@ -51,7 +51,7 @@ export const BUNDLES = [
     customQuote: true,
     quoteService: 'sod-installation',
     duration: 'Timing discussed per project',
-    image: '/gallery/sod-install-after.jpg',
+    image: '/gallery/sod-install-after.webp',
     imageAlt: 'Front yard after sod installation',
     includes: [
       'Existing turf and weed removal',
@@ -72,7 +72,7 @@ export const BUNDLES = [
     customQuote: true,
     quoteService: 'cleaning',
     duration: 'Timing discussed per project',
-    image: '/gallery/service-cleaning.jpg',
+    image: '/gallery/service-cleaning.webp',
     includes: [
       'Move-out or move-in cleaning to discuss',
       'Lawn care and yard cleanup',
@@ -90,7 +90,7 @@ export const BUNDLES = [
     customQuote: true,
     quoteService: 'property-maintenance',
     duration: 'Timing discussed per project',
-    image: '/gallery/fresh-mow-stripes-after.jpg',
+    image: '/gallery/fresh-mow-stripes-after.webp',
     includes: [
       'Spring cleanup and debris removal',
       'Bed edging and mulch',
@@ -109,7 +109,7 @@ export const BUNDLES = [
     customQuote: true,
     quoteService: 'make-ready-services',
     duration: 'Timing discussed per project',
-    image: '/gallery/miami-house-cleaning-1.jpg',
+    image: '/gallery/miami-house-cleaning-1.webp',
     includes: [
       'Move-out and appliance cleaning',
       'Paint touch-ups and minor repairs to discuss',

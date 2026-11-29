@@ -3,7 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import { SITE_ORIGIN as ORIGIN } from '../config/site';
 
 const SITE = 'Maintain It Bandits LLC';
-const DEFAULT_OG_IMAGE = `${ORIGIN}/gallery/lush-lawn-after.jpg`;
+const DEFAULT_OG_IMAGE = `${ORIGIN}/gallery/lush-lawn-after.webp`;
 
 const SEO = ({ title, description, keywords, path = '/', image, imageAlt, type = 'website', schema, robots = 'index, follow' }) => {
   const fullTitle = title ? `${title}` : `${SITE} | Lawn Care & Home Services Austin TX`;
