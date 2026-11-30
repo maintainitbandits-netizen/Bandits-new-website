@@ -75,6 +75,7 @@ const ROUTES = new Set([
   "/service-areas/taylor",
   "/service-areas/west-lake-hills",
   "/services",
+  "/services/blinds-installation",
   "/services/cleaning",
   "/services/cleaning/austin",
   "/services/cleaning/bee-cave",
@@ -314,6 +315,7 @@ const ROUTES = new Set([
 // Vanity-URL redirect sources from vercel.json (must pass through so the
 // redirects still fire — middleware runs before redirects).
 const REDIRECT_SOURCE_RE = /^\/(austin|round-rock|cedar-park|georgetown|leander|pflugerville|taylor|hutto)-(lawn-care|landscaping|sod-installation|weed-control|pressure-washing|gutter-cleaning|junk-removal|mulching|yard-cleanup|shrub-trimming|flower-bed-planting|yard-work|house-cleaning|make-ready-services|make-ready|make-ready-cleaning|tenant-turnover-services|turnover-services|turnover-cleaning)$/;
+const BLINDS_RE = /^\/blinds-installation-austin-tx$/;
 const GUTTER_RE = /^\/services\/gutter-cleaning(\/.*)?$/;
 
 function normalize(pathname) {
@@ -327,7 +329,7 @@ function isPassThrough(pathname) {
   if (path === '/api' || path.startsWith('/api/')) return true; // serverless functions
   if (path.startsWith('/_/backend/')) return true; // python backend (root config)
   if (ROUTES.has(path)) return true; // known page route
-  if (REDIRECT_SOURCE_RE.test(path) || GUTTER_RE.test(path)) return true; // redirect sources
+  if (REDIRECT_SOURCE_RE.test(path) || BLINDS_RE.test(path) || GUTTER_RE.test(path)) return true; // redirect sources
   return false;
 }
 

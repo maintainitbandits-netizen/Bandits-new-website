@@ -105,6 +105,11 @@
       "source": "/:city(pflugerville|round-rock|cedar-park|georgetown|leander|austin|taylor|hutto)-turnover-cleaning",
       "destination": "/services/tenant-turnover-services/:city",
       "permanent": true
+    },
+    {
+      "source": "/blinds-installation-austin-tx",
+      "destination": "/services/blinds-installation",
+      "permanent": true
     }
   ],
   "headers": [

@@ -10,7 +10,9 @@ export const RENTAL_PROPERTY_TYPES = [...PROPERTY_TYPES, 'Apartment / Multi-Unit
 
 export const isRentalService = title => SERVICES.some(s => RENTAL_SLUGS.includes(s.slug) && s.title === title);
 export const isPaintingService = title => SERVICES.some(s => PAINTING_SLUGS.includes(s.slug) && s.title === title);
+export const isBlindsService = title => SERVICES.some(s => s.slug === 'blinds-installation' && s.title === title);
 export const usesExpandedQuoteDetails = title => isRentalService(title) || isPaintingService(title);
+export const BLINDS_PROJECT_SIZES = ['Single home', 'Multiple homes', 'Apartment complex', 'Commercial project', 'Other'];
 
 export function initialQuote(search = '') {
   const params = new URLSearchParams(search);
@@ -20,7 +22,7 @@ export function initialQuote(search = '') {
   const city = cities.find(c => c.slug === params.get('city'));
   return {
     service: service?.title || '', city: city?.name || '', customCity: '', propertyType: '',
-    propertyAddress: '', customerRole: '', units: '', desiredDate: '', name: '', email: '', phone: '', message: '',
+    propertyAddress: '', customerRole: '', units: '', desiredDate: '', projectSize: '', name: '', email: '', phone: '', message: '',
   };
 }
 
@@ -33,6 +35,8 @@ export function updateQuoteField(previous, key, value) {
     if (!PROPERTY_TYPES.includes(previous.propertyType)) next.propertyType = '';
     next.customCity = '';
   }
+  // The blinds project-size choice only applies to Blinds Installation.
+  if (key === 'service' && !isBlindsService(value)) next.projectSize = '';
   return next;
 }
 
@@ -57,6 +61,9 @@ export function quotePayload(form, source) {
   if (rental) {
     payload.customerRole = form.customerRole;
     payload.units = form.units;
+  }
+  if (isBlindsService(form.service) && form.projectSize) {
+    payload.projectSize = form.projectSize;
   }
   return payload;
 }

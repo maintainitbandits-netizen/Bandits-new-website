@@ -139,7 +139,13 @@ const Home = () => {
             {SERVICES.map((s) => (
               <Link to={`/services/${s.slug}`} key={s.slug} className="svc-card group bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden flex flex-col">
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#111]">
-                  <img src={s.image} srcSet={srcSetFor(s.image)} sizes={SIZES_CARD} alt={s.imageAlt || s.title} width={s.imageWidth} height={s.imageHeight} loading="lazy" decoding="async" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                  {s.image ? (
+                    <img src={s.image} srcSet={srcSetFor(s.image)} sizes={SIZES_CARD} alt={s.imageAlt || s.title} width={s.imageWidth} height={s.imageHeight} loading="lazy" decoding="async" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                  ) : (
+                    <div className="w-full h-full grid place-items-center p-6">
+                      <span className="font-serif text-2xl text-white text-center">{s.title}</span>
+                    </div>
+                  )}
                   <ServiceImageDisclosure label={s.imageLabel} />
                 </div>
                 <div className="p-6 flex-1 flex flex-col">

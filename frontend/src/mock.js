@@ -458,6 +458,41 @@ export const SERVICES = [
       'Quotes based on your project',
     ],
   },
+  {
+    slug: 'blinds-installation',
+    title: 'Blinds Installation',
+    short: 'Professional blinds installation in Austin TX — horizontal blinds, window shades, and vertical blinds installed for homes, apartments, and new construction.',
+    // Real installed-work photo, seller-approved: white silhouette blinds
+    // installed on sliding glass doors, from a Marketplace listing by
+    // Khalil Issa (Chicago, IL). Seller gave Mike permission to use it
+    // Nov 30, 2026; metadata stripped before use (see
+    // workspace/website/real-photos/blinds-manifest.md).
+    image: '/gallery/blinds-installation-khalil-issa.webp',
+    imageAlt: 'White silhouette blinds installed on sliding glass doors in a dining room',
+    imageWidth: 403,
+    imageHeight: 403,
+    description: 'Maintain It Bandits LLC now offers professional blinds installation in Austin and Central Texas. This is an installation-only service: we install blinds and window shades you have already purchased, or that your builder or supplier provides. We work with homeowners, landlords, rental owners, realtors, investors, apartment communities, home builders, general contractors, and property managers. Share the window sizes or measurements, the number of windows, and your location, and we will discuss the work and a quote.',
+    included: [
+      'Horizontal blinds installation',
+      'Window shade installation',
+      'Vertical blinds installation',
+      'Blind replacement',
+      'Removal of existing blinds',
+      'Window measuring',
+      'New construction installation',
+      'Apartment and multifamily installation',
+      'Property management installation',
+      'Builder and contractor installation services',
+    ],
+    benefits: [
+      'Professional, careful installation',
+      'One crew for single homes or multi-unit projects',
+      'Measurements checked before install',
+      'Existing blinds removed and the area left tidy',
+      'Response within 24 hours',
+    ],
+    related: ['interior-painting', 'make-ready-services', 'tenant-turnover-services'],
+  },
 ];
 
 export const SERVICE_AREAS = [

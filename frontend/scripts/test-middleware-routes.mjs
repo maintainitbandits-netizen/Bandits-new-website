@@ -94,6 +94,11 @@ const cases = [
   ['/hutto-tenant-turnover-services', false, 'vanity redirect source 4'],
   ['/services/gutter-cleaning', false, 'gutter redirect source'],
   ['/services/gutter-cleaning/austin', false, 'gutter city redirect source'],
+  // --- blinds service page (19th service, no city pages) ---
+  ['/services/blinds-installation', false, 'blinds service page'],
+  ['/blinds-installation-austin-tx', false, 'blinds vanity redirect source'],
+  ['/blinds-installation-austin-tx/', false, 'blinds vanity redirect source (trailing slash)'],
+  ['/services/blinds-installation/austin', true, 'blinds city page does not exist'],
   // --- assets (must pass) ---
   ['/logo-168.webp', false, 'logo webp'],
   ['/logo.png', false, 'logo png'],

@@ -531,4 +531,37 @@ export const SERVICE_SEO = {
       { q: 'What areas do you cover?', a: 'We consider requests across Austin and nearby communities, generally within about 50 miles. Contact us to confirm your property.' },
     ],
   },
+  'blinds-installation': {
+    metaTitle: 'Blinds Installation Austin TX | Residential & Commercial',
+    metaDesc: 'Professional blinds installation in Austin and Central Texas. Residential, apartment, builder, multifamily, and property management installation.',
+    keywords: 'blinds installation Austin TX, blind installation Austin, window blinds installation Austin, new construction blind installation Austin, multifamily blinds installation, commercial blinds installation Austin',
+    longContent: [
+      {
+        heading: 'What Blinds Installation Covers',
+        body: 'Maintain It Bandits LLC now offers professional blinds installation in Austin and Central Texas. This is an installation-only service: we install blinds and window shades you have already purchased, or that your builder or supplier provides. We install horizontal blinds, window shades, and vertical blinds, replace existing blinds, remove old blinds, and measure windows before install. We also install blinds for new construction, apartments and multifamily properties, and property management portfolios.',
+      },
+      {
+        heading: 'Blinds Installation for Homeowners, Landlords, and Realtors',
+        body: 'Already bought blinds and need them installed? We install blinds for homeowners, landlords, rental owners, realtors, and investors across the Austin area — a single window, a whole house, or a rental being readied for its next tenant. Tell us how many windows you have, the type of blinds, and your location, and we will discuss the work and a quote.',
+      },
+      {
+        heading: 'Builder & Multifamily Blinds Installation',
+        body: 'We install blinds for developers, apartment management, multifamily construction, home builders, general contractors, property managers, and investors — from one building to a whole community. For a multi-unit installation quote, request one through the contact form (choose Blinds Installation, then tell us the number of units, the window count per unit, and your target dates) or call (512) 518-1558.',
+      },
+      {
+        heading: 'What to Share for a Quote',
+        body: 'To quote a blinds installation, share the number of windows, the window measurements (or ask us to measure), the type of blinds — horizontal blinds, window shades, or vertical blinds — the property location, and your target date. For multi-unit projects, include the number of units and whether the blinds are already on site.',
+      },
+      {
+        heading: 'Blinds Installation Across Greater Austin',
+        body: 'We install blinds throughout the Austin metro area, including Austin, Round Rock, Georgetown, Pflugerville, Hutto, Leander, Cedar Park, Taylor, Jarrell, Liberty Hill, Manor, Buda, Kyle, and San Marcos, generally within about 50 miles of Austin. Contact us to confirm availability for your property.',
+      },
+    ],
+    faqs: [
+      { q: 'Do you sell the blinds, or only install them?', a: 'We are an installation-only service: we install blinds and window shades you have already purchased, or that your builder or supplier provides. We do not sell blinds.' },
+      { q: 'What types of blinds do you install?', a: 'Horizontal blinds, window shades, and vertical blinds — including replacement of existing blinds and removal of old ones.' },
+      { q: 'Do you install blinds in apartments or new construction?', a: 'Yes — we install blinds for single homes, apartments and multifamily properties, and new construction projects, including multi-unit work for builders, developers, and property managers.' },
+      { q: 'What do you need from me to quote a blinds installation?', a: 'The number of windows, the window measurements (or we can measure), the type of blinds, the property location, and your target date. For multi-unit projects, share the number of units too.' },
+    ],
+  },
 };

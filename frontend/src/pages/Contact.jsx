@@ -7,7 +7,7 @@ import { useToast } from '../hooks/use-toast';
 import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
 import MultiStepQuote from '../components/MultiStepQuote';
-import { FORMSPREE_ENDPOINT, RENTAL_CITIES, RENTAL_PROPERTY_TYPES, initialQuote, isRentalService, isPaintingService, quotePayload, updateQuoteField } from '../data/quote';
+import { FORMSPREE_ENDPOINT, RENTAL_CITIES, RENTAL_PROPERTY_TYPES, BLINDS_PROJECT_SIZES, initialQuote, isBlindsService, isRentalService, isPaintingService, quotePayload, updateQuoteField } from '../data/quote';
 
 const Contact = () => {
   const { toast } = useToast();
@@ -20,6 +20,7 @@ const Contact = () => {
   const [error, setError] = useState('');
   const rental = isRentalService(form.service);
   const painting = isPaintingService(form.service);
+  const blinds = isBlindsService(form.service);
   const expanded = rental || painting;
 
   // A new service/city link should preselect that request even when Contact is
@@ -124,6 +125,15 @@ const Contact = () => {
                   </select>
                 </div>
               </div>
+              {blinds && (
+                <div>
+                  <label className="block text-sm text-neutral-300 mb-2" htmlFor="contact-project-size">Project size</label>
+                  <select id="contact-project-size" name="projectSize" value={form.projectSize} onChange={handleChange} className="w-full bg-[#0a0a0a] border border-[#222] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-green-500/60">
+                    <option value="">Select one</option>
+                    {BLINDS_PROJECT_SIZES.map(size => <option key={size}>{size}</option>)}
+                  </select>
+                </div>
+              )}
               {expanded && <div className="space-y-4 border-t border-[#222] pt-5">
                 <p className="text-neutral-400 text-sm">{rental ? 'Rental details are optional.' : 'Painting project details are optional.'} Availability depends on your property and the work requested.</p>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-5">

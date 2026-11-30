@@ -76,7 +76,13 @@ const ServiceAreaDetail = () => {
             {SERVICES.map(s => (
               <Link key={s.slug} to={`/services/${s.slug}/${slug}`} className="svc-card bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group">
                 <div className="relative aspect-[4/3] overflow-hidden">
-                  <img src={s.image} srcSet={srcSetFor(s.image)} sizes={SIZES_CARD} alt={s.imageAlt || `${s.title} in ${meta.name} TX`} width={s.imageWidth} height={s.imageHeight} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+                  {s.image ? (
+                    <img src={s.image} srcSet={srcSetFor(s.image)} sizes={SIZES_CARD} alt={s.imageAlt || `${s.title} in ${meta.name} TX`} width={s.imageWidth} height={s.imageHeight} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+                  ) : (
+                    <div className="w-full h-full bg-[#111] grid place-items-center p-6">
+                      <span className="font-serif text-2xl text-white text-center">{s.title} in {meta.name}</span>
+                    </div>
+                  )}
                   <ServiceImageDisclosure label={s.imageLabel} />
                 </div>
                 <div className="p-6">

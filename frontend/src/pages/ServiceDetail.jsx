@@ -27,6 +27,9 @@ const ServiceDetail = () => {
   const austinMeta = SERVICE_AREAS_DETAIL['austin'];
   const isRental = slug === 'make-ready-services' || slug === 'tenant-turnover-services';
   const isPainting = slug === 'interior-painting' || slug === 'exterior-painting';
+  // Blinds is a new service line: the H1 names the service directly instead
+  // of the template's "{title} in Austin, TX" form.
+  const isBlinds = slug === 'blinds-installation';
   const paintingProjects = slug === 'interior-painting' ? interiorPaintingProjects : slug === 'exterior-painting' ? exteriorPaintingProjects : null;
   const paintingType = slug === 'interior-painting' ? 'interior' : 'exterior';
   // Every service CTA preselects that service on the contact form
@@ -122,17 +125,36 @@ const ServiceDetail = () => {
         <div className="max-w-6xl mx-auto px-5 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div>
             <Link to="/services" className="text-green-400 text-sm hover:underline">← All Services</Link>
-            <h1 className="font-serif text-4xl md:text-6xl text-white mt-4 leading-tight">{svc.title} <span className="text-green-400 italic block text-3xl md:text-4xl mt-2">in Austin, TX</span></h1>
+            {isBlinds ? (
+              <h1 className="font-serif text-4xl md:text-6xl text-white mt-4 leading-tight">Professional Blinds Installation <span className="text-green-400 italic block text-3xl md:text-4xl mt-2">in Austin &amp; Central Texas</span></h1>
+            ) : (
+              <h1 className="font-serif text-4xl md:text-6xl text-white mt-4 leading-tight">{svc.title} <span className="text-green-400 italic block text-3xl md:text-4xl mt-2">in Austin, TX</span></h1>
+            )}
             <p className="text-neutral-400 mt-5 leading-relaxed text-lg">{svc.short}</p>
             <div className="flex flex-col sm:flex-row gap-4 mt-8">
               <Link to={quoteLink} className="btn-green inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold">{isRental ? 'Request a Make Ready Quote' : 'Get Free Estimate'} <ArrowRight size={18}/></Link>
               <a href={`tel:${COMPANY.phoneRaw}`} className="btn-dark inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold"><Phone size={18} className="text-green-400"/> {COMPANY.phone}</a>
             </div>
           </div>
-          <div className="relative">
-            <img src={svc.image} srcSet={srcSetFor(svc.image)} sizes={SIZES_HERO} alt={svc.imageAlt || `${svc.title} in Austin TX`} width={svc.imageWidth} height={svc.imageHeight} className={`w-full rounded-2xl border border-[#1a1a1a] ${slug === 'exterior-painting' ? 'h-auto' : 'aspect-[4/3] object-cover'}`} />
-            <ServiceImageDisclosure label={svc.imageLabel} />
-          </div>
+          {svc.image ? (
+            <div className="relative">
+              <img src={svc.image} srcSet={srcSetFor(svc.image)} sizes={SIZES_HERO} alt={svc.imageAlt || `${svc.title} in Austin TX`} width={svc.imageWidth} height={svc.imageHeight} className={`w-full rounded-2xl border border-[#1a1a1a] ${slug === 'exterior-painting' ? 'h-auto' : 'aspect-[4/3] object-cover'}`} />
+              <ServiceImageDisclosure label={svc.imageLabel} />
+            </div>
+          ) : (
+            <div className="rounded-2xl border border-[#1a1a1a] bg-[#0f0f0f] p-8">
+              <span className="chip inline-flex px-4 py-1.5 rounded-full text-xs tracking-widest font-medium uppercase">Installation-only service</span>
+              <h2 className="font-serif text-2xl md:text-3xl text-white mt-5">What we install</h2>
+              <ul className="mt-5 space-y-3">
+                {svc.included.slice(0, 5).map(item => (
+                  <li key={item} className="flex items-start gap-3 text-neutral-300">
+                    <Check size={18} className="text-green-400 mt-0.5 shrink-0" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </div>
       </section>
 
@@ -311,7 +333,13 @@ const ServiceDetail = () => {
             {relatedServices.map(s => (
               <Link to={`/services/${s.slug}`} key={s.slug} className="svc-card bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group">
                 <div className="relative aspect-[4/3] overflow-hidden">
-                  <img src={s.image} srcSet={srcSetFor(s.image)} sizes={SIZES_CARD} alt={s.imageAlt || s.title} width={s.imageWidth} height={s.imageHeight} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                  {s.image ? (
+                    <img src={s.image} srcSet={srcSetFor(s.image)} sizes={SIZES_CARD} alt={s.imageAlt || s.title} width={s.imageWidth} height={s.imageHeight} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                  ) : (
+                    <div className="w-full h-full bg-[#111] grid place-items-center p-6">
+                      <span className="font-serif text-2xl text-white text-center">{s.title}</span>
+                    </div>
+                  )}
                   <ServiceImageDisclosure label={s.imageLabel} />
                 </div>
                 <div className="p-6">
