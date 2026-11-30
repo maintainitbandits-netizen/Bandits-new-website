@@ -7,6 +7,7 @@ import { SERVICE_SEO } from '../seo';
 import { SERVICE_CITY_NOTES, withCity } from '../data/serviceCity';
 import { SERVICE_CITY_DESCRIPTIONS } from '../data/serviceCityDescriptions';
 import { SERVICE_CITY_TITLE_OVERRIDES } from '../data/serviceCityTitleOverrides';
+import { AUSTIN_CITY_H1 } from '../data/austinCityH1';
 import { SERVICE_CITY_LONGFORM } from '../data/serviceCityLongForm';
 import { BUSINESS_SCHEMA_ID } from '../config/site';
 import { BLOG_POSTS } from '../data/blog';
@@ -25,6 +26,15 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
   // (8 rental combos; see data/serviceCityTitleOverrides.js).
   const title = SERVICE_CITY_TITLE_OVERRIDES[`${service.slug}/${citySlug}`] || `${isTurnover ? 'Tenant Turnover' : 'Make Ready'} Services ${cityMeta.name}, TX | Maintain It Bandits`;
   const description = SERVICE_CITY_DESCRIPTIONS[`${service.slug}/${citySlug}`] || `Rental ${isTurnover ? 'turnover' : 'make-ready'} services in ${cityMeta.fullName} for property managers and landlords. Discuss your checklist, location and desired date.`;
+  // Austin city pages would otherwise duplicate the service-page H1
+  // (same label + "in Austin, TX"). Use the per-service override wording
+  // (data/austinCityH1.js), split so the hero keeps its two-line look.
+  // Every entry contains exactly one " for Austin "; without an override
+  // the H1 falls back to the label + city name as before.
+  const austinH1 = citySlug === 'austin' ? AUSTIN_CITY_H1[service.slug] : null;
+  const [h1Main, h1Audience] = austinH1 ? austinH1.split(' for Austin ') : [null, null];
+  const h1Line1 = h1Main || label;
+  const h1Line2 = h1Main ? `for Austin ${h1Audience}` : `in ${cityMeta.fullName}`;
 
   const seo = SERVICE_SEO[service.slug] || {};
   // Unique long-form copy for this service/city; falls back to the shared
@@ -88,7 +98,7 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
         <div className="max-w-6xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
           <div>
             <span className="chip inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs tracking-widest font-medium uppercase"><MapPin size={14} /> Greater Austin rental services</span>
-            <h1 className="font-serif text-4xl md:text-6xl text-white mt-6 leading-tight">{label} <span className="text-green-400 italic block text-3xl md:text-4xl mt-2">in {cityMeta.fullName}</span></h1>
+            <h1 className="font-serif text-4xl md:text-6xl text-white mt-6 leading-tight">{h1Line1} <span className="text-green-400 italic block text-3xl md:text-4xl mt-2">{h1Line2}</span></h1>
             <p className="text-neutral-300 mt-6 leading-relaxed text-lg">Have a rental in {cityMeta.name} that needs attention between tenants? Share your checklist, property type and desired date. We&apos;ll discuss the work and a quote with landlords and property managers.</p>
             <div className="flex flex-wrap gap-x-5 gap-y-2 mt-5 text-sm text-neutral-300">
               <span className="inline-flex items-center gap-2"><ShieldCheck size={16} className="text-green-400" /> Fully licensed &amp; insured</span>

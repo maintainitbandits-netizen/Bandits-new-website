@@ -6,6 +6,7 @@ import { SERVICE_AREAS_DETAIL, SERVICE_SEO } from '../seo';
 import { serviceCityIntro, SERVICE_CITY_NOTES, withCity } from '../data/serviceCity';
 import { SERVICE_CITY_DESCRIPTIONS } from '../data/serviceCityDescriptions';
 import { SERVICE_CITY_TITLE_OVERRIDES } from '../data/serviceCityTitleOverrides';
+import { AUSTIN_CITY_H1 } from '../data/austinCityH1';
 import { SERVICE_CITY_LONGFORM } from '../data/serviceCityLongForm';
 import { BLOG_POSTS } from '../data/blog';
 import { BUSINESS_SCHEMA_ID } from '../config/site';
@@ -32,6 +33,16 @@ const ServiceCityDetail = () => {
   const localLongForm = SERVICE_CITY_LONGFORM[`${slug}/${city}`];
   const longForm = localLongForm || seo.longContent;
   const cityNote = SERVICE_CITY_NOTES[`${slug}/${city}`];
+  // Austin city pages would otherwise duplicate the service-page H1
+  // (same service title + "in Austin, TX"). Use the per-service override
+  // wording (data/austinCityH1.js), split so the hero keeps its two-line
+  // look: white service line, green "for Austin ..." line. Every entry
+  // contains exactly one " for Austin "; without an override the H1 falls
+  // back to the service title + city name as before.
+  const austinH1 = city === 'austin' ? AUSTIN_CITY_H1[slug] : null;
+  const [h1Main, h1Audience] = austinH1 ? austinH1.split(' for Austin ') : [null, null];
+  const h1Line1 = h1Main || svc.title;
+  const h1Line2 = h1Main ? `for Austin ${h1Audience}` : `in ${cityMeta.fullName}`;
   // Use the written SEO title/description for this service, with the city
   // name swapped in; fall back to the templated versions when absent.
   const baseTitle = withCity(seo.metaTitle, cityMeta) || `${svc.title} in ${cityMeta.fullName} | ${COMPANY.name}`;
@@ -124,7 +135,7 @@ const ServiceCityDetail = () => {
       <section className="py-16 bg-[#0a0a0a] border-b border-[#161616]">
         <div className="max-w-6xl mx-auto px-5 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
           <div>
-            <h1 className="font-serif text-4xl md:text-6xl text-white leading-tight">{svc.title}<br/><span className="text-green-400 italic block text-3xl md:text-4xl mt-2">in {cityMeta.fullName}</span></h1>
+            <h1 className="font-serif text-4xl md:text-6xl text-white leading-tight">{h1Line1}<br/><span className="text-green-400 italic block text-3xl md:text-4xl mt-2">{h1Line2}</span></h1>
             <p className="text-neutral-300 mt-6 leading-relaxed text-lg">{serviceCityIntro(svc, cityMeta)}</p>
             <div className="flex flex-col sm:flex-row gap-4 mt-8">
               <Link to={quoteLink} className="btn-green inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold">Request an Estimate <ArrowRight size={18}/></Link>

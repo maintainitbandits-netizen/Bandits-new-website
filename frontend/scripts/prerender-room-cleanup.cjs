@@ -66,6 +66,11 @@ const schemas = [
   {
     '@context': 'https://schema.org', '@type': 'BlogPosting',
     headline: post.title, image, datePublished: post.date,
+    // dateModified is recorded in the JSON post file from real git history
+    // (scripts/blog-dates.py); it is never invented, and it is emitted here
+    // because this hand-written prerender builds its own schema — the
+    // BlogPost.jsx spread does not reach the crawlable snapshot.
+    ...(post.dateModified ? { dateModified: post.dateModified } : {}),
     author: { '@type': 'Organization', name: company },
     publisher: { '@type': 'Organization', name: company },
     description: post.excerpt,

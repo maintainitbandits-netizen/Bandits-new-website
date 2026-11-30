@@ -73,14 +73,31 @@ const schema = {
   headline: post.title,
   image,
   datePublished: post.date,
+  // dateModified is recorded in the JSON post file from real git history
+  // (scripts/blog-dates.py); it is never invented, and it is emitted here
+  // because this hand-written prerender builds its own schema — the
+  // BlogPost.jsx spread does not reach the crawlable snapshot.
+  ...(post.dateModified ? { dateModified: post.dateModified } : {}),
   author: { '@type': 'Organization', name: company },
   publisher: { '@type': 'Organization', name: company },
   description: post.excerpt,
+};
+// BreadcrumbList, same shape as the other blog posts (see
+// prerender-room-cleanup.cjs and the Breadcrumbs component).
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
+    { '@type': 'ListItem', position: 2, name: 'Blog', item: `${site}/blog` },
+    { '@type': 'ListItem', position: 3, name: post.title, item: url },
+  ],
 };
 const headTags = [
   `<meta data-rh="true" name="keywords" content="${escapeHtml(post.keywords)}"/>`,
   `<link data-rh="true" rel="canonical" href="${escapeHtml(url)}"/>`,
   `<script data-rh="true" type="application/ld+json">${JSON.stringify(schema).replace(/</g, '\\u003c')}</script>`,
+  `<script data-rh="true" type="application/ld+json">${JSON.stringify(breadcrumbSchema).replace(/</g, '\\u003c')}</script>`,
 ].join('');
 if ((html.match(/<title>[^<]*<\/title>/g) || []).length !== 1 || !html.includes('</head>')) {
   throw new Error('Built index.html is missing its expected head or title');
@@ -96,7 +113,7 @@ const article = [
   '<a href="/blog" class="text-green-400 text-sm hover:underline">Back to Blog</a>',
   `<h1 class="font-serif text-4xl md:text-5xl text-white mt-6 leading-tight">${escapeHtml(post.title)}</h1>`,
   `<p class="text-xs text-neutral-500 mt-6">${escapeHtml(post.author)} &middot; ${escapeHtml(displayDate)} &middot; ${escapeHtml(post.readTime)}</p>`,
-  `<img src="${escapeHtml(post.image)}" alt="${escapeHtml(post.imageAlt)}" class="w-full rounded-2xl border border-[#1a1a1a] mt-8 aspect-[16/9] object-cover"/>`,
+  `<img src="${escapeHtml(post.image)}" alt="${escapeHtml(post.imageAlt)}" width="${post.imageWidth}" height="${post.imageHeight}" class="w-full rounded-2xl border border-[#1a1a1a] mt-8 aspect-[16/9] object-cover"/>`,
   `<div class="mt-8">${post.content.map(renderBlock).join('')}</div>`,
   '</article>',
 ].join('');
