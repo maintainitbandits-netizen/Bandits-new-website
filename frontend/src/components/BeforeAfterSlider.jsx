@@ -4,7 +4,9 @@ import { srcSetFor, SIZES_FULL } from '../lib/responsiveImage';
 // A single slider is shared by the gallery and the sod service page. Images can
 // opt into a full-frame aspect ratio when preserving the complete comparison is
 // more useful than filling the default card crop.
-const BeforeAfterSlider = ({ before, after, alt, beforeAlt, afterAlt, aspectRatio = '4 / 3', imageFit = 'cover' }) => {
+// before/after dimensions are optional measured intrinsics (data carries them);
+// the container's aspectRatio style already reserves layout space.
+const BeforeAfterSlider = ({ before, after, alt, beforeAlt, afterAlt, aspectRatio = '4 / 3', imageFit = 'cover', beforeWidth, beforeHeight, afterWidth, afterHeight }) => {
   const [pos, setPos] = useState(50);
   const clamp = value => Math.max(0, Math.min(100, value));
   const handleMove = (clientX, target) => {
@@ -40,10 +42,11 @@ const BeforeAfterSlider = ({ before, after, alt, beforeAlt, afterAlt, aspectRati
       onClick={event => handleMove(event.clientX, event.currentTarget)}
       onKeyDown={handleKeyDown}
     >
-      <img src={after} srcSet={srcSetFor(after)} sizes={SIZES_FULL} alt={afterAlt || `${alt} – after`} className="absolute inset-0 w-full h-full" style={{ objectFit: imageFit }} draggable={false} loading="lazy" />
+      <img src={after} srcSet={srcSetFor(after)} sizes={SIZES_FULL} alt={afterAlt || `${alt} – after`} width={afterWidth} height={afterHeight} className="absolute inset-0 w-full h-full" style={{ objectFit: imageFit }} draggable={false} loading="lazy" />
       <img
         src={before} srcSet={srcSetFor(before)} sizes={SIZES_FULL}
         alt={beforeAlt || `${alt} – before`}
+        width={beforeWidth} height={beforeHeight}
         draggable={false}
         className="absolute inset-0 w-full h-full"
         style={{ objectFit: imageFit, clipPath: `inset(0 ${100 - pos}% 0 0)` }}

@@ -217,6 +217,7 @@ export const SERVICES = [
       'Paint touch-ups and minor repairs to discuss',
       'Junk and debris haul-off',
       'Lawn care, exterior cleanup and pressure washing',
+      'Minor tree trimming, drywall touch-ups, fence-board repairs and window screen replacement where the make-ready scope needs them',
       'Apartment make-ready and unit turns',
       'Your requested checklist and reporting needs',
     ],

@@ -110,8 +110,10 @@ const BlogPost = () => {
     headline: post.title,
     image: imageUrl,
     datePublished: post.date,
-    // No dateModified: blog.js records only a publish date per post, so no
-    // modified date is invented here.
+    // dateModified is recorded in blog.js (or the JSON post file) only where
+    // git history proves a later modification for that post; it is never
+    // invented, and posts never edited after publication carry none.
+    ...(post.dateModified ? { dateModified: post.dateModified } : {}),
     mainEntityOfPage: { '@type': 'WebPage', '@id': `https://www.maintainitbandits.com/blog/${slug}` },
     author: { '@type': 'Organization', name: COMPANY.name },
     publisher: { '@type': 'Organization', name: COMPANY.name },
@@ -160,7 +162,7 @@ const BlogPost = () => {
           <span className="flex items-center gap-2"><Clock size={12}/> {post.readTime}</span>
         </div>
         {post.imageLayout === 'before-after' ? (
-          <BeforeAfterPhoto src={post.image} alt={post.imageAlt} caption={post.imageCaption} loading="eager" className="mt-8" />
+          <BeforeAfterPhoto src={post.image} alt={post.imageAlt} caption={post.imageCaption} loading="eager" className="mt-8" width={heroDims?.[0]} height={heroDims?.[1]} />
         ) : (
           <img src={post.image} srcSet={srcSetFor(post.image)} sizes={SIZES_FULL} alt={post.imageAlt || post.title} width={heroDims?.[0]} height={heroDims?.[1]} className="w-full rounded-2xl border border-[#1a1a1a] mt-8 aspect-[16/9] object-cover" />
         )}

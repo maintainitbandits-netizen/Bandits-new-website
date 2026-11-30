@@ -3,15 +3,17 @@ import { srcSetFor, SIZES_FULL } from '../lib/responsiveImage';
 
 // This photo is already a side-by-side comparison. Keep its natural aspect
 // ratio so neither half is cropped at narrow viewport widths.
-export default function BeforeAfterPhoto({ src, alt, caption, loading = 'lazy', className = '' }) {
+// width/height default to the room-cleanup comparison (1448x1086); callers
+// with a different image pass its measured dimensions.
+export default function BeforeAfterPhoto({ src, alt, caption, loading = 'lazy', className = '', width = 1448, height = 1086 }) {
   return (
     <figure className={className}>
       <div className="relative overflow-hidden rounded-xl border border-white/10 bg-[#111]">
         <img
           src={src} srcSet={srcSetFor(src)} sizes={SIZES_FULL}
           alt={alt}
-          width="1448"
-          height="1086"
+          width={width}
+          height={height}
           loading={loading}
           decoding="async"
           className="block h-auto w-full"

@@ -3,6 +3,7 @@ import { Link, useParams, Navigate } from 'react-router-dom';
 import { MapPin, ArrowRight, Phone, Check, Home as HomeIcon } from 'lucide-react';
 import { SERVICES, COMPANY, SERVICE_AREAS } from '../mock';
 import { SERVICE_AREAS_DETAIL } from '../seo';
+import { withCity } from '../data/serviceCity';
 import { BUSINESS_SCHEMA_ID } from '../config/site';
 import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
@@ -75,12 +76,13 @@ const ServiceAreaDetail = () => {
             {SERVICES.map(s => (
               <Link key={s.slug} to={`/services/${s.slug}/${slug}`} className="svc-card bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group">
                 <div className="relative aspect-[4/3] overflow-hidden">
-                  <img src={s.image} srcSet={srcSetFor(s.image)} sizes={SIZES_CARD} alt={s.imageAlt || `${s.title} in ${meta.name} TX`} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+                  <img src={s.image} srcSet={srcSetFor(s.image)} sizes={SIZES_CARD} alt={s.imageAlt || `${s.title} in ${meta.name} TX`} width={s.imageWidth} height={s.imageHeight} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
                   <ServiceImageDisclosure label={s.imageLabel} />
                 </div>
                 <div className="p-6">
                   <h3 className="text-white font-semibold text-lg">{s.title} in {meta.name}</h3>
-                  <p className="text-neutral-400 text-sm mt-3 leading-relaxed">{s.short}</p>
+                  {/* Service blurbs are written for Austin; localize them to this city at render time (same withCity helper the service/city pages use). The 216 service/city pages use their own city copy and are untouched. */}
+                  <p className="text-neutral-400 text-sm mt-3 leading-relaxed">{withCity(s.short, meta)}</p>
                   <span className="mt-4 inline-flex items-center gap-2 text-green-400 font-medium text-sm">Learn More <ArrowRight size={16} /></span>
                 </div>
               </Link>

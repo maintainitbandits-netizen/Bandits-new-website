@@ -62,11 +62,11 @@ const Gallery = () => {
           {filtered.map(g => (
             <div key={g.id} className={`bg-[#0f0f0f] border ${g.featured ? 'border-green-500/40 shadow-xl shadow-green-500/10' : 'border-[#1c1c1c]'} rounded-2xl overflow-hidden`}>
               {g.type === 'combined' ? (
-                <BeforeAfterPhoto src={g.image} alt={g.imageAlt} caption={g.imageCaption} className="p-3 pb-0" />
+                <BeforeAfterPhoto src={g.image} alt={g.imageAlt} caption={g.imageCaption} className="p-3 pb-0" width={g.imageWidth} height={g.imageHeight} />
               ) : g.type === 'showcase' ? (
                 <Showcase image={g.image} alt={g.imageAlt || g.title} fullFrame={g.fullFrame} badge={g.badge} width={g.imageWidth} height={g.imageHeight} />
               ) : (
-                <BeforeAfterSlider before={g.before} after={g.after} alt={g.title} beforeAlt={g.beforeAlt} afterAlt={g.afterAlt} aspectRatio={g.imageAspect} imageFit={g.imageFit} />
+                <BeforeAfterSlider before={g.before} after={g.after} alt={g.title} beforeAlt={g.beforeAlt} afterAlt={g.afterAlt} aspectRatio={g.imageAspect} imageFit={g.imageFit} beforeWidth={g.beforeWidth} beforeHeight={g.beforeHeight} afterWidth={g.afterWidth} afterHeight={g.afterHeight} />
               )}
               <div className="p-6">
                 <div className="flex items-center gap-3 text-xs text-neutral-500 flex-wrap">

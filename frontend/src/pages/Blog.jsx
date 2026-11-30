@@ -30,7 +30,7 @@ const Blog = () => (
         {BLOG_POSTS.map(p => (
           <Link to={`/blog/${p.slug}`} key={p.slug} className="svc-card bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group">
             <div className="aspect-[16/10] overflow-hidden">
-              <img src={p.image} srcSet={srcSetFor(p.image)} sizes={SIZES_CARD} alt={p.imageAlt || p.title} className={`w-full h-full transition-transform duration-700 ${p.imageLayout === 'before-after' ? 'object-contain bg-[#111]' : 'object-cover group-hover:scale-105'}`} loading="lazy" />
+              <img src={p.image} srcSet={srcSetFor(p.image)} sizes={SIZES_CARD} alt={p.imageAlt || p.title} width={p.imageWidth} height={p.imageHeight} className={`w-full h-full transition-transform duration-700 ${p.imageLayout === 'before-after' ? 'object-contain bg-[#111]' : 'object-cover group-hover:scale-105'}`} loading="lazy" />
             </div>
             <div className="p-6">
               <div className="flex flex-wrap items-center gap-3 text-xs text-neutral-500">

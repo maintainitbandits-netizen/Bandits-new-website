@@ -79,7 +79,7 @@ const ServiceDetail = () => {
   const RELATED_GUIDES = {
     'lawn-mowing': ['when-to-mow-st-augustine-grass-austin', 'when-to-plant-st-augustine-grass-austin', 'bermuda-vs-st-augustine-vs-zoysia-austin', 'austin-lawn-watering-schedule-monthly-guide', 'how-much-does-lawn-care-cost-austin-tx'],
     'landscaping': ['best-native-texas-plants-low-maintenance-landscape', 'curb-appeal-before-listing-austin-tx'],
-    'fertilization': ['fall-lawn-care-checklist-central-texas', 'spring-lawn-care-guide-austin-texas'],
+    'fertilization': ['fall-lawn-care-checklist-central-texas', 'spring-lawn-care-guide-austin-texas', 'austin-lawn-watering-schedule-monthly-guide', 'how-much-does-lawn-care-cost-austin-tx', 'when-to-plant-st-augustine-grass-austin'],
     'sod-installation': ['when-to-plant-st-augustine-grass-austin', 'bermuda-vs-st-augustine-vs-zoysia-austin'],
     'property-maintenance': ['austin-rental-make-ready-checklist-landlords', 'curb-appeal-before-listing-austin-tx'],
     'cleaning': ['move-out-cleaning-checklist-austin-tx', 'move-in-cleaning-service-austin-tx', 'deep-cleaning-vs-regular-cleaning-austin-tx', 'how-much-does-house-cleaning-cost-austin-tx'],
@@ -139,7 +139,7 @@ const ServiceDetail = () => {
       {sodProject && (
         <section className="py-16 bg-[#080808] border-b border-[#161616]">
           <div className="max-w-6xl mx-auto px-5 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
-            <BeforeAfterSlider before={sodProject.before} after={sodProject.after} alt={sodProject.title} beforeAlt={sodProject.beforeAlt} afterAlt={sodProject.afterAlt} aspectRatio={sodProject.imageAspect} imageFit={sodProject.imageFit} />
+            <BeforeAfterSlider before={sodProject.before} after={sodProject.after} alt={sodProject.title} beforeAlt={sodProject.beforeAlt} afterAlt={sodProject.afterAlt} aspectRatio={sodProject.imageAspect} imageFit={sodProject.imageFit} beforeWidth={sodProject.beforeWidth} beforeHeight={sodProject.beforeHeight} afterWidth={sodProject.afterWidth} afterHeight={sodProject.afterHeight} />
             <div>
               <span className="chip inline-flex px-4 py-1.5 rounded-full text-xs tracking-widest font-medium uppercase">Project Photos</span>
               <h2 className="font-serif text-3xl md:text-4xl text-white mt-5">See the Sod Transformation</h2>
@@ -162,7 +162,7 @@ const ServiceDetail = () => {
               {paintingProjects.map(project => (
                 <figure key={project.id} className="overflow-hidden rounded-2xl border border-[#252525] bg-[#0f0f0f]">
                   <div className="aspect-[4/3] bg-[#111]">
-                    <img src={project.image} srcSet={srcSetFor(project.image)} sizes={SIZES_CARD} alt={project.imageAlt} loading="lazy" className="w-full h-full object-contain" />
+                    <img src={project.image} srcSet={srcSetFor(project.image)} sizes={SIZES_CARD} alt={project.imageAlt} width={project.imageWidth} height={project.imageHeight} loading="lazy" className="w-full h-full object-contain" />
                   </div>
                   <figcaption className="px-5 py-4 text-sm font-medium text-neutral-200">{project.title.replace(`${svc.title}: `, '')}</figcaption>
                 </figure>
@@ -334,7 +334,7 @@ const ServiceDetail = () => {
               {relatedBundles.map(b => (
                 <Link to={`/bundles/${b.slug}`} key={b.slug} className="svc-card bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group">
                   <div className="relative aspect-[16/9] overflow-hidden">
-                    <img src={b.image} srcSet={srcSetFor(b.image)} sizes={SIZES_CARD} alt={b.imageAlt || b.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+                    <img src={b.image} srcSet={srcSetFor(b.image)} sizes={SIZES_CARD} alt={b.imageAlt || b.name} width={b.imageWidth} height={b.imageHeight} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
                   </div>
                   <div className="p-6">
                     <h3 className="text-white font-semibold text-lg">{b.name}</h3>

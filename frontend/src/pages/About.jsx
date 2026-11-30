@@ -65,6 +65,7 @@ const About = () => (
           <img
             src={TEAM_IMAGE} srcSet={srcSetFor(TEAM_IMAGE)} sizes={SIZES_FULL}
             alt="Maintain It Bandits LLC team - 3rd generation lawn care Austin TX"
+            width={960} height={720}
             className="w-full h-full object-cover rounded-2xl"
           />
         </div>

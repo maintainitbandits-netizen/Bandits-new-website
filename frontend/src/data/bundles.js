@@ -13,6 +13,8 @@ export const BUNDLES = [
     quoteService: 'lawn-mowing',
     duration: 'Timing discussed per project',
     image: '/gallery/atlanta-lawn-striped.webp',
+    imageWidth: 960,
+    imageHeight: 432,
     includes: [
       'Mowing, edging and trimming',
       'Service frequency and timing',
@@ -32,6 +34,8 @@ export const BUNDLES = [
     quoteService: 'landscaping',
     duration: 'Timing discussed per project',
     image: '/gallery/flower-bed-planting.webp',
+    imageWidth: 1320,
+    imageHeight: 857,
     imageAlt: 'A planted flower bed with dark mulch and a stone border',
     includes: [
       'Landscape ideas and bed work',
@@ -52,6 +56,8 @@ export const BUNDLES = [
     quoteService: 'sod-installation',
     duration: 'Timing discussed per project',
     image: '/gallery/sod-install-after.webp',
+    imageWidth: 1320,
+    imageHeight: 861,
     imageAlt: 'Front yard after sod installation',
     includes: [
       'Existing turf and weed removal',
@@ -73,6 +79,8 @@ export const BUNDLES = [
     quoteService: 'cleaning',
     duration: 'Timing discussed per project',
     image: '/gallery/service-cleaning.webp',
+    imageWidth: 1536,
+    imageHeight: 2048,
     includes: [
       'Move-out or move-in cleaning to discuss',
       'Lawn care and yard cleanup',
@@ -91,6 +99,8 @@ export const BUNDLES = [
     quoteService: 'property-maintenance',
     duration: 'Timing discussed per project',
     image: '/gallery/fresh-mow-stripes-after.webp',
+    imageWidth: 1200,
+    imageHeight: 900,
     includes: [
       'Spring cleanup and debris removal',
       'Bed edging and mulch',
@@ -110,6 +120,8 @@ export const BUNDLES = [
     quoteService: 'make-ready-services',
     duration: 'Timing discussed per project',
     image: '/gallery/miami-house-cleaning-1.webp',
+    imageWidth: 720,
+    imageHeight: 960,
     includes: [
       'Move-out and appliance cleaning',
       'Paint touch-ups and minor repairs to discuss',
