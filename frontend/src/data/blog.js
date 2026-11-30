@@ -296,6 +296,7 @@ export const BLOG_POSTS = [
     keywords: 'St Augustine grass Austin, when to plant St Augustine Texas, Austin lawn grass installation, best time to plant St Augustine Austin, St Augustine sod varieties Raleigh Palmetto Floratam, new sod watering Austin',
     content: [
       { type: 'p', text: "St. Augustine is the most common grass in Austin lawns — and for good reason. It is shade-tolerant, dense, and gives you that classic Southern lawn look. But if you plant it at the wrong time of year, you can lose a whole pallet of sod before it ever takes root." },
+      { type: 'callout', text: "Planning new sod? We install St. Augustine across greater Austin — [request a free estimate](/contact?service=sod-installation) or see our [sod installation services](/services/sod-installation)." },
       { type: 'h2', text: 'The Best Time to Plant St. Augustine in Austin' },
       { type: 'p', text: "The best window is late spring to early summer — roughly April through June in Central Texas — once the last frost has passed and the soil is consistently warm. Planted then, sod gets the full growing season to root deeply before winter dormancy. Summer installs can work too, but they need a solid watering plan and a check of current watering restrictions. Fall installs are the risky ones: sod laid late in the year may not root before the grass goes dormant, and a cold snap can finish it off." },
       { type: 'p', text: "One caution: timing is only part of the story. Soil prep, drainage, variety, and watering matter at least as much. A well-prepared bed planted in May will outperform a rushed install in perfect weather." },
@@ -309,7 +310,7 @@ export const BLOG_POSTS = [
       { type: 'list', items: [
         'Water lightly and often for the first 1–2 weeks so the top layer never dries out, then taper to deeper, less frequent watering as roots take hold.',
         'Keep foot traffic off the new sod until it resists a gentle tug at the corner — that is how you know it has rooted.',
-        'Do not mow until the sod has rooted, and when you do, mow high and never remove more than one-third of the blade at once.',
+        'Do not mow until the sod has rooted, and when you do, mow high and never remove more than one-third of the blade at once. See [when to mow St. Augustine grass](/blog/when-to-mow-st-augustine-grass-austin) for the height and schedule once it is rooted.',
         'Check your current watering restrictions before you start, and ask your water provider whether a variance for new sod is available — follow the rules until any variance is approved.',
       ] },
       { type: 'h2', text: 'Watering New St. Augustine' },
@@ -327,6 +328,8 @@ export const BLOG_POSTS = [
       { type: 'p', text: 'Palmetto handles shade best, and Raleigh does well in partial shade. Floratam needs full sun and is the wrong pick for a shady yard.' },
       { type: 'h3', text: 'Does new St. Augustine need fertilizer?' },
       { type: 'p', text: "Feed only while the grass is actively growing, and base it on a soil test if you can. See our [fertilization services](/services/fertilization) for a seasonal program matched to your lawn." },
+      { type: 'h3', text: 'How much does St. Augustine sod installation cost?' },
+      { type: 'p', text: 'There is no set price — it depends on yard size, variety, soil prep and access. See [what affects a lawn-care quote](/blog/how-much-does-lawn-care-cost-austin-tx) for the factors, and [request a free estimate](/contact?service=sod-installation) for a number matched to your yard.' },
       { type: 'h2', text: 'Ready to Install St. Augustine?' },
       { type: 'p', text: "If you are ready to replace a dead lawn or start fresh, Maintain It Bandits LLC installs premium St. Augustine sod across Austin, Round Rock, Cedar Park, and the surrounding metro. See our [sod installation services](/services/sod-installation), [lawn mowing services](/services/lawn-mowing/austin), and [fertilization services](/services/fertilization) — and [request a free estimate](/contact) or call (512) 518-1558." },
     ],
@@ -353,7 +356,7 @@ export const BLOG_POSTS = [
       { type: "h2", text: "Month-by-Month Planning" },
       { type: "list", items: ["**January–February:** Watch rainfall and dormant turf; water only when needed and allowed.", "**March:** Check irrigation equipment for leaks or overspray when testing is allowed.", "**April–May:** As growth increases, review rainfall and your current permitted watering schedule.", "**June–August:** Watch for heat stress, avoid runoff and water only when needed and allowed.", "**September:** Adjust irrigation as temperatures and rainfall change; check for updated restrictions.", "**October–November:** Adjust irrigation as growth slows and rainfall changes.", "**December:** Review freeze-protection guidance and water only if needed and permitted."] },
       { type: "h2", text: "Avoid Runoff and Waste" },
-      { type: "p", text: "Check soil moisture and recent rainfall before irrigating. Adjust sprinklers that spray sidewalks or create runoff. The permitted day and time depend on your property and watering method, so confirm them before changing a timer." },
+      { type: "p", text: "Check soil moisture and recent rainfall before irrigating. Adjust sprinklers that spray sidewalks or create runoff. The permitted day and time depend on your property and watering method, so confirm them before changing a timer. Mowing at the right height also helps the lawn hold water — see our [lawn mowing services](/services/lawn-mowing/austin) for weekly or one-time cuts." },
       { type: "h2", text: "What About New Sod?" },
       { type: "p", text: "New [sod installation](/services/sod-installation) needs an establishment plan suited to the grass, weather and site. Ask the installer for guidance and check with your water provider about applicable restrictions and whether a variance is needed or available. Follow current restrictions until any required variance is approved." },
       { type: "p", text: "For more seasonal tips, see our free [Austin lawn care calendar](/guides/austin-lawn-care-calendar.html) and the [Texas A&M Bermudagrass management guide](https://agrilifeextension.tamu.edu/library/landscaping/bermudagrass-home-lawn-management-calendar/)." },
@@ -376,6 +379,7 @@ export const BLOG_POSTS = [
     keywords: 'native Texas plants Austin, drought tolerant plants Austin, low maintenance landscaping Austin',
     content: [
       { type: 'p', text: "If you're tired of replacing thirsty, fussy plants every year, native Texas species are the answer. They evolved here, they handle our heat, and they look incredible. Here are our top 10 picks for Austin landscapes. For help designing and planting a native landscape, see our [landscaping services](/services/landscaping)." },
+      { type: 'callout', text: "Want a native landscape designed and planted? We build low-maintenance native beds across greater Austin — [request a free estimate](/contact?service=landscaping) or see our [landscaping services](/services/landscaping)." },
       { type: 'h2', text: 'Which Plant for Which Spot?' },
       { type: 'p', text: 'The fastest way to use this list is by sun and water. Match the plant to the spot, not the other way around.' },
       { type: 'table', headers: ['Plant', 'Sun', 'Water', 'Best for'], rows: [
@@ -419,6 +423,10 @@ export const BLOG_POSTS = [
       { type: 'p', text: 'Mountain laurel, yaupon holly and possumhaw holly all tolerate part shade. The rest of the list wants full sun — six or more hours a day.' },
       { type: 'h3', text: 'Do natives really need less maintenance?' },
       { type: 'p', text: 'Yes — they evolved for this soil and this heat, so they need less water, less fertilizer and less fuss than imported plants. They still need occasional pruning, deadheading and a fresh layer of mulch.' },
+      { type: 'h3', text: 'How much does a native landscape cost?' },
+      { type: 'p', text: 'There is no set price — it depends on the size of the beds, the plants you choose, soil prep and access. [Request a free estimate](/contact?service=landscaping) and we will scope it for your yard.' },
+      { type: 'h3', text: 'Can you design and plant a native landscape for me?' },
+      { type: 'p', text: 'Yes — we design and plant native beds, then finish them with mulch and trimming. See our [landscaping services](/services/landscaping), [mulching services](/services/mulching) and [shrub trimming services](/services/shrub-trimming).' },
       { type: 'h2', text: 'Designing a Native Landscape' },
       { type: 'p', text: "A native bed looks best when it is designed, not just planted — sun and water matched to each spot, heights layered, and mulch holding it all together. For help designing and planting a native landscape, see our [landscaping services](/services/landscaping), [mulching services](/services/mulching) and [shrub trimming services](/services/shrub-trimming) — or [request a free estimate](/contact) or call (512) 518-1558." },
     ],

@@ -258,6 +258,9 @@ const Home = () => {
           <h2 className="font-serif text-3xl md:text-5xl text-white mt-5">See What Customers Say</h2>
           <p className="text-neutral-400 mt-4">Read current reviews directly on our Google Business Profile.</p>
           <a href={SOCIAL.googleBusinessProfile} target="_blank" rel="noopener noreferrer" className="btn-dark inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-semibold mt-7">Read Google Reviews <ArrowRight size={16} /></a>
+          <div className="mt-5">
+            <Link to="/reviews" className="text-green-400 font-medium hover:underline text-sm">See what customers say on our reviews page <ArrowRight size={14} className="inline" /></Link>
+          </div>
         </div>
       </section>
 

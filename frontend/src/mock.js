@@ -207,11 +207,10 @@ export const SERVICES = [
     slug: 'make-ready-services',
     title: 'Rental Make Ready Services',
     short: 'Apartment make-ready and unit turns for Austin-area landlords and property managers, with a scope tailored to the rental.',
-    image: '/gallery/denver-fresh-painted-doors.webp',
-    imageAlt: 'Freshly painted white interior doors leaning in an empty room during a make-ready project',
-    imageWidth: 403,
-    imageHeight: 403,
-    imageLabel: 'Representative photo',
+    image: '/gallery/service-make-ready.webp',
+    imageAlt: 'Empty open-plan living room and kitchen with wood floors after a make-ready clean',
+    imageWidth: 1408,
+    imageHeight: 768,
     description: 'Preparing a rental for its next tenant? Maintain It Bandits LLC works with landlords and property managers on make-ready projects and unit turns in Austin and nearby communities. Tell us about the property, your checklist and the date you have in mind — we will scope cleaning, touch-ups, haul-off and exterior work as one project.',
     included: [
       'Deep cleaning and appliance cleaning',
@@ -239,7 +238,6 @@ export const SERVICES = [
     imageAlt: 'Empty room with skylights, hardwood floors, and white trim after a move-out clean',
     imageWidth: 403,
     imageHeight: 403,
-    imageLabel: 'Representative photo',
     description: 'One crew for your unit turns: trash-out, repairs and paint touch-ups, deep cleaning, and a photo-documented walkthrough — coordinated around your turn board, with per-unit pricing and volume pricing for portfolios. W-9 and proof of insurance available on request. Share the property location, condition, checklist and requested timing so we can discuss the work and a custom quote.',
     included: [
       'Trash-out and debris removal',
@@ -417,7 +415,6 @@ export const SERVICES = [
     imageAlt: 'Trailer loaded with junk, furniture, and boxes after a cleanout haul-off',
     imageWidth: 403,
     imageHeight: 403,
-    imageLabel: 'Representative photo',
     description: 'Yard waste, brush piles, storm debris, and unwanted junk pile up fast. Our haul-off crew loads everything up and removes it from your property quickly and cleanly. We serve homeowners, landlords, property managers, and anyone who needs a yard cleared fast in the Austin metro area.',
     included: [
       'Brush and limb pile removal',

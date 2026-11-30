@@ -511,7 +511,7 @@ export const GALLERY = [
     imageAlt: 'Empty room with skylights, hardwood floors, and white trim after a move-out clean',
     imageWidth: 403,
     imageHeight: 403,
-    description: 'Representative turnover photo: an empty room with skylights, hardwood floors, and fresh trim after a move-out clean — the rent-ready finish a turnover delivers.',
+    description: 'An empty room with skylights, hardwood floors, and fresh trim after a move-out clean — the rent-ready finish a turnover delivers.',
   },
   {
     id: 217,
@@ -522,7 +522,7 @@ export const GALLERY = [
     imageAlt: 'Clean empty attic room with sloped ceilings, grey wood-look flooring, and a window',
     imageWidth: 403,
     imageHeight: 403,
-    description: 'Representative turnover photo: a clean, empty attic room with sloped ceilings and grey wood-look flooring after a move-out clean.',
+    description: 'A clean, empty attic room with sloped ceilings and grey wood-look flooring after a move-out clean.',
   },
   {
     id: 218,
@@ -533,7 +533,7 @@ export const GALLERY = [
     imageAlt: 'Empty clean room with hardwood floors, grey walls, and a glass door out to a deck',
     imageWidth: 403,
     imageHeight: 403,
-    description: 'Representative turnover photo: an empty room with hardwood floors and a glass door to the deck after a move-out clean.',
+    description: 'An empty room with hardwood floors and a glass door to the deck after a move-out clean.',
   },
   {
     id: 219,
@@ -544,7 +544,7 @@ export const GALLERY = [
     imageAlt: 'Clean modern bathroom with tub, toilet, grey vanity, and marble-look tile floor',
     imageWidth: 403,
     imageHeight: 403,
-    description: 'Representative turnover photo: a clean modern bathroom with a tub, toilet, and grey vanity after a move-out deep clean.',
+    description: 'A clean modern bathroom with a tub, toilet, and grey vanity after a move-out deep clean.',
   },
   {
     id: 220,
@@ -555,7 +555,7 @@ export const GALLERY = [
     imageAlt: 'Freshly painted white interior doors leaning in an empty room with light walls',
     imageWidth: 403,
     imageHeight: 403,
-    description: 'Representative make-ready photo: freshly painted white interior doors in an empty room during a make-ready paint refresh.',
+    description: 'Freshly painted white interior doors in an empty room during a make-ready paint refresh.',
   },
   {
     id: 221,
@@ -566,7 +566,7 @@ export const GALLERY = [
     imageAlt: 'Empty room corner mid-paint with freshly painted grey walls, white trim, and a drop cloth',
     imageWidth: 403,
     imageHeight: 403,
-    description: 'Representative make-ready photo: a room corner mid-paint with fresh grey walls, white trim, and a drop cloth on the wood floor.',
+    description: 'A room corner mid-paint with fresh grey walls, white trim, and a drop cloth on the wood floor.',
   },
   {
     id: 222,
@@ -577,7 +577,7 @@ export const GALLERY = [
     imageAlt: 'Trailer loaded with junk, furniture, and boxes after a cleanout haul-off',
     imageWidth: 403,
     imageHeight: 403,
-    description: 'Representative cleanout photo: a trailer loaded with furniture, boxes, and bags hauled from a vacated property.',
+    description: 'A trailer loaded with furniture, boxes, and bags hauled from a vacated property.',
   },
 ];
 

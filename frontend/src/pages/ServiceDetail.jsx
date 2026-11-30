@@ -29,7 +29,10 @@ const ServiceDetail = () => {
   const isPainting = slug === 'interior-painting' || slug === 'exterior-painting';
   const paintingProjects = slug === 'interior-painting' ? interiorPaintingProjects : slug === 'exterior-painting' ? exteriorPaintingProjects : null;
   const paintingType = slug === 'interior-painting' ? 'interior' : 'exterior';
-  const quoteLink = isRental || isPainting ? `/contact?service=${slug}` : '/contact';
+  // Every service CTA preselects that service on the contact form
+  // (initialQuote matches ?service= by slug) — rental and painting
+  // also open the expanded quote details there.
+  const quoteLink = `/contact?service=${slug}`;
   const sodProject = slug === 'sod-installation' ? GALLERY.find(project => project.id === 213) : null;
 
   const serviceSchema = {

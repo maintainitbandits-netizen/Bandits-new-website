@@ -118,6 +118,25 @@ const BlogPost = () => {
     description: post.excerpt,
   };
 
+  // FAQ structured data, derived from the post's own FAQ section (the h2
+  // "Frequently Asked Questions" followed by h3/p question/answer pairs) —
+  // single source of truth, no duplicated Q&A. Answers are stripped to
+  // plain text (bold markers and link markup removed) for the schema.
+  const stripMd = (t) => t.replace(/\*\*(.+?)\*\*/g, '$1').replace(/\[(.+?)\]\(.+?\)/g, '$1');
+  const faqStart = post.content.findIndex(b => b.type === 'h2' && b.text === 'Frequently Asked Questions');
+  let faqSchema = null;
+  if (faqStart >= 0) {
+    const mainEntity = [];
+    for (let j = faqStart + 1; j + 1 < post.content.length; j += 2) {
+      const q = post.content[j];
+      const a = post.content[j + 1];
+      if (q.type !== 'h3' || a.type !== 'p') break;
+      mainEntity.push({ '@type': 'Question', name: stripMd(q.text), acceptedAnswer: { '@type': 'Answer', text: stripMd(a.text) } });
+    }
+    if (mainEntity.length) faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity };
+  }
+  const schemas = [schema, faqSchema].filter(Boolean);
+
   return (
     <div>
       <SEO
@@ -128,7 +147,7 @@ const BlogPost = () => {
         image={imageUrl}
         imageAlt={post.imageAlt}
         type="article"
-        schema={schema}
+        schema={schemas}
       />
       <Breadcrumbs items={[{ name: 'Blog', path: '/blog' }, { name: post.title, path: `/blog/${slug}` }]} />
 
