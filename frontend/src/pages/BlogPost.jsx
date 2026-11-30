@@ -17,6 +17,22 @@ const mdInline = (t) => t
 const renderBlock = (b, i) => {
   if (b.type === 'h2') return <h2 key={i} className="font-serif text-2xl md:text-3xl text-white mt-10 mb-3">{b.text}</h2>;
   if (b.type === 'h3') return <h3 key={i} className="text-xl font-semibold text-white mt-8 mb-3">{b.text}</h3>;
+  if (b.type === 'table') return (
+    <div key={i} className="my-6 overflow-x-auto rounded-2xl border border-[#1c1c1c]">
+      <table className="w-full text-sm text-left border-collapse">
+        <thead>
+          <tr className="bg-[#141414]">{b.headers.map((h, j) => (<th key={j} className="border-b border-[#2a2a2a] px-3 py-2 text-white font-semibold whitespace-nowrap">{h}</th>))}</tr>
+        </thead>
+        <tbody>
+          {b.rows.map((row, j) => (
+            <tr key={j} className="border-b border-[#1c1c1c] last:border-b-0">
+              {row.map((cell, k) => (<td key={k} className="px-3 py-2 text-neutral-300 leading-relaxed align-top" dangerouslySetInnerHTML={{ __html: mdInline(cell) }} />))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
   if (b.type === 'orderedList') return (
     <ol key={i} className="list-decimal pl-6 space-y-3 my-4 marker:text-green-400">
       {b.items.map((it, j) => (
