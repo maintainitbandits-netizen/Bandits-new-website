@@ -11,6 +11,12 @@ import StickyCallButton from './components/StickyCallButton';
 // on schedule (the timer starts when the chunk mounts, ~instantly after
 // the main bundle). Prerendered HTML is unaffected: it renders null.
 const ExitIntent = lazy(() => import('./components/ExitIntent'));
+// CHAT WIDGET: same treatment as ExitIntent — the bubble + panel live in
+// their own chunk, loaded after first paint, so they cannot hurt LCP.
+// The widget renders only its bubble until opened; the panel mounts on
+// open. It never claims a human is online, and it keeps working in
+// guided mode when the AI backend (/api/chat) is unavailable.
+const ChatWidget = lazy(() => import('./components/ChatWidget'));
 import PromoBanner from './components/PromoBanner';
 import Home from './pages/Home';
 // PERF (speed round): every route except Home is code-split with React.lazy,
@@ -91,6 +97,7 @@ function App() {
           <StickyCallButton />
           <Suspense fallback={null}>
             <ExitIntent />
+            <ChatWidget />
           </Suspense>
           <Toaster />
         </BrowserRouter>
