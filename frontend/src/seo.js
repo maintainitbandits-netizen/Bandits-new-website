@@ -139,12 +139,25 @@ export const SERVICE_SEO = {
         body: 'Most Austin lawns benefit from weekly mowing from March through October when growth is strongest. Bi-weekly service works well during cooler months and for slower-growing varieties. We\u2019ll recommend the right schedule based on your grass type, watering pattern, sun exposure, and goals \u2014 and you can adjust any time.',
       },
       {
+        heading: 'What Affects Your Mowing Quote',
+        body: 'A mowing quote depends on the property, not a flat rate. The size of the turf (not the lot), the height and condition of the grass, slopes, narrow gates and obstacles, what is included in the visit, and how often we come all shape the number. Share the address and a photo of the yard and we will discuss a quote for your property.',
+      },
+      {
+        heading: 'Mowing Heights by Grass Type',
+        body: 'We cut to the height your grass wants, not a single setting: Bermuda at 1–2 inches, St. Augustine at 2.5–3.5 inches, and Zoysia at 1.5–2.5 inches. Cutting too short stresses the lawn and invites weeds; cutting at the right height keeps it dense and healthy through the Austin summer.',
+      },
+      {
+        heading: 'Weekly, Bi-Weekly, or One-Time',
+        body: 'Weekly service keeps the grass at a steady height, so each visit is quick and the lawn always looks finished. Biweekly visits cost more per visit, because two weeks of Central Texas growth means longer grass and more work each time. One-time visits — an overgrown yard, a pre-listing cleanup, a first cut after a vacancy — are priced on the condition of the property when we see it. Weekly is the best value per cut; biweekly is the best value if you would rather stretch the budget between visits.',
+      },
+      {
         heading: 'Service Areas for Lawn Mowing',
         body: 'We provide weekly and bi-weekly lawn mowing throughout the Austin metro area, including Austin ({CITY_ZIPS}), {OTHER_CITIES}, and nearby communities, generally within about 50 miles of Austin.',
       },
     ],
     faqs: [
       { q: 'How often should I mow my Austin lawn?', a: 'During peak growing season (April\u2013September), most Austin lawns need weekly mowing. In cooler months, bi-weekly is usually sufficient.' },
+      { q: 'What mowing height do you use for St. Augustine?', a: 'St. Augustine is cut at 2.5–3.5 inches, taller in shade and summer heat. Bermuda is cut at 1–2 inches and Zoysia at 1.5–2.5 inches.' },
       { q: 'Do you bag the clippings or mulch them?', a: 'We typically mulch clippings to return nutrients to your lawn, but we can bag if you prefer or if growth is excessive.' },
       { q: 'Are you licensed and insured?', a: 'Yes \u2014 Maintain It Bandits LLC is fully licensed and insured to protect your property and our crew.' },
       { q: 'How much does lawn mowing cost in Austin?', a: 'Pricing depends on the property size, condition, frequency and work requested. Contact us to discuss a quote.' },
@@ -201,11 +214,12 @@ export const SERVICE_SEO = {
   'property-maintenance': {
     metaTitle: 'Property Maintenance Austin TX | Maintain It Bandits LLC',
     metaDesc: 'Comprehensive property maintenance in Austin TX for homes and commercial properties. Seasonal cleanups, tree trimming, leaf removal & more.',
-    keywords: 'property maintenance Austin TX, commercial landscaping Austin, residential property maintenance Austin',
+    keywords: 'property maintenance Austin TX, property management maintenance vendors Austin, landlord maintenance services Austin, rental property maintenance Austin, commercial property maintenance Austin',
     longContent: [
       { heading: 'Complete Property Care \u2014 One Trusted Company', body: 'Why juggle 5 vendors when one team can keep your entire property in shape? Our property maintenance plans cover lawn care, landscape care, seasonal cleanups, tree and shrub trimming, leaf removal, and storm cleanup \u2014 with consistent crews and reliable scheduling.' },
-      { heading: 'Residential Property Maintenance', body: 'Routine and seasonal maintenance for Austin homeowners who want their property looking its best without lifting a finger.' },
-      { heading: 'Commercial Property Maintenance', body: 'HOAs, multi-family, retail, and small office properties. We offer scheduled service contracts with reliable invoicing and crew uniforms.' },
+      { heading: 'Residential Property Maintenance', body: 'Routine and seasonal maintenance for Austin homeowners who want their property looking its best without lifting a finger — lawn care, beds, trimming, leaf removal, and cleanups on a schedule that fits the season.' },
+      { heading: 'Commercial Property Maintenance', body: 'HOAs, multi-family, retail, and small office properties. We offer recurring maintenance contracts with punch lists, seasonal packages, a single point of contact, and reliable invoicing — one crew for the whole property, scheduled around your tenants and your calendar.' },
+      { heading: 'For Landlords & Property Managers', body: 'Rental portfolios need a vendor who answers, shows up, and documents the work. We coordinate recurring maintenance around turnovers and lease dates, keep one point of contact for the whole portfolio, and provide photo documentation on request. Tell us how many doors you manage and we will discuss a maintenance plan.' },
       { heading: 'Seasonal Cleanups', body: 'Spring cleanups to wake your landscape from winter, fall cleanups to prep beds for cooler months, and storm response when Mother Nature gets rough.' },
     ],
     faqs: [
@@ -217,10 +231,11 @@ export const SERVICE_SEO = {
   'cleaning': {
     metaTitle: 'Cleaning Services Austin TX | Maintain It Bandits LLC',
     metaDesc: 'Move-in, move-out, deep cleaning and specialty cleanup in Austin TX — licensed and insured crews, free estimates for your property.',
-    keywords: 'move out cleaning Austin TX, deep cleaning Austin, move in cleaning Austin, rodent cleanup Austin',
+    keywords: 'move out cleaning Austin TX, deep cleaning Austin, move in cleaning Austin, Airbnb turnover cleaning Austin, rodent cleanup Austin',
     longContent: [
       { heading: 'Move-In & Move-Out Cleaning You Can Trust', body: 'Whether you\u2019re moving into your dream home or trying to get your deposit back, our cleaning crews do the deep work \u2014 inside cabinets, inside appliances, baseboards, blinds, light fixtures, and every corner most people forget.' },
       { heading: 'Deep Cleaning for Austin Homes', body: 'Top-to-bottom cleans that include scrubbing of kitchens, bathrooms, floors, baseboards, fixtures, and high-touch surfaces.' },
+      { heading: 'For Landlords & Airbnb Hosts', body: 'Between tenants, a move-out clean is the first step of every turn — we clean kitchens, bathrooms, floors, and fixtures so the unit is ready to show. For Airbnb and short-term rental hosts, we handle turnover cleans on your changeover schedule, with the same scope every time so guests walk into a consistently clean space.' },
       { heading: 'Rodent Droppings and Specialty Cleanup', body: 'Rodent droppings can require special precautions. Describe the affected area and conditions when you request an estimate so safety requirements, appropriate methods and the scope of work can be discussed.' },
       { heading: 'Planning Your Cleaning Request', body: 'Tell us which rooms and surfaces need attention, your desired date and any requests for supplies or products. The work and schedule depend on the agreed scope and availability.' },
     ],
@@ -451,6 +466,14 @@ export const SERVICE_SEO = {
         body: 'We wash concrete driveways, sidewalks, patios, pool decks, garage floors, brick and stone walls, wood and vinyl fencing, and exterior siding. We also offer driveway degreasing for oil stains and algae treatment for persistently slippery surfaces.',
       },
       {
+        heading: 'What Affects Your Pressure Washing Quote',
+        body: 'A pressure washing quote depends on the surfaces, their size, and their condition: a driveway and a two-story house are different jobs. The material matters too — concrete, pavers, wood, vinyl, and brick each need a different approach. Share what needs cleaning and its approximate size and we will discuss a quote for your property.',
+      },
+      {
+        heading: 'What Can and Can\u2019t Be High-Pressure Washed',
+        body: 'Concrete driveways, walkways, patios, pool decks, and garage floors take high pressure well. Painted wood siding, stucco, old or damaged mortar, windows, and roof shingles do not — high pressure can strip paint, crack stucco, blast out mortar, break window seals, and strip shingle granules. Those surfaces get a soft wash instead: lower pressure with a cleaning solution matched to the material.',
+      },
+      {
         heading: 'How Often Should You Pressure Wash in Austin?',
         body: 'For most Austin homes, once a year in spring is the sweet spot - right before outdoor entertaining season. Driveways and patios under heavy tree cover or facing north may need cleaning twice a year due to faster algae and mold growth.',
       },
@@ -465,9 +488,11 @@ export const SERVICE_SEO = {
   'make-ready-services': {
     metaTitle: 'Make Ready Services Austin TX | Maintain It Bandits LLC',
     metaDesc: 'Rental make-ready services for Austin-area landlords and property managers. Discuss cleaning, touch-ups, haul-off and exterior work for your rental.',
-    keywords: 'make ready services Austin TX, rental make ready Austin, make ready cleaning, landlord services Austin, property manager make ready',
+    keywords: 'make ready services Austin TX, apartment make ready Austin, unit turns Austin, rental make ready Austin, property manager make ready',
     longContent: [
       { heading: 'Make-Ready Work for Austin Rental Properties', body: 'Preparing a rental for the next tenant starts with a clear scope. Tell us what needs cleaning, touch-ups, haul-off or exterior attention, and share your property type and desired date. We will respond within 24 hours to discuss your request.' },
+      { heading: 'What a Make-Ready Scope Covers', body: 'A typical make-ready scope covers deep cleaning (kitchen, bathrooms, floors, appliances), paint touch-ups and minor repairs, junk and debris haul-off, and exterior work (mowing, beds, debris removal, pressure washing where needed) — finished with a final walkthrough and photos. Share your checklist and we will confirm what is included before work starts.' },
+      { heading: 'For Property Managers', body: 'One point of contact, one invoice, and recurring scheduling for the whole portfolio. Send your checklist once and we scope each unit on its own, schedule the work as a batch, and document the finished turn with photos. Ask about volume pricing for portfolios — share the number of units and locations to discuss it.' },
       { heading: 'For Property Managers and Landlords', body: 'Send your make-ready checklist, or describe the work you would like quoted. If you manage multiple units, include the number of properties, locations and requested dates so availability and scope can be discussed.' },
       { heading: 'Serving Greater Austin', body: 'We consider make-ready requests across the Austin metro area and nearby communities, generally within about 50 miles of Austin. Contact us to confirm your location and availability.' },
       { heading: 'A Quote for Your Property', body: 'Every rental has different needs. Pricing and timing depend on the work requested, property condition, location and availability. Maintain It Bandits LLC is fully licensed and insured.' },
@@ -483,15 +508,18 @@ export const SERVICE_SEO = {
   'tenant-turnover-services': {
     metaTitle: 'Tenant Turnover Austin TX | Maintain It Bandits LLC',
     metaDesc: 'Tenant turnover work for Austin-area landlords and property managers. Share your checklist, locations and desired dates for a custom quote.',
-    keywords: 'tenant turnover services Austin TX, rental turnover Austin, apartment turnover, property management turnover Austin',
+    keywords: 'tenant turnover services Austin TX, unit turns Austin TX, apartment turnover Austin, rental turnover Austin, property management turnover Austin',
     longContent: [
       { heading: 'Plan Your Next Rental Turnover', body: 'Between tenants, a rental may need interior cleaning, touch-ups, debris removal or exterior attention. Share the work you need and your desired date so we can discuss the project and a custom quote.' },
+      { heading: 'How a Turn Works', body: 'A turn follows the same sequence every time: trash-out and debris removal first, then repairs and paint touch-ups, then a deep clean, then exterior work — and a final walkthrough with photos before the unit goes back on the market. Each step is scoped from your checklist, so nothing is missed and nothing is done twice.' },
       { heading: 'For Property Managers and Rental Owners', body: 'We welcome requests from landlords and property managers. Include your checklist, property location and number of units, along with any access or reporting requirements.' },
       { heading: 'Austin and Nearby Communities', body: 'We consider requests across the Austin metro area and surrounding areas, generally within about 50 miles of Austin. Ask us to confirm availability for your property.' },
       { heading: 'Scope and Scheduling', body: 'The work, price and schedule depend on the property and availability. Maintain It Bandits LLC is fully licensed and insured, and we respond within 24 hours.' },
     ],
     faqs: [
       { q: 'What are tenant turnover services?', a: 'Tenant turnover work helps prepare a property between occupants. The requested scope may include cleaning, touch-ups, haul-off and exterior work.' },
+      { q: 'What should I send to get a turnover quote?', a: 'Your checklist, the property location and unit number, the number of units, access details, and your target ready date. Photos of the current condition help us scope accurately without a second visit.' },
+      { q: 'Do you document the finished turn?', a: 'Yes — we photograph the finished unit at walkthrough so you can show owners or list the property with confidence. Ask for photos or a report when you request the quote.' },
       { q: 'How long will my turnover take?', a: 'Tell us your desired date. The schedule depends on the work requested and availability; we respond within 24 hours to discuss your request.' },
       { q: 'Can I request work for multiple units?', a: 'Yes. Include the number of units, locations, checklist and requested dates so we can discuss the work and availability.' },
       { q: 'How is the work priced?', a: 'Each project is quoted based on its location, condition, requested work and timing.' },

@@ -25,8 +25,8 @@ const Home = () => {
     <div>
       <SEO
         title="Lawn Care & Home Services Austin TX | Maintain It Bandits"
-        description="Interior and exterior painting, lawn care, landscaping, cleaning and make-ready services in greater Austin. Free estimates. Licensed and insured."
-        keywords="interior painting Austin TX, exterior painting Austin, lawn care Austin TX, landscaping Austin, make ready services Austin TX, tenant turnover Austin"
+        description="Property maintenance, lawn care, landscaping, cleaning and make-ready services in greater Austin. Free estimates. Licensed and insured."
+        keywords="property maintenance Austin TX, lawn care Austin TX, landscaping Austin, make ready services Austin TX, tenant turnover Austin, apartment make ready Austin, interior painting Austin TX"
         path="/"
         image={HERO_IMAGE}
       />
@@ -48,11 +48,12 @@ const Home = () => {
           <div className="flex flex-col items-center text-center fade-in">
             <Badge icon={LinkIcon}>Austin TX&apos;s One-Stop Home Service Shop</Badge>
             <h1 className="font-serif text-5xl md:text-7xl text-white mt-7 leading-[1.05]">
-              One Call for<br />
-              <span className="text-green-400 italic">All Your Home Needs</span>
+              Property Maintenance,<br />
+              <span className="text-green-400 italic">Lawn Care &amp; Home Services</span><br />
+              in Austin, TX
             </h1>
             <p className="text-neutral-300 max-w-2xl mt-7 text-base md:text-lg leading-relaxed">
-              From lawn care and landscaping to interior and exterior painting, make readys, tenant turnovers, and deep cleaning — Maintain It Bandits LLC helps care for your Austin-area home or rental. Licensed, insured, and ready to discuss your project.
+              One crew for property maintenance, lawn care, landscaping, painting, make-readys, tenant turnovers, and deep cleaning — serving Austin-area homeowners, landlords, and property managers. Licensed, insured, and ready to discuss your project.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 mt-9">
               <Link to="/contact" className="btn-green inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold">
@@ -61,6 +62,19 @@ const Home = () => {
               <a href={`tel:${COMPANY.phoneRaw}`} className="btn-dark inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold">
                 <Phone size={18} className="text-green-400" /> {COMPANY.phone}
               </a>
+            </div>
+            {/* HOMEOWNER / PM SPLIT — two quote paths above the fold */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-9 max-w-3xl mx-auto text-left">
+              <div className="bg-white/5 border border-white/10 rounded-2xl p-6">
+                <div className="text-white font-semibold text-lg">Homeowners</div>
+                <p className="text-neutral-300 text-sm mt-2 leading-relaxed">Lawn care, painting, cleaning and more for your home — one crew, one call.</p>
+                <Link to="/contact" className="mt-4 inline-flex items-center gap-2 text-green-400 font-medium text-sm">Request an estimate <ArrowRight size={16} /></Link>
+              </div>
+              <div className="bg-white/5 border border-white/10 rounded-2xl p-6">
+                <div className="text-white font-semibold text-lg">Landlords &amp; Property Managers</div>
+                <p className="text-neutral-300 text-sm mt-2 leading-relaxed">Unit turns, make-readys, and <Link to="/services/property-maintenance" className="text-green-400 hover:underline">recurring property maintenance</Link> for your rentals — photo-documented, per-unit pricing.</p>
+                <Link to="/contact?service=make-ready-services" className="mt-4 inline-flex items-center gap-2 text-green-400 font-medium text-sm">Request a make-ready quote <ArrowRight size={16} /></Link>
+              </div>
             </div>
           </div>
         </div>
@@ -255,13 +269,16 @@ const Home = () => {
         <div className="max-w-6xl mx-auto px-5 lg:px-8 text-center">
           <Badge icon={MapPin}>Service Areas</Badge>          <h2 className="font-serif text-4xl md:text-5xl text-white mt-5">Serving Greater Austin TX</h2>
           <p className="text-neutral-400 max-w-2xl mx-auto mt-5">
-            Maintain It Bandits LLC provides lawn care, landscaping, cleaning, and home services throughout the Austin metro area.
+            Maintain It Bandits LLC provides lawn care, landscaping, cleaning, and home services throughout the Austin metro area — and in nearby communities including Manor, Buda, Kyle, Jarrell, Liberty Hill, Elgin, and San Marcos.
           </p>
           <div className="flex flex-wrap justify-center gap-3 mt-9">
             {SERVICE_AREAS.map(a => (
               <Link key={a.slug} to={`/service-areas/${a.slug}`} className="px-5 py-2.5 rounded-full bg-[#0f0f0f] border border-[#1f1f1f] text-neutral-300 hover:text-green-400 hover:border-green-500/40 transition-colors text-sm">{a.name}</Link>
             ))}
           </div>
+          <p className="text-neutral-500 text-sm mt-7">
+            Also serving Manor, Buda, Kyle, Jarrell, Liberty Hill, Elgin, and San Marcos — all within about 50 miles of Austin.
+          </p>
         </div>
       </section>
 

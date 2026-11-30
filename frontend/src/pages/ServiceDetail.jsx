@@ -74,12 +74,12 @@ const ServiceDetail = () => {
   // Blog guides genuinely related to this service — same map as the city
   // pages, plus the rental services (which the city pages divert elsewhere).
   const RELATED_GUIDES = {
-    'lawn-mowing': ['winter-lawn-care-austin-texas-dormant-grass', 'when-to-plant-st-augustine-grass-austin', 'bermuda-vs-st-augustine-vs-zoysia-austin'],
+    'lawn-mowing': ['when-to-mow-st-augustine-grass-austin', 'when-to-plant-st-augustine-grass-austin', 'bermuda-vs-st-augustine-vs-zoysia-austin', 'austin-lawn-watering-schedule-monthly-guide', 'how-much-does-lawn-care-cost-austin-tx'],
     'landscaping': ['best-native-texas-plants-low-maintenance-landscape', 'curb-appeal-before-listing-austin-tx'],
     'fertilization': ['fall-lawn-care-checklist-central-texas', 'spring-lawn-care-guide-austin-texas'],
     'sod-installation': ['when-to-plant-st-augustine-grass-austin', 'bermuda-vs-st-augustine-vs-zoysia-austin'],
     'property-maintenance': ['austin-rental-make-ready-checklist-landlords', 'curb-appeal-before-listing-austin-tx'],
-    'cleaning': ['move-out-cleaning-checklist-austin-tx', 'deep-cleaning-vs-regular-cleaning-austin-tx', 'how-much-does-house-cleaning-cost-austin-tx'],
+    'cleaning': ['move-out-cleaning-checklist-austin-tx', 'move-in-cleaning-service-austin-tx', 'deep-cleaning-vs-regular-cleaning-austin-tx', 'how-much-does-house-cleaning-cost-austin-tx'],
     'mulching': ['mulching-guide-austin-texas-when-how-much'],
     'mulch-rock-installation': ['mulching-guide-austin-texas-when-how-much', 'best-native-texas-plants-low-maintenance-landscape'],
     'seasonal-cleanup': ['fall-lawn-care-checklist-central-texas', 'winter-lawn-care-austin-texas-dormant-grass'],

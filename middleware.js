@@ -45,6 +45,7 @@ const ROUTES = new Set([
   "/blog/spring-lawn-care-guide-austin-texas",
   "/blog/tenant-turnover-timeline-austin-tx",
   "/blog/what-landlords-should-inspect-between-tenants",
+  "/blog/when-to-mow-st-augustine-grass-austin",
   "/blog/when-to-plant-st-augustine-grass-austin",
   "/blog/winter-lawn-care-austin-texas-dormant-grass",
   "/bundles",
