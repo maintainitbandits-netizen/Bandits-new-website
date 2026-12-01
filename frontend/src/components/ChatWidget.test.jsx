@@ -271,4 +271,135 @@ describe('ChatWidget', () => {
     expect(fetchMock).not.toHaveBeenCalled();
     teardown(t);
   });
+
+  test('free-form message with a phone offers to send it, and never calls the AI', async () => {
+    const t = setup();
+    openChat(t.container);
+    await flush();
+    typeAndSend(t.container, 'Mike 9049049044');
+    await flush();
+    expect(panelText(t.container)).toMatch(/I can send that number to the team/);
+    expect(panelText(t.container)).toMatch(/Want me to send it now/);
+    expect(panelText(t.container)).toMatch(/Yes, send it/);
+    expect(panelText(t.container)).toMatch(/No, just my question/);
+    // Nothing has been sent anywhere yet — no AI call, no Formspree call.
+    expect(fetchMock).not.toHaveBeenCalled();
+    teardown(t);
+  });
+
+  test('confirming the free-form offer submits to Formspree with the transcript', async () => {
+    fetchMock.mockResolvedValue({ ok: true, json: async () => ({}) });
+    const t = setup();
+    openChat(t.container);
+    await flush();
+    typeAndSend(t.container, 'Mike 9049049044');
+    await flush();
+    clickChoice(t.container, 'Yes, send it');
+    await flush();
+
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    const [url, opts] = fetchMock.mock.calls[0];
+    expect(url).toBe(FORMSPREE_ENDPOINT);
+    expect(opts.method).toBe('POST');
+    const payload = JSON.parse(opts.body);
+    expect(payload.name).toBe('Mike');
+    expect(payload.phone).toBe('9049049044');
+    expect(payload.email).toBe('');
+    expect(payload.service).toBe('Callback request (from chat)');
+    expect(payload.service_needed).toBe('Callback request (from chat)');
+    expect(payload.city).toBe('');
+    expect(payload.message).toBe('Mike 9049049044');
+    expect(payload.timeline).toBe('');
+    expect(payload.sms_permission).toBe('No');
+    expect(payload.source).toBe('website-chat');
+    expect(payload.page_url).toBeTruthy();
+    expect(payload.transcript).toMatch(/Mike 9049049044/);
+    expect(payload.transcript.length).toBeLessThanOrEqual(2000);
+    expect(payload._subject).toBe('New Website Chat Lead — Callback request (from chat)');
+    expect(gtagMock).toHaveBeenCalledWith('event', 'chat_lead_completed', expect.objectContaining({ lead_type: 'freeform' }));
+    expect(panelText(t.container)).toMatch(/your request is in/);
+    teardown(t);
+  });
+
+  test('declining the free-form offer falls through to the AI path', async () => {
+    fetchMock.mockResolvedValue({
+      ok: true,
+      json: async () => ({ reply: 'Happy to help — what do you need done?' }),
+    });
+    const t = setup();
+    openChat(t.container);
+    await flush();
+    typeAndSend(t.container, 'Mike 9049049044');
+    await flush();
+    expect(panelText(t.container)).toMatch(/Want me to send it now/);
+    clickChoice(t.container, 'No, just my question');
+    await flush(5);
+    // Only the AI was called — nothing went to Formspree.
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    expect(fetchMock.mock.calls[0][0]).toBe('/api/chat');
+    expect(panelText(t.container)).toMatch(/Happy to help/);
+    expect(panelText(t.container)).not.toMatch(/your request is in/);
+    teardown(t);
+  });
+
+  test('free-form submit failure shows a retry and the retry sends the same details', async () => {
+    fetchMock
+      .mockRejectedValueOnce(new Error('network down'))
+      .mockResolvedValue({ ok: true, json: async () => ({}) });
+    const t = setup();
+    openChat(t.container);
+    await flush();
+    typeAndSend(t.container, 'Mike 9049049044');
+    await flush();
+    clickChoice(t.container, 'Yes, send it');
+    await flush();
+    expect(panelText(t.container)).toMatch(/didn't go through/);
+    expect(panelText(t.container)).toMatch(/Try sending again/);
+    clickChoice(t.container, 'Try sending again');
+    await flush();
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+    expect(fetchMock.mock.calls[1][0]).toBe(FORMSPREE_ENDPOINT);
+    const payload = JSON.parse(fetchMock.mock.calls[1][1].body);
+    expect(payload.name).toBe('Mike');
+    expect(payload.phone).toBe('9049049044');
+    expect(payload.service_needed).toBe('Callback request (from chat)');
+    expect(panelText(t.container)).toMatch(/your request is in/);
+    teardown(t);
+  });
+
+  test('free-form message without a phone goes to the AI path unchanged', async () => {
+    fetchMock.mockResolvedValue({
+      ok: true,
+      json: async () => ({ reply: 'We can take a look at that gate latch.' }),
+    });
+    const t = setup();
+    openChat(t.container);
+    await flush();
+    typeAndSend(t.container, 'Can you fix my fence gate latch?');
+    await flush(5);
+    expect(panelText(t.container)).not.toMatch(/send that number to the team/);
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    expect(fetchMock.mock.calls[0][0]).toBe('/api/chat');
+    expect(panelText(t.container)).toMatch(/gate latch/);
+    teardown(t);
+  });
+
+  test('a ZIP+4 is not mistaken for a phone number', async () => {
+    const t = setup();
+    openChat(t.container);
+    await flush();
+    typeAndSend(t.container, 'My zip is 78753-1234, do you serve there?');
+    await flush();
+    expect(panelText(t.container)).not.toMatch(/send that number to the team/);
+    expect(fetchMock).not.toHaveBeenCalled();
+    teardown(t);
+  });
+
+  test('API system prompt forbids falsely confirming received details', () => {
+    // The server prompt is the backstop: even if the widget ever sends a
+    // phone-bearing message to /api/chat, the AI must not claim it was saved.
+    const chatApi = require('../../api/chat');
+    expect(chatApi.SYSTEM_PROMPT).toMatch(/NEVER claim a visitor's name, phone number, email or other details were saved, recorded, sent or received/);
+    expect(chatApi.SYSTEM_PROMPT).toMatch(/only reach the team if the visitor uses the free-estimate flow/);
+  });
 });

@@ -336,3 +336,48 @@ export function normalizePhone(raw) {
   const digits = String(raw || '').replace(/\D/g, '');
   return digits.length >= 7 ? digits : '';
 }
+
+// ---------------------------------------------------------------------------
+// Free-form contact capture — the fix for the "We've got your number" bug.
+//
+// A visitor who drops a name + phone as a plain chat message (e.g. "Mike
+// 9049049044") used to get that text sent to the AI as a question, and the
+// AI would invent a confirmation ("We've got your number…") while nothing
+// was ever sent to the team. extractFreeformContact spots that case BEFORE
+// the message reaches the AI so the widget can offer to send the details
+// for real (see ChatWidget.jsx: pendingContact).
+//
+// Returns { name, phone, originalText } or null when no phone is present.
+// The phone regex needs a 7+ digit run bounded by non-digits, so a ZIP+4
+// ("78753-1234") or a short number ("1200 sq ft") does not false-positive.
+// The name is only taken when what is left after removing the phone is
+// plain name words ("Mike") or a "my name is …" phrase — anything else
+// (a sentence, an address, a question) leaves name blank and the team
+// still gets the visitor's exact words as the message.
+// ---------------------------------------------------------------------------
+
+const PHONE_CANDIDATE_RE = /(?<!\d)(?:\+?1[\s.\-]?)?(?:\(?\d{3}\)?[\s.\-]?)?\d{3}[\s.\-]?\d{4}(?!\d)/;
+const LEADING_GREETING_RE = /^(hi|hello|hey|good\s+(morning|afternoon|evening)|yo)\b[,\s]*/i;
+const NAME_WORD_RE = /^[A-Za-z][A-Za-z'’-]*$/;
+
+export function extractFreeformContact(rawText) {
+  const text = String(rawText || '');
+  const match = text.match(PHONE_CANDIDATE_RE);
+  if (!match) return null;
+  const phone = normalizePhone(match[0]);
+  // Never intercept the business's own number typed back at us.
+  if (!phone || phone === CHAT_PHONE_RAW) return null;
+  const rest = (text.slice(0, match.index) + text.slice(match.index + match[0].length))
+    .replace(/[,\s]+/g, ' ')
+    .replace(LEADING_GREETING_RE, '')
+    .trim();
+  let name = '';
+  const words = rest ? rest.split(' ') : [];
+  if (words.length >= 1 && words.length <= 3 && rest.length <= 40 && words.every((w) => NAME_WORD_RE.test(w))) {
+    name = rest;
+  } else {
+    const said = rest.match(/\bmy name is ([A-Za-z][A-Za-z'’-]*)(?: ([A-Za-z][A-Za-z'’-]*))?/i);
+    if (said) name = [said[1], said[2]].filter(Boolean).join(' ');
+  }
+  return { name, phone, originalText: text.trim() };
+}

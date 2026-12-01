@@ -39,6 +39,7 @@ import {
   trackChatEvent,
   condenseTranscript,
   normalizePhone,
+  extractFreeformContact,
 } from '../data/chatKnowledge';
 import { FORMSPREE_ENDPOINT } from '../data/quote';
 
@@ -111,6 +112,7 @@ export default function ChatWidget() {
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState('');
   const [flow, setFlow] = useState(null); // { type: 'qualify'|'commercial', step: number, data: {} }
+  const [pendingContact, setPendingContact] = useState(null); // { name, phone, originalText } — free-form details awaiting a Yes/No to send
   const [sending, setSending] = useState(false);
   const [aiTurns, setAiTurns] = useState(0);
   const [hours] = useState(() => getHoursStatus());
@@ -366,6 +368,72 @@ export default function ChatWidget() {
     }
   };
 
+  // ---- free-form contact capture -------------------------------------------
+  // BUG FIX (Mon Nov 30, 2026): a visitor who typed a name + phone as a
+  // plain chat message ("Mike 9049049044") got an AI reply claiming "We've
+  // got your number" while NOTHING was ever sent — the free-form path never
+  // submitted anything. Now a message containing a phone number is
+  // intercepted in handleText (below) and the visitor is offered a real
+  // send; only a Yes here posts to Formspree, with the same payload shape
+  // as the guided submitLead() above.
+
+  const submitFreeformContact = async () => {
+    if (!pendingContact || sending) return;
+    const { name, phone, originalText } = pendingContact;
+    const firstName = (name || '').split(' ')[0] || 'there';
+    setSending(true);
+    const payload = {
+      name,
+      phone,
+      email: '',
+      service: 'Callback request (from chat)',
+      service_needed: 'Callback request (from chat)',
+      city: '',
+      zip: '',
+      message: originalText,
+      timeline: '',
+      sms_permission: 'No',
+      source: 'website-chat',
+      page_url: typeof window !== 'undefined' ? window.location.href : '',
+      transcript: condenseTranscript(messages),
+      _subject: 'New Website Chat Lead — Callback request (from chat)',
+    };
+    try {
+      const res = await fetch(FORMSPREE_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      if (!res.ok) throw new Error(`Formspree ${res.status}`);
+      trackChatEvent('chat_lead_completed', { lead_type: 'freeform' });
+      setPendingContact(null);
+      push(
+        makeMsg(
+          'assistant',
+          `Thanks, ${firstName} — your request is in. The team follows up ${hours.open ? 'usually within 24 hours' : 'during business hours (Mon–Fri 7–5, Sat–Sun 9–5)'}.\n\nNeed us sooner? Call or text ${CHAT_PHONE_DISPLAY}.`,
+          { links: [{ label: `Call ${CHAT_PHONE_DISPLAY}`, href: `tel:${CHAT_PHONE_RAW}` }] }
+        )
+      );
+    } catch (e) {
+      push(
+        makeMsg(
+          'assistant',
+          `Sorry — that didn't go through just now. Your details are safe here; please call or text us at ${CHAT_PHONE_DISPLAY} and we'll take it from there, or try sending again.`,
+          { choices: [{ label: 'Try sending again', value: '__submit', action: 'sendContact' }] }
+        )
+      );
+      // Keep pendingContact so "Try sending again" retries with the same details.
+    } finally {
+      setSending(false);
+    }
+  };
+
+  const declineFreeformContact = () => {
+    const original = pendingContact?.originalText;
+    setPendingContact(null);
+    if (original) answerQuestion(original);
+  };
+
   // ---- free-form questions -------------------------------------------------
 
   const askAI = async (history) => {
@@ -439,12 +507,49 @@ export default function ChatWidget() {
       advanceFlow(value);
       return;
     }
+    // Awaiting a Yes/No on sending free-form contact details (see below):
+    // a typed yes/no counts the same as tapping the chip.
+    if (pendingContact) {
+      if (/^(yes|yeah|yep|yup|sure|ok|okay|please do|send it|go ahead)$/i.test(value)) {
+        submitFreeformContact();
+        return;
+      }
+      if (/^(no|nope|not now|don't|do not|never mind|nevermind)$/i.test(value)) {
+        declineFreeformContact();
+        return;
+      }
+    }
+    // No active guided flow: a message containing a phone number is a
+    // contact handoff, not a question. Offer to send it to the team for
+    // real — never let the AI answer it as a plain question, or it will
+    // invent a confirmation that nothing was sent.
+    const contact = extractFreeformContact(value);
+    if (contact) {
+      setPendingContact(contact);
+      push(
+        makeMsg('assistant', 'Got it — I can send that number to the team so they can reach out. Want me to send it now?', {
+          choices: [
+            { label: 'Yes, send it', value: '__send_contact', action: 'sendContact' },
+            { label: 'No, just my question', value: '__no_contact', action: 'declineContact' },
+          ],
+        })
+      );
+      return;
+    }
     answerQuestion(value);
   };
 
   const handleChoice = (choice) => {
     if (choice.action === 'submit') {
       submitLead();
+      return;
+    }
+    if (choice.action === 'sendContact') {
+      submitFreeformContact();
+      return;
+    }
+    if (choice.action === 'declineContact') {
+      declineFreeformContact();
       return;
     }
     if (choice.action === 'reset') {

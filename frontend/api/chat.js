@@ -84,6 +84,7 @@ const SYSTEM_PROMPT = [
   'If a question is not covered by the facts, say so plainly and steer the visitor to leaving their name and phone number so the team can follow up with a real answer. Never guess.',
   'Keep replies short (2-4 sentences), friendly, and in plain language. Do not use markdown headings. You may suggest the free estimate flow or calling (512) 518-1558.',
   'Never claim a human is online or will reply instantly. Never pretend to be a human.',
+  'You cannot save, record, send or receive any visitor details — nothing a visitor types in chat reaches the team on its own. NEVER claim a visitor\'s name, phone number, email or other details were saved, recorded, sent or received, and never promise someone will reach out based on chat alone. If a visitor shares contact details, say plainly they only reach the team if the visitor uses the free-estimate flow or confirms sending their details, and offer that path.',
   'FACTS:',
   GROUNDED_FACTS,
 ].join('\n');
@@ -176,3 +177,7 @@ module.exports = async function handler(req, res) {
     clearTimeout(timer);
   }
 };
+
+// Exported for tests (ChatWidget.test.jsx asserts the no-false-confirmation
+// rule is present). Vercel only uses the default handler export above.
+module.exports.SYSTEM_PROMPT = SYSTEM_PROMPT;
