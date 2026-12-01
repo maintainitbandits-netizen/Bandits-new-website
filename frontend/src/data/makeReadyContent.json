@@ -63,6 +63,12 @@
       "features": ["Share your property list and checklist", "Discuss each unit's scope", "Plan around your requested dates"]
     }
   ],
+  "hubChecklist": [
+    { "title": "Make-ready: the scope", "items": ["Deep clean throughout the unit", "Touch-ups and minor repairs", "Haul-off and exterior tidy"] },
+    { "title": "Turnover: the sequence", "items": ["Trash-out and debris removal first", "Repairs and paint, then deep clean", "Final walkthrough with photos"] },
+    { "title": "For several units", "items": ["One checklist per unit", "Dates lined up together", "One point of contact"] },
+    { "title": "What to send us", "items": ["Property location and type", "Your checklist, if you have one", "Target ready date"] }
+  ],
   "checklist": [
     { "title": "Interior Cleaning", "items": ["Kitchens and bathrooms", "Floors, surfaces and baseboards", "Appliance cleaning"] },
     { "title": "Touch-Ups & Punch Lists", "items": ["Paint and wall touch-ups", "Minor repairs to discuss", "Items from your own checklist"] },
@@ -75,11 +81,11 @@
     { "step": "03", "title": "Plan the work", "text": "Once the scope and schedule are agreed, we can plan the make-ready around your property." }
   ],
   "faqs": [
-    { "q": "What is a rental make-ready?", "a": "A make-ready is work to prepare a rental property for its next tenant. Depending on the property, that can include cleaning, touch-ups, debris removal and exterior work. The scope is discussed for each project." },
-    { "q": "How much does a make-ready cost?", "a": "Pricing depends on the property's size and condition, the requested work, location and timing. Tell us about the project and request a custom quote." },
-    { "q": "How soon can the work be done?", "a": "Tell us your desired completion date when you contact us. We respond within 24 hours; the work schedule depends on the scope and availability." },
-    { "q": "Can property managers send a checklist or request work on multiple units?", "a": "Yes. Share your checklist, the number of units, locations and requested dates so we can discuss the project and availability." },
-    { "q": "What cities do you cover?", "a": "We consider projects in Austin, Hutto, Taylor, Round Rock, Pflugerville, Manor, Jarrell and other nearby communities, generally within about 50 miles of Austin. Contact us to confirm your location." },
-    { "q": "Are you licensed and insured?", "a": "Yes. Maintain It Bandits LLC is fully licensed and insured." }
+    { "q": "Which service fits my situation — make-ready or tenant turnover?", "a": "They are two ways into the same work. Make-ready services are the scope: everything that can be included to prepare a rental, from cleaning and touch-ups to haul-off and exterior work. Tenant turnover services are the sequence: the step-by-step order a turn follows, from trash-out to the final walkthrough with photos. If you know what needs doing, start with make-ready; if you want the process laid out, start with turnover." },
+    { "q": "How fast can a turn be scheduled?", "a": "Tell us your target ready date when you get in touch. We respond within 24 hours, and the schedule depends on the scope and availability — a single unit usually moves faster than several turning over in the same week." },
+    { "q": "What should I have ready before I ask for a quote?", "a": "The property location and type, the work you would like done, and your target date. Your own checklist helps if you have one, and photos of the current condition help us scope the work without a second visit. For several units, include the number of properties and their locations." },
+    { "q": "Can you handle several units turning over at once?", "a": "Yes. Send the locations, dates, and a checklist for each unit and we line the work up in an order that keeps every unit on schedule. If one unit needs more work than the others, we flag it early so you can adjust the plan." },
+    { "q": "Do you work from my checklist, or build the scope?", "a": "Either. Send your checklist and we scope each unit from it, or describe what needs attention and we build the scope together before work starts. Nothing is fixed until the scope and schedule are agreed." },
+    { "q": "What if the property needs work outside a make-ready scope?", "a": "Tell us about it in your request. Some work is part of a make-ready scope, and some — such as licensed-trade work — needs a separate discussion. We confirm what is included before work starts so there are no surprises." }
   ]
 }

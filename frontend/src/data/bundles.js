@@ -56,8 +56,8 @@ export const BUNDLES = [
     quoteService: 'sod-installation',
     duration: 'Timing discussed per project',
     image: '/gallery/sod-install-after.webp',
-    imageWidth: 1320,
-    imageHeight: 861,
+    imageWidth: 1120,
+    imageHeight: 730,
     imageAlt: 'Front yard after sod installation',
     includes: [
       'Existing turf and weed removal',

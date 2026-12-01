@@ -7,7 +7,7 @@ import Breadcrumbs from '../components/Breadcrumbs';
 import CTASection from '../components/CTASection';
 import BeforeAfterPhoto from '../components/BeforeAfterPhoto';
 import { COMPANY } from '../mock';
-import { srcSetFor, SIZES_CARD, SIZES_FULL } from '../lib/responsiveImage';
+import { srcSetFor, SIZES_CARD, SIZES_ARTICLE } from '../lib/responsiveImage';
 
 // Inline markdown: **bold** and [link text](/path)
 const mdInline = (t) => t
@@ -162,9 +162,9 @@ const BlogPost = () => {
           <span className="flex items-center gap-2"><Clock size={12}/> {post.readTime}</span>
         </div>
         {post.imageLayout === 'before-after' ? (
-          <BeforeAfterPhoto src={post.image} alt={post.imageAlt} caption={post.imageCaption} loading="eager" className="mt-8" width={heroDims?.[0]} height={heroDims?.[1]} />
+          <BeforeAfterPhoto src={post.image} alt={post.imageAlt} caption={post.imageCaption} loading="eager" className="mt-8" width={heroDims?.[0]} height={heroDims?.[1]} sizes={SIZES_ARTICLE} />
         ) : (
-          <img src={post.image} srcSet={srcSetFor(post.image)} sizes={SIZES_FULL} alt={post.imageAlt || post.title} width={heroDims?.[0]} height={heroDims?.[1]} className="w-full rounded-2xl border border-[#1a1a1a] mt-8 aspect-[16/9] object-cover" />
+          <img src={post.image} srcSet={srcSetFor(post.image)} sizes={SIZES_ARTICLE} alt={post.imageAlt || post.title} width={heroDims?.[0]} height={heroDims?.[1]} className="w-full rounded-2xl border border-[#1a1a1a] mt-8 aspect-[16/9] object-cover" />
         )}
         <div className="mt-8">
           {post.content.map(renderBlock)}

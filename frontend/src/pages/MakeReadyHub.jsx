@@ -7,10 +7,10 @@ import {
 import { COMPANY } from '../mock';
 import {
   MAKE_READY_META, MAKE_READY_HEADLINE, MAKE_READY_INTRO, MAKE_READY_PAINTING_CALLOUT, MAKE_READY_AREAS,
-  MAKE_READY_AREA_INTRO, MAKE_READY_PACKAGES, MAKE_READY_CHECKLIST,
+  MAKE_READY_AREA_INTRO, MAKE_READY_PACKAGES, MAKE_READY_HUB_CHECKLIST,
   TURN_TIMELINE, MAKE_READY_AUDIENCES, MAKE_READY_FAQS, MAKE_READY_SPOTLIGHT,
 } from '../data/makeReady';
-import { BUSINESS_SCHEMA_ID } from '../config/site';
+import { BUSINESS_SCHEMA_ID, SERVICE_AREA_TOWNS } from '../config/site';
 import roomCleanupPost from '../data/roomCleanupPost.json';
 import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
@@ -39,7 +39,13 @@ const MakeReadyHub = () => {
         email: COMPANY.email,
         address: { '@type': 'PostalAddress', addressLocality: 'Austin', addressRegion: 'TX', addressCountry: 'US' },
       },
-      areaServed: MAKE_READY_AREAS.map(area => ({ '@type': 'City', name: `${area.name}, TX` })),
+      // Make-ready areas (14, incl. Manor + Jarrell) plus the 5 added towns
+      // not already listed there: Buda, Kyle, Liberty Hill, Elgin, San Marcos.
+      areaServed: [
+        ...MAKE_READY_AREAS.map(area => ({ '@type': 'City', name: `${area.name}, TX` })),
+        ...SERVICE_AREA_TOWNS.filter(t => !MAKE_READY_AREAS.some(a => a.name === t))
+          .map(name => ({ '@type': 'City', name: `${name}, TX` })),
+      ],
       description: MAKE_READY_META.description,
     },
     {
@@ -146,11 +152,11 @@ const MakeReadyHub = () => {
         <div className="max-w-6xl mx-auto px-5 lg:px-8">
           <div className="text-center max-w-2xl mx-auto">
             <Badge>Build your scope</Badge>
-            <h2 className="font-serif text-3xl md:text-5xl text-white mt-5">A practical make-ready checklist</h2>
-            <p className="text-neutral-400 mt-5 leading-relaxed">Use your own checklist or tell us which items you need. Work is subject to the agreed scope.</p>
+            <h2 className="font-serif text-3xl md:text-5xl text-white mt-5">What each service covers at a glance</h2>
+            <p className="text-neutral-400 mt-5 leading-relaxed">Two services, one crew — pick the fit, then tell us about the property. Work is subject to the agreed scope.</p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10">
-            {MAKE_READY_CHECKLIST.map(group => (
+            {MAKE_READY_HUB_CHECKLIST.map(group => (
               <div key={group.title} className="bg-[#0f0f0f] border border-[#222] rounded-2xl p-6">
                 <h3 className="text-white font-semibold text-lg">{group.title}</h3>
                 <ul className="mt-4 space-y-3">{group.items.map(item => <li key={item} className="flex gap-2 text-neutral-400 text-sm leading-relaxed"><Check size={15} className="text-green-400 mt-0.5 shrink-0" />{item}</li>)}</ul>

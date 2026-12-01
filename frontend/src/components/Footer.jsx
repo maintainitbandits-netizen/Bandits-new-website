@@ -62,7 +62,7 @@ const Footer = () => {
         </div>
       </div>
       <div className="border-t border-[#161616] py-6">
-        <div className="max-w-7xl mx-auto px-5 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-3 text-xs text-neutral-500">
+        <div className="max-w-7xl mx-auto px-5 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-3 text-xs text-neutral-400">
           <div>© {new Date().getFullYear()} {COMPANY.name}. All rights reserved.</div>
           <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
             <span>Fully licensed &amp; insured</span>

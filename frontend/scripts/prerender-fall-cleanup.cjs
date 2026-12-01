@@ -109,6 +109,7 @@ const displayDate = new Intl.DateTimeFormat('en-US', {
   month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC',
 }).format(new Date(post.date));
 const article = [
+  '<main>',
   '<article class="max-w-3xl mx-auto px-5 lg:px-8 py-12">',
   '<a href="/blog" class="text-green-400 text-sm hover:underline">Back to Blog</a>',
   `<h1 class="font-serif text-4xl md:text-5xl text-white mt-6 leading-tight">${escapeHtml(post.title)}</h1>`,
@@ -116,6 +117,7 @@ const article = [
   `<img src="${escapeHtml(post.image)}" alt="${escapeHtml(post.imageAlt)}" width="${post.imageWidth}" height="${post.imageHeight}" class="w-full rounded-2xl border border-[#1a1a1a] mt-8 aspect-[16/9] object-cover"/>`,
   `<div class="mt-8">${post.content.map(renderBlock).join('')}</div>`,
   '</article>',
+  '</main>',
 ].join('');
 const root = '<div id="root"></div>';
 if (!html.includes(root)) throw new Error('Built index.html is missing the expected React root');

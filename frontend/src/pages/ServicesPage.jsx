@@ -26,7 +26,11 @@ const ServicesPage = () => (
     </section>
 
     <section className="py-20">
-      <div className="max-w-6xl mx-auto px-5 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="max-w-6xl mx-auto px-5 lg:px-8">
+        <div className="text-center mb-10">
+          <h2 className="chip inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs tracking-widest font-medium uppercase">Our Services</h2>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {SERVICES.map(s => (
           <Link to={`/services/${s.slug}`} key={s.slug} className="svc-card bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group">
             <div className="relative aspect-[4/3] overflow-hidden">
@@ -46,6 +50,7 @@ const ServicesPage = () => (
             </div>
           </Link>
         ))}
+        </div>
       </div>
     </section>
 

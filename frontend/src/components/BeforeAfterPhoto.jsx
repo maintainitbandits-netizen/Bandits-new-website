@@ -1,16 +1,19 @@
 import React from 'react';
-import { srcSetFor, SIZES_FULL } from '../lib/responsiveImage';
+import { srcSetFor, SIZES_CARD_WIDE } from '../lib/responsiveImage';
 
 // This photo is already a side-by-side comparison. Keep its natural aspect
 // ratio so neither half is cropped at narrow viewport widths.
 // width/height default to the room-cleanup comparison (1448x1086); callers
 // with a different image pass its measured dimensions.
-export default function BeforeAfterPhoto({ src, alt, caption, loading = 'lazy', className = '', width = 1448, height = 1086 }) {
+// sizes defaults to the gallery/hub 2-col card slot (560px); BlogPost passes
+// SIZES_ARTICLE for its wider max-w-3xl slot. (Phase 3: was SIZES_FULL,
+// which made browsers fetch the full-width file for a ~560px slot.)
+export default function BeforeAfterPhoto({ src, alt, caption, loading = 'lazy', className = '', width = 1448, height = 1086, sizes = SIZES_CARD_WIDE }) {
   return (
     <figure className={className}>
       <div className="relative overflow-hidden rounded-xl border border-white/10 bg-[#111]">
         <img
-          src={src} srcSet={srcSetFor(src)} sizes={SIZES_FULL}
+          src={src} srcSet={srcSetFor(src)} sizes={sizes}
           alt={alt}
           width={width}
           height={height}

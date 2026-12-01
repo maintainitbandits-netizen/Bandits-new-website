@@ -6,14 +6,25 @@
         <meta name="theme-color" content="#16a34a" />
         <link rel="icon" type="image/png" href="/logo.png" />
         <link rel="apple-touch-icon" href="/logo.png" />
-        <!-- PERF (seo-repair): preload the homepage hero (LCP element) so the browser
-             discovers it at HTML parse time instead of after the JS bundle mounts React.
-             PERF (speed round 4): media-matched — mobile (<=768px) preloads the 480w
-             hero (35 KiB); the emulated Moto G DPR (~2.6x) would otherwise pick the
-             1189w file (251 KiB) out of the srcset for a 412 CSS-px slot. Desktop
-             keeps the 800w/1189w srcset. -->
-        <link rel="preload" as="image" media="(max-width: 768px)" href="/gallery/house-exterior-fresh-mulch-beds-480.webp" fetchpriority="high" />
-        <link rel="preload" as="image" media="(min-width: 769px)" href="/gallery/house-exterior-fresh-mulch-beds.webp" imagesrcset="/gallery/house-exterior-fresh-mulch-beds-800.webp 800w, /gallery/house-exterior-fresh-mulch-beds.webp 1189w" imagesizes="100vw" fetchpriority="high" />
+        <!-- PERF (Phase 3): the homepage-hero preloads used to live here in the
+             shared shell, so EVERY route fetched the homepage hero at high
+             priority (32 KiB wasted on /gallery, /services/*, ...). They now
+             live only in the prerendered homepage HTML — scripts/prerender.js
+             injects them for route "/" — and no other route carries them. -->
+
+        <!-- PERF (Phase 3 — CLS): preload the Playfair Display files (the
+             font-serif headings). Without this, first paint renders headings
+             in the fallback serif and the webfont swap reflows them — on
+             /gallery the H1 reflows from 2 lines to 3, growing the hero by
+             ~48px and pushing the filter bar down (measured CLS 0.156).
+             Preloading puts the real font in place before first paint.
+             crossorigin is REQUIRED for fonts — without it the browser
+             fetches the file twice. The hashes are content hashes of
+             src/fonts/*.woff2 (unchanged across rebuilds); if a font file is
+             ever replaced, update the hashes here — a stale preload just
+             404s and the font still loads via CSS. -->
+        <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/media/playfair-var.2c41744aea0d56938e23.woff2" />
+        <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/media/playfair-var-italic.0f6b59811562fd75f088.woff2" />
 
         <meta data-rh="true" name="description" content="Interior and exterior painting, lawn care, landscaping, cleaning and make-ready services in greater Austin. Free estimates. Licensed and insured." />
         <meta data-rh="true" name="robots" content="index, follow" />
@@ -79,7 +90,14 @@
                 "Lakeway TX",
                 "Dripping Springs TX",
                 "Hutto TX",
-                "Taylor TX"
+                "Taylor TX",
+                "Manor TX",
+                "Buda TX",
+                "Kyle TX",
+                "Jarrell TX",
+                "Liberty Hill TX",
+                "Elgin TX",
+                "San Marcos TX"
             ],
             "openingHoursSpecification": [
                 { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday",    "opens": "07:00", "closes": "17:00" },
@@ -92,7 +110,7 @@
             ],
             "sameAs": [
                 "https://g.page/r/CZxM_wQ9Ku6XEBI",
-                "https://facebook.com/maintainitbandits",
+                "https://www.facebook.com/profile.php?id=61596336434559",
                 "https://instagram.com/maintainitbandits"
             ]
         }

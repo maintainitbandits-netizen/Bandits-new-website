@@ -6,6 +6,7 @@ const path = require('path');
 const appRoot = path.resolve(__dirname, '..');
 const buildDir = path.resolve(process.env.BLOG_BUILD_DIR || path.join(appRoot, 'build'));
 const post = JSON.parse(fs.readFileSync(path.join(appRoot, 'src/data/roomCleanupPost.json'), 'utf8'));
+const { srcsetSizesAttrs, SIZES_ARTICLE } = require('./responsiveImage.cjs');
 const site = 'https://www.maintainitbandits.com';
 const company = 'Maintain It Bandits LLC';
 const url = `${site}/blog/${post.slug}`;
@@ -98,13 +99,15 @@ const displayDate = new Intl.DateTimeFormat('en-US', {
   month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC',
 }).format(new Date(post.date));
 const article = [
+  '<main>',
   '<article class="max-w-3xl mx-auto px-5 lg:px-8 py-12">',
   '<a href="/blog" class="text-green-400 text-sm hover:underline">Back to Blog</a>',
   `<h1 class="font-serif text-4xl md:text-5xl text-white mt-6 leading-tight">${escapeHtml(post.title)}</h1>`,
   `<p class="text-xs text-neutral-500 mt-6">${escapeHtml(post.author)} &middot; ${escapeHtml(displayDate)} &middot; ${escapeHtml(post.readTime)}</p>`,
-  `<figure class="mt-8"><div class="relative overflow-hidden rounded-xl border border-white/10 bg-[#111]"><img src="${escapeHtml(post.image)}" alt="${escapeHtml(post.imageAlt)}" width="1448" height="1086" class="block h-auto w-full"/><span aria-hidden="true" class="absolute left-2 top-2 rounded bg-black/80 px-2 py-1 text-[10px] font-bold uppercase tracking-wider text-white">Before</span><span aria-hidden="true" class="absolute left-1/2 top-2 ml-2 rounded bg-[#76B900] px-2 py-1 text-[10px] font-bold uppercase tracking-wider text-black">After</span></div><figcaption class="mt-3 text-xs leading-relaxed text-neutral-400">${escapeHtml(post.imageCaption)}</figcaption></figure>`,
+  `<figure class="mt-8"><div class="relative overflow-hidden rounded-xl border border-white/10 bg-[#111]"><img src="${escapeHtml(post.image)}"${srcsetSizesAttrs(post.image, post.imageWidth, SIZES_ARTICLE)} alt="${escapeHtml(post.imageAlt)}" width="1448" height="1086" class="block h-auto w-full"/><span aria-hidden="true" class="absolute left-2 top-2 rounded bg-black/80 px-2 py-1 text-[10px] font-bold uppercase tracking-wider text-white">Before</span><span aria-hidden="true" class="absolute left-1/2 top-2 ml-2 rounded bg-[#76B900] px-2 py-1 text-[10px] font-bold uppercase tracking-wider text-black">After</span></div><figcaption class="mt-3 text-xs leading-relaxed text-neutral-400">${escapeHtml(post.imageCaption)}</figcaption></figure>`,
   `<div class="mt-8">${post.content.map(renderBlock).join('')}</div>`,
   '</article>',
+  '</main>',
 ].join('');
 const root = '<div id="root"></div>';
 if (!html.includes(root)) throw new Error('Built index.html is missing the expected React root');

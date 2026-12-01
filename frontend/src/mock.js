@@ -119,8 +119,8 @@ export const SERVICES = [
     short: 'Fresh sod installation with premium grass varieties suited for Austin TX climate \u2014 Bermuda, St. Augustine, and Zoysia.',
     image: '/gallery/sod-install-after.webp',
     imageAlt: 'Front yard after sod installation',
-    imageWidth: 1320,
-    imageHeight: 861,
+    imageWidth: 1120,
+    imageHeight: 730,
     description: 'Get an instant lawn with our professional sod installation service. We prepare the soil, install fresh sod, and provide care instructions so your new lawn thrives from day one.',
     included: [
       'Site preparation & grading',

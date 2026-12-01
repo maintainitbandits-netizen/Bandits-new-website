@@ -16,6 +16,7 @@ import RentalCityDetail from './RentalCityDetail';
 import CTASection from '../components/CTASection';
 import ServiceImageDisclosure from '../components/ServiceImageDisclosure';
 import { srcSetFor, SIZES_CARD, SIZES_FULL } from '../lib/responsiveImage';
+import { mdInline } from '../lib/mdInline';
 
 // Combined Service x City page — e.g. /services/lawn-mowing/round-rock
 const ServiceCityDetail = () => {
@@ -193,7 +194,7 @@ const ServiceCityDetail = () => {
             {longForm.map((block, i) => (
               <article key={i} className="prose-invert">
                 <h2 className="font-serif text-3xl md:text-4xl text-white">{localLongForm ? block.heading : withCity(block.heading, cityMeta)}</h2>
-                <p className="text-neutral-300 mt-4 leading-relaxed text-lg">{localLongForm ? block.body : withCity(block.body, cityMeta)}</p>
+                <p className="text-neutral-300 mt-4 leading-relaxed text-lg" dangerouslySetInnerHTML={{ __html: mdInline(localLongForm ? block.body : withCity(block.body, cityMeta)) }} />
               </article>
             ))}
           </div>

@@ -13,11 +13,12 @@ import ServiceImageDisclosure from '../components/ServiceImageDisclosure';
 import { GALLERY } from '../data/gallery';
 import { BLOG_POSTS } from '../data/blog';
 import { BUNDLES } from '../data/bundles';
-import { BUSINESS_SCHEMA_ID } from '../config/site';
+import { BUSINESS_SCHEMA_ID, SERVICE_AREA_TOWNS } from '../config/site';
 import paintingServices from '../data/paintingServices.json';
 import interiorPaintingProjects from '../data/paintingProjects.json';
 import exteriorPaintingProjects from '../data/exteriorPaintingProjects.json';
 import { srcSetFor, SIZES_CARD, SIZES_HERO } from '../lib/responsiveImage';
+import { mdInline } from '../lib/mdInline';
 
 const ServiceDetail = () => {
   const { slug } = useParams();
@@ -38,6 +39,18 @@ const ServiceDetail = () => {
   const quoteLink = `/contact?service=${slug}`;
   const sodProject = slug === 'sod-installation' ? GALLERY.find(project => project.id === 213) : null;
 
+  // Full service area for schema: the 12 cities (SERVICE_AREAS) or the
+  // make-ready areas, plus the 7 added towns not already listed there.
+  // Towns are formatted to match the base list's style ("Manor TX" vs
+  // "Manor"); no dedicated city pages exist for them.
+  const baseAreaNames = (isRental || isPainting ? MAKE_READY_AREAS : SERVICE_AREAS).map(a => a.name);
+  const townsSuffix = (baseAreaNames[0] || '').endsWith(' TX') ? ' TX' : '';
+  const fullAreaServed = [
+    ...baseAreaNames,
+    ...SERVICE_AREA_TOWNS.filter(t => !baseAreaNames.some(n => n.replace(/ TX$/, '') === t))
+      .map(t => `${t}${townsSuffix}`),
+  ];
+
   const serviceSchema = {
     '@context': 'https://schema.org',
     '@type': 'Service',
@@ -48,10 +61,10 @@ const ServiceDetail = () => {
       'name': COMPANY.name,
       'telephone': COMPANY.phone,
       'email': COMPANY.email,
-      'areaServed': 'Austin TX',
+      'areaServed': fullAreaServed,
     },
     'description': svc.description,
-    'areaServed': (isRental || isPainting ? MAKE_READY_AREAS : SERVICE_AREAS).map(a => a.name),
+    'areaServed': fullAreaServed,
   };
 
   // FAQ structured data → rich results in Google
@@ -230,7 +243,7 @@ const ServiceDetail = () => {
             {seo.longContent.map((block, i) => (
               <article key={i} className="prose-invert">
                 <h2 className="font-serif text-3xl md:text-4xl text-white">{withCity(block.heading, austinMeta)}</h2>
-                <p className="text-neutral-300 mt-4 leading-relaxed text-lg">{withCity(block.body, austinMeta)}</p>
+                <p className="text-neutral-300 mt-4 leading-relaxed text-lg" dangerouslySetInnerHTML={{ __html: mdInline(withCity(block.body, austinMeta)) }} />
               </article>
             ))}
           </div>
@@ -334,7 +347,7 @@ const ServiceDetail = () => {
               <Link to={`/services/${s.slug}`} key={s.slug} className="svc-card bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group">
                 <div className="relative aspect-[4/3] overflow-hidden">
                   {s.image ? (
-                    <img src={s.image} srcSet={srcSetFor(s.image)} sizes={SIZES_CARD} alt={s.imageAlt || s.title} width={s.imageWidth} height={s.imageHeight} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                    <img src={s.image} srcSet={srcSetFor(s.image)} sizes={SIZES_CARD} alt={s.imageAlt || s.title} width={s.imageWidth} height={s.imageHeight} loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
                   ) : (
                     <div className="w-full h-full bg-[#111] grid place-items-center p-6">
                       <span className="font-serif text-2xl text-white text-center">{s.title}</span>

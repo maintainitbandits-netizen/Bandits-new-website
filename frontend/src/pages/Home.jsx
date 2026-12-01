@@ -285,7 +285,7 @@ const Home = () => {
               <Link key={a.slug} to={`/service-areas/${a.slug}`} className="px-5 py-2.5 rounded-full bg-[#0f0f0f] border border-[#1f1f1f] text-neutral-300 hover:text-green-400 hover:border-green-500/40 transition-colors text-sm">{a.name}</Link>
             ))}
           </div>
-          <p className="text-neutral-500 text-sm mt-7">
+          <p className="text-neutral-400 text-sm mt-7">
             Also serving Manor, Buda, Kyle, Jarrell, Liberty Hill, Elgin, and San Marcos — all within about 50 miles of Austin.
           </p>
         </div>

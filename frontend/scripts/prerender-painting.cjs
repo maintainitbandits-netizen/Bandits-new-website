@@ -7,11 +7,17 @@ const path = require('path');
 const appRoot = path.resolve(__dirname, '..');
 const buildDir = path.resolve(process.env.PAINTING_BUILD_DIR || path.join(appRoot, 'build'));
 const content = JSON.parse(fs.readFileSync(path.join(appRoot, 'src/data/paintingServices.json'), 'utf8'));
+const { srcsetSizesAttrs, SIZES_HERO, SIZES_CARD } = require('./responsiveImage.cjs');
 const projectsByService = {
   'interior-painting': JSON.parse(fs.readFileSync(path.join(appRoot, 'src/data/paintingProjects.json'), 'utf8')),
   'exterior-painting': JSON.parse(fs.readFileSync(path.join(appRoot, 'src/data/exteriorPaintingProjects.json'), 'utf8')),
 };
 const areas = JSON.parse(fs.readFileSync(path.join(appRoot, 'src/data/makeReadyContent.json'), 'utf8')).areas;
+// Towns in the service area (src/config/site.js SERVICE_AREA_TOWNS) that
+// makeReadyContent.json does not list yet. Manor + Jarrell are already in
+// content.areas; these 5 are the remainder.
+const EXTRA_TOWNS = ['Buda', 'Kyle', 'Liberty Hill', 'Elgin', 'San Marcos'];
+const fullAreas = [...areas.map(area => area.name), ...EXTRA_TOWNS];
 const site = 'https://www.maintainitbandits.com';
 const company = 'Maintain It Bandits LLC';
 // The postbuild jsdom prerender (scripts/prerender.js) overwrites
@@ -58,8 +64,8 @@ for (const slug of ['interior-painting', 'exterior-painting']) {
   const schemas = [
     {
       '@context': 'https://schema.org', '@type': 'Service', serviceType: title,
-      provider: { '@type': 'LocalBusiness', name: company, telephone: '(512) 518-1558', email: 'maintainitbandits@gmail.com', areaServed: 'Austin TX' },
-      description: service.description, areaServed: areas.map(area => area.name),
+      provider: { '@type': 'LocalBusiness', name: company, telephone: '(512) 518-1558', email: 'maintainitbandits@gmail.com', areaServed: fullAreas },
+      description: service.description, areaServed: fullAreas,
     },
     {
       '@context': 'https://schema.org', '@type': 'FAQPage',
@@ -89,14 +95,14 @@ for (const slug of ['interior-painting', 'exterior-painting']) {
   const paintingType = slug === 'interior-painting' ? 'interior' : 'exterior';
   const photos = [
     `<section id="${esc(slug)}-photos" class="py-16 bg-[#080808]"><div class="max-w-6xl mx-auto px-5"><p class="text-green-400 text-sm">Our Project Photos</p><h2 class="font-serif text-3xl text-white mt-5">See our ${paintingType} painting work</h2><p class="text-neutral-300 mt-4">These photos show completed ${paintingType} painting work by Maintain It Bandits. Every property is different; tell us what you would like painted.</p>`,
-    `<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-10">${projectsByService[slug].map(project => `<figure class="overflow-hidden rounded-2xl border border-[#252525] bg-[#0f0f0f]"><div class="aspect-[4/3] bg-[#111]"><img src="${esc(project.image)}" alt="${esc(project.imageAlt)}" width="${project.imageWidth}" height="${project.imageHeight}" loading="lazy" class="w-full h-full object-contain"/></div><figcaption class="px-5 py-4 text-neutral-200">${esc(project.title.replace(`${title}: `, ''))}</figcaption></figure>`).join('')}</div>`,
+    `<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-10">${projectsByService[slug].map(project => `<figure class="overflow-hidden rounded-2xl border border-[#252525] bg-[#0f0f0f]"><div class="aspect-[4/3] bg-[#111]"><img src="${esc(project.image)}"${srcsetSizesAttrs(project.image, project.imageWidth, SIZES_CARD)} alt="${esc(project.imageAlt)}" width="${project.imageWidth}" height="${project.imageHeight}" loading="lazy" class="w-full h-full object-contain"/></div><figcaption class="px-5 py-4 text-neutral-200">${esc(project.title.replace(`${title}: `, ''))}</figcaption></figure>`).join('')}</div>`,
     '<p class="mt-7"><a href="/gallery" class="text-green-400">Explore the project gallery</a></p></div></section>',
   ].join('');
   const page = [
     `<header class="max-w-6xl mx-auto px-5 py-6"><a href="/" class="text-green-400 font-semibold">${esc(company)}</a> <span class="text-neutral-500"> / </span> <a href="/services" class="text-neutral-300">Services</a> <span class="text-neutral-500"> / </span> <span class="text-white">${esc(title)}</span></header>`,
     '<main><section class="py-16 bg-[#0a0a0a] border-b border-[#161616]"><div class="max-w-6xl mx-auto px-5 grid lg:grid-cols-2 gap-10 items-center">',
     `<div><h1 class="font-serif text-4xl md:text-6xl text-white">${esc(title)} <span class="text-green-400 italic block text-3xl mt-2">in Austin, TX</span></h1><p class="text-neutral-300 mt-5 leading-relaxed">${esc(service.short)}</p><div class="mt-8">${action} <a href="tel:5125181558" class="text-green-400 ml-3">(512) 518-1558</a></div></div>`,
-    `<figure class="relative"><img src="${esc(service.image)}" alt="${esc(service.imageAlt)}" width="${service.imageWidth}" height="${service.imageHeight}" class="w-full rounded-2xl ${slug === 'exterior-painting' ? 'h-auto' : 'aspect-[4/3] object-cover'}"/>${label}</figure></div></section>`,
+    `<figure class="relative"><img src="${esc(service.image)}"${srcsetSizesAttrs(service.image, service.imageWidth, SIZES_HERO)} alt="${esc(service.imageAlt)}" width="${service.imageWidth}" height="${service.imageHeight}" fetchpriority="high" class="w-full rounded-2xl ${slug === 'exterior-painting' ? 'h-auto' : 'aspect-[4/3] object-cover'}"/>${label}</figure></div></section>`,
     photos,
     `<section class="py-16"><div class="max-w-5xl mx-auto px-5"><h2 class="font-serif text-3xl text-white">About This Service</h2><p class="text-neutral-300 mt-5">${esc(service.description)}</p><div class="grid md:grid-cols-2 gap-8 mt-10"><div class="bg-[#0f0f0f] rounded-2xl p-7"><h3 class="font-serif text-2xl text-white">Work to Discuss</h3><p class="text-neutral-400 mt-3">Examples only; the work is confirmed for your property.</p>${list(service.included)}</div><div class="bg-[#0f0f0f] rounded-2xl p-7"><h3 class="font-serif text-2xl text-white">Benefits</h3>${list(service.benefits)}</div></div></div></section>`,
     `<section class="py-16 bg-[#080808]"><div class="max-w-4xl mx-auto px-5 space-y-12">${seo.longContent.map(block => `<article><h2 class="font-serif text-3xl text-white">${esc(block.heading)}</h2><p class="text-neutral-300 mt-4 leading-relaxed">${esc(block.body)}</p></article>`).join('')}</div></section>`,

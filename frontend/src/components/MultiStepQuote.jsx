@@ -81,7 +81,7 @@ const MultiStepQuote = ({ form, setField }) => {
       <div className="h-1.5 bg-[#161616] rounded-full overflow-hidden"><div className="h-full bg-gradient-to-r from-green-500 to-green-400 transition-all duration-500" style={{ width: `${progress}%` }}/></div>
       <div className="mt-8 min-h-[260px]">
         {step === 1 && <div>
-          <h3 id="msq-service-label" className="font-serif text-2xl text-white">What service do you need?</h3>
+          <h2 id="msq-service-label" className="font-serif text-2xl text-white">What service do you need?</h2>
           <p className="text-neutral-400 text-sm mt-2">Pick the option closest to what you&apos;re looking for.</p>
           <div role="group" aria-labelledby="msq-service-label" className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-5">
             {SERVICES.map(s => <button type="button" key={s.slug} aria-pressed={form.service === s.title} onClick={() => setField('service', s.title)} className={`text-left p-4 rounded-xl border transition-colors ${form.service === s.title ? 'border-green-500/60 bg-green-500/5 text-white' : 'border-[#222] bg-[#0a0a0a] text-neutral-300 hover:border-green-500/40'}`}><div className="font-semibold">{s.title}</div></button>)}

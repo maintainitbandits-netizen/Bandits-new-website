@@ -26,7 +26,7 @@ const BundleDetail = () => {
     name: bundle.name,
     description: bundle.description,
     image: new URL(bundle.image, SITE_ORIGIN).href,
-    provider: { '@type': 'LocalBusiness', '@id': BUSINESS_SCHEMA_ID, name: COMPANY.name },
+    provider: { '@type': 'LocalBusiness', '@id': BUSINESS_SCHEMA_ID, name: COMPANY.name, telephone: COMPANY.phone },
   };
 
   return (

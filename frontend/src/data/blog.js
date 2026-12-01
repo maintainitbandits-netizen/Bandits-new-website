@@ -965,7 +965,7 @@ export const BLOG_POSTS = [
       { type: 'h3', text: 'Will scalped St. Augustine come back?' },
       { type: 'p', text: 'Light scalping usually recovers in a few weeks with taller mowing and deep watering. Severe scalping can kill sections outright, because St. Augustine spreads by above-ground runners, not underground rhizomes. Give it several weeks before deciding a patch is dead — and use the tug test to check.' },
       { type: 'h2', text: 'Need Help With Your Lawn?' },
-      { type: 'p', text: 'If mowing is one more thing on the list, Maintain It Bandits LLC handles weekly and biweekly mowing across Austin, Round Rock, Cedar Park, and the surrounding metro — cut to the height your grass wants, with edging, trimming, and clipping cleanup on every visit. See our [lawn mowing services](/services/lawn-mowing/austin) and [sod installation services](/services/sod-installation), or [request a free estimate](/contact) — call (512) 518-1558.' },
+      { type: 'p', text: 'If mowing is one more thing on the list, Maintain It Bandits LLC handles weekly and biweekly mowing across Austin, Round Rock, Cedar Park, and the surrounding metro — cut to the height your grass wants, with edging, trimming, and clipping cleanup on every visit. Feeding matters too: see our [fertilization services](/services/fertilization) for the spring and fall schedule that keeps St. Augustine thick. See our [lawn mowing services](/services/lawn-mowing/austin) and [sod installation services](/services/sod-installation), or [request a free estimate](/contact) — call (512) 518-1558.' },
     ],
   },
 

@@ -36,8 +36,8 @@ const RESPONSIVE_WIDTHS = {
   'longwood-lawn-mow-1': 960,
   'lush-lawn-after': 960,
   'mower-action': 900,
-  'mulch-after': 1400,
-  'mulch-before': 1400,
+  'mulch-after': 1080,
+  'mulch-before': 1080,
   'nashville-hedge-row-1': 960,
   'nashville-shrub-trimming-1': 960,
   'orlando-house-cleaning-1': 960,
@@ -47,13 +47,13 @@ const RESPONSIVE_WIDTHS = {
   'pressure-washing-austin-tx-what-to-know': 1063,
   'rodent-feces-cleanup-austin-tx-what-to-know': 1600,
   'service-cleaning': 1536,
-  'service-junk-haul-off': 1400,
+  'service-junk-haul-off': 1080,
   'service-make-ready': 1408,
   'service-mulching-agave': 1320,
   'service-shrub-trimming': 1200,
   'side-yard-landscaping': 900,
-  'sod-install-after': 1320,
-  'sod-install-before': 1320,
+  'sod-install-after': 1120,
+  'sod-install-before': 1120,
 };
 
 // Basenames with a "-400.webp" variant on disk (speed round 5). Card slots
@@ -109,6 +109,12 @@ export const SIZES_CARD = '(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 3
 // so the desktop claim is 560px — the 400px variant is too small there and
 // the browser correctly picks the 800px file.
 export const SIZES_CARD_WIDE = '(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 560px';
+
+// Blog/guide articles are max-w-3xl (768px) with px-5 gutters: the image
+// slot is 728px on desktop, full width below that. (Phase 3: the article
+// images used SIZES_FULL, which made browsers fetch the full-width file
+// for a 728px slot.)
+export const SIZES_ARTICLE = '(max-width: 768px) 100vw, 728px';
 
 export function srcSetFor(src) {
   if (typeof src !== 'string') return undefined;

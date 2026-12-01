@@ -39,7 +39,7 @@ const NotFound = () => {
 
         {/* Helpful links */}
         <div className="mt-12 pt-8 border-t border-[#1c1c1c]">
-          <p className="text-neutral-500 text-sm uppercase tracking-widest mb-4">Popular pages</p>
+          <h2 className="text-neutral-500 text-sm uppercase tracking-widest mb-4">Popular pages</h2>
           <div className="flex flex-wrap gap-3 justify-center">
             {[
               { label: 'Lawn Mowing', path: '/services/lawn-mowing' },

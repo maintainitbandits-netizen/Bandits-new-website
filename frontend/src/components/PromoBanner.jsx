@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { Sparkles, X, ArrowRight, Leaf, Sun, Wind, Snowflake, Flower, TreePine } from 'lucide-react';
 
@@ -33,13 +33,23 @@ const SEASONAL_OFFERS = [
 const getSessionKey = (month) => `mib_seasonal_${month}_dismissed_v1`;
 
 const PromoBanner = () => {
-  const [open, setOpen] = useState(false);
   const month = new Date().getMonth();
   const offer = useMemo(() => SEASONAL_OFFERS[month], [month]);
-
-  useEffect(() => {
-    if (!sessionStorage.getItem(getSessionKey(month))) setOpen(true);
-  }, [month]);
+  // PERF (Phase 3 — CLS): the open state is read from sessionStorage during
+  // the FIRST render, not in a useEffect after mount. The old effect flipped
+  // the banner in ~60px tall after first paint, pushing the sticky navbar and
+  // every page's hero/filter bar down — the measured 0.06–0.16 CLS on home
+  // and gallery. Reading it here means the first paint already includes the
+  // banner whenever it will be shown. The prerendered HTML (jsdom, empty
+  // sessionStorage) also renders it open, so hydration matches; only a
+  // same-session reload after dismissing it flashes it briefly.
+  const [open, setOpen] = useState(() => {
+    try {
+      return !sessionStorage.getItem(getSessionKey(month));
+    } catch {
+      return false;
+    }
+  });
 
   if (!open) return null;
 

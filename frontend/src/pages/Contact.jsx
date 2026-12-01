@@ -163,7 +163,7 @@ const Contact = () => {
 
           <div className="space-y-6">
             <div className="bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl p-7">
-              <h3 className="text-white font-semibold text-lg">Contact Information</h3>
+              <h2 className="text-white font-semibold text-lg">Contact Information</h2>
               <ul className="mt-5 space-y-4 text-sm">
                 <li className="flex items-start gap-3"><Phone size={18} className="text-green-400 mt-0.5"/><div><div className="text-neutral-400">Phone</div><a href={`tel:${COMPANY.phoneRaw}`} className="text-white hover:text-green-400">{COMPANY.phone}</a></div></li>
                 <li className="flex items-start gap-3"><Mail size={18} className="text-green-400 mt-0.5"/><div><div className="text-neutral-400">Email</div><a href={`mailto:${COMPANY.email}`} className="text-white hover:text-green-400">{COMPANY.email}</a></div></li>

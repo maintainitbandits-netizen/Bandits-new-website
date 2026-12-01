@@ -14,6 +14,7 @@ import { BLOG_POSTS } from '../data/blog';
 import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
 import { srcSetFor, SIZES_CARD, SIZES_FULL } from '../lib/responsiveImage';
+import { mdInline } from '../lib/mdInline';
 
 // Dedicated rental copy prevents the lawn-specific city template from being
 // shown to people looking for make-ready or tenant turnover work.
@@ -141,7 +142,7 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
             {longForm.map((block, i) => (
               <article key={i} className="prose-invert">
                 <h2 className="font-serif text-3xl md:text-4xl text-white">{localLongForm ? block.heading : withCity(block.heading, cityMeta)}</h2>
-                <p className="text-neutral-300 mt-4 leading-relaxed text-lg">{localLongForm ? block.body : withCity(block.body, cityMeta)}</p>
+                <p className="text-neutral-300 mt-4 leading-relaxed text-lg" dangerouslySetInnerHTML={{ __html: mdInline(localLongForm ? block.body : withCity(block.body, cityMeta)) }} />
               </article>
             ))}
           </div>

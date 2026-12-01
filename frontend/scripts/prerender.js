@@ -229,6 +229,17 @@ async function renderRoute(route, port, loader) {
       throw new Error(`rendered #root too small (${root ? root.innerHTML.length : 0} chars)`);
     }
     let html = dom.serialize();
+    // PERF (Phase 3): the homepage-hero preloads live ONLY in the prerendered
+    // homepage HTML. They used to sit in public/index.html (the shared shell),
+    // so every route fetched the hero at high priority even though only "/"
+    // displays it. Media-matched — mobile (<=768px) preloads the 480w hero
+    // (35 KiB); the emulated Moto G DPR (~2.6x) would otherwise pick the
+    // 1189w file (251 KiB) out of the srcset for a 412 CSS-px slot.
+    if (route === '/' && !html.includes('house-exterior-fresh-mulch-beds-480.webp" fetchpriority')) {
+      const heroPreloads = '<link rel="preload" as="image" media="(max-width: 768px)" href="/gallery/house-exterior-fresh-mulch-beds-480.webp" fetchpriority="high" />'
+        + '<link rel="preload" as="image" media="(min-width: 769px)" href="/gallery/house-exterior-fresh-mulch-beds.webp" imagesrcset="/gallery/house-exterior-fresh-mulch-beds-800.webp 800w, /gallery/house-exterior-fresh-mulch-beds.webp 1189w" imagesizes="100vw" fetchpriority="high" />';
+      html = html.replace('</head>', `${heroPreloads}</head>`);
+    }
     // The shell's noscript line is wrong once content is prerendered.
     html = html.replace(
       '<noscript>You need to enable JavaScript to run this app.</noscript>',

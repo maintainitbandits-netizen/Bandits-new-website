@@ -60,6 +60,7 @@ function App() {
           <PromoBanner />
           <Navbar />
           <Suspense fallback={null}>
+          <main>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/make-ready-turnovers" element={<MakeReadyHub />} />
@@ -80,6 +81,7 @@ function App() {
             <Route path="/contact" element={<Contact />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
+          </main>
           {/*
             PERF (speed round 6): the Footer lives INSIDE this Suspense
             boundary on purpose. Every route except Home is code-split, so

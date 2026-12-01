@@ -50,7 +50,7 @@ const Gallery = () => {
       <section className="py-8 md:sticky top-20 bg-[#0a0a0a]/90 backdrop-blur z-30 border-b border-[#161616]">
         <div className="max-w-6xl mx-auto px-5 lg:px-8 flex flex-wrap gap-2 justify-center">
           {GALLERY_CATEGORIES.map(c => (
-            <button key={c} onClick={() => setFilter(c)} aria-pressed={filter === c} className={`px-4 py-2 rounded-full text-sm transition-colors ${filter === c ? 'btn-green' : 'bg-[#111] border border-[#222] text-neutral-300 hover:text-green-400 hover:border-green-500/40'}`}>
+            <button key={c} onClick={() => setFilter(c)} aria-pressed={filter === c} className={`h-9 inline-flex items-center px-4 rounded-full text-sm transition-colors ${filter === c ? 'btn-green' : 'bg-[#111] border border-[#222] text-neutral-300 hover:text-green-400 hover:border-green-500/40'}`}>
               {c}
             </button>
           ))}
