@@ -552,10 +552,6 @@ export const SERVICE_SEO = {
         heading: 'What to Share for a Quote',
         body: 'To quote a blinds installation, share the number of windows, the window measurements (or ask us to measure), the type of blinds — horizontal blinds, window shades, or vertical blinds — the property location, and your target date. For multi-unit projects, include the number of units and whether the blinds are already on site.',
       },
-      {
-        heading: 'Blinds Installation Across Greater Austin',
-        body: 'We install blinds throughout the Austin metro area, including Austin, Round Rock, Georgetown, Pflugerville, Hutto, Leander, Cedar Park, Taylor, Jarrell, Liberty Hill, Manor, Buda, Kyle, and San Marcos, generally within about 50 miles of Austin. Contact us to confirm availability for your property.',
-      },
     ],
     faqs: [
       { q: 'Do you sell the blinds, or only install them?', a: 'We are an installation-only service: we install blinds and window shades you have already purchased, or that your builder or supplier provides. We do not sell blinds.' },

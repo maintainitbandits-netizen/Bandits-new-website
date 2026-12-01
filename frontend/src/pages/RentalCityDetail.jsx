@@ -182,7 +182,7 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
           <h2 className="font-serif text-3xl md:text-4xl text-white text-center">Other Services in {cityMeta.name}</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mt-10">
             {SERVICES.filter(s => s.slug !== service.slug).map(s => (
-              <Link to={`/services/${s.slug}/${citySlug}`} key={s.slug} className="svc-card bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl p-5 hover:border-green-500/30 transition-colors">
+              <Link to={s.slug === 'blinds-installation' ? '/services/blinds-installation' : `/services/${s.slug}/${citySlug}`} key={s.slug} className="svc-card bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl p-5 hover:border-green-500/30 transition-colors">
                 <h3 className="text-white font-semibold">{s.title} in {cityMeta.name}</h3>
                 <span className="mt-3 inline-flex items-center gap-2 text-green-400 text-sm">Learn More <ArrowRight size={14}/></span>
               </Link>

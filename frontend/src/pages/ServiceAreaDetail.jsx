@@ -74,7 +74,7 @@ const ServiceAreaDetail = () => {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {SERVICES.map(s => (
-              <Link key={s.slug} to={`/services/${s.slug}/${slug}`} className="svc-card bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group">
+              <Link key={s.slug} to={s.slug === 'blinds-installation' ? '/services/blinds-installation' : `/services/${s.slug}/${slug}`} className="svc-card bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl overflow-hidden group">
                 <div className="relative aspect-[4/3] overflow-hidden">
                   {s.image ? (
                     <img src={s.image} srcSet={srcSetFor(s.image)} sizes={SIZES_CARD} alt={s.imageAlt || `${s.title} in ${meta.name} TX`} width={s.imageWidth} height={s.imageHeight} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
