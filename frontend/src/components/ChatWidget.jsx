@@ -40,6 +40,9 @@ import {
   condenseTranscript,
   normalizePhone,
   extractFreeformContact,
+  findPhone,
+  isAffirmative,
+  lastAssistantOfferedDetails,
 } from '../data/chatKnowledge';
 import { FORMSPREE_ENDPOINT } from '../data/quote';
 
@@ -113,6 +116,7 @@ export default function ChatWidget() {
   const [input, setInput] = useState('');
   const [flow, setFlow] = useState(null); // { type: 'qualify'|'commercial', step: number, data: {} }
   const [pendingContact, setPendingContact] = useState(null); // { name, phone, originalText } — free-form details awaiting a Yes/No to send
+  const [capture, setCapture] = useState(null); // { step: 'name'|'phone'|'confirm', name, phone, triggerText } — in-chat detail capture after the AI offers to take details
   const [sending, setSending] = useState(false);
   const [aiTurns, setAiTurns] = useState(0);
   const [hours] = useState(() => getHoursStatus());
@@ -434,6 +438,194 @@ export default function ChatWidget() {
     if (original) answerQuestion(original);
   };
 
+  // ---- in-chat detail capture -------------------------------------------
+  // GAP FIX (Mon Nov 30, 2026): the AI offered to take details right here
+  // in chat, then refused when the visitor said yes ("I'm not able to
+  // capture contact info here"). The widget now intercepts that affirmative
+  // in handleText (below) and runs this short name → phone → confirm
+  // capture instead, posting to Formspree with the same payload shape as
+  // the guided submitLead() above.
+
+  const CAPTURE_CANCEL = { label: 'Cancel', value: '__cancel_capture', action: 'cancelCapture' };
+
+  const startDetailCapture = (triggerText) => {
+    setCapture({ step: 'name', name: '', phone: '', triggerText });
+    trackChatEvent('chat_lead_started', { lead_type: 'chat_capture' });
+    push(
+      makeMsg('assistant', "Great — I'll take your details right here. What's your name?", {
+        choices: [CAPTURE_CANCEL],
+      })
+    );
+  };
+
+  const cancelDetailCapture = () => {
+    setCapture(null);
+    push(
+      makeMsg('assistant', "No problem — I won't take your details. What would you like to do instead?", {
+        choices: [
+          { label: 'Get a free estimate', value: '__estimate' },
+          { label: 'Ask a question', value: '__question' },
+        ],
+      })
+    );
+  };
+
+  const resetDetailCapture = () => {
+    setCapture((prev) => ({ step: 'name', name: '', phone: '', triggerText: prev ? prev.triggerText : '' }));
+    push(
+      makeMsg('assistant', "No problem — let's start over. What's your name?", {
+        choices: [CAPTURE_CANCEL],
+      })
+    );
+  };
+
+  const showCaptureConfirm = (name, phone) => {
+    push(
+      makeMsg('assistant', `Here's what I'll send to the team — check it over:\nName: ${name}\nPhone: ${phone}`, {
+        choices: [
+          { label: 'Send my details', value: '__submit_capture', action: 'submitCapture' },
+          { label: 'Start over', value: '__reset_capture', action: 'resetCapture' },
+        ],
+      })
+    );
+  };
+
+  const advanceCapture = (rawValue) => {
+    if (!capture) return;
+    const value = String(rawValue || '').trim();
+    if (/^(cancel|stop|never mind|nevermind)$/i.test(value)) {
+      cancelDetailCapture();
+      return;
+    }
+    if (capture.step === 'name') {
+      // A phone number typed at the name step ("Mike 9049049044" or just
+      // the number) is still a capture, not a name — keep the phone and
+      // ask for the name, or go straight to confirm if both are there.
+      const contact = extractFreeformContact(value);
+      if (contact) {
+        const next = { ...capture, phone: contact.phone, name: contact.name || capture.name };
+        if (next.name) {
+          setCapture({ ...next, step: 'confirm' });
+          showCaptureConfirm(next.name, next.phone);
+        } else {
+          setCapture(next);
+          push(
+            makeMsg('assistant', "Thanks — got your number. And what's your name?", {
+              choices: [CAPTURE_CANCEL],
+            })
+          );
+        }
+        return;
+      }
+      if (value.length < 2) {
+        push(
+          makeMsg('assistant', 'Could you share your first name? Even just a first name is fine.', {
+            choices: [CAPTURE_CANCEL],
+          })
+        );
+        return;
+      }
+      const next = { ...capture, name: value, step: capture.phone ? 'confirm' : 'phone' };
+      setCapture(next);
+      if (next.step === 'confirm') {
+        showCaptureConfirm(next.name, next.phone);
+      } else {
+        push(
+          makeMsg('assistant', 'And the best number to reach you?', {
+            choices: [CAPTURE_CANCEL],
+          })
+        );
+      }
+      return;
+    }
+    if (capture.step === 'phone') {
+      // findPhone (regex match) so "after 5pm" never becomes part of the
+      // number the way a strip-all-non-digits pass would.
+      const phone = findPhone(value);
+      if (!phone) {
+        push(
+          makeMsg('assistant', "That number doesn't look complete — could you double-check it? A mobile number works best.", {
+            choices: [CAPTURE_CANCEL],
+          })
+        );
+        return;
+      }
+      const next = { ...capture, phone, step: 'confirm' };
+      setCapture(next);
+      showCaptureConfirm(next.name, next.phone);
+      return;
+    }
+    if (capture.step === 'confirm') {
+      if (isAffirmative(value)) {
+        submitCapture();
+        return;
+      }
+      if (/^(start over|restart|change)/i.test(value)) {
+        resetDetailCapture();
+        return;
+      }
+      push(
+        makeMsg('assistant', 'Tap "Send my details" when you\'re ready, or "Start over" to change anything.', {
+          choices: [
+            { label: 'Send my details', value: '__submit_capture', action: 'submitCapture' },
+            { label: 'Start over', value: '__reset_capture', action: 'resetCapture' },
+          ],
+        })
+      );
+    }
+  };
+
+  const submitCapture = async () => {
+    if (!capture || sending) return;
+    const { name, phone, triggerText } = capture;
+    const firstName = (name || '').split(' ')[0] || 'there';
+    setSending(true);
+    const payload = {
+      name,
+      phone,
+      email: '',
+      service: 'Chat lead — details left in chat',
+      service_needed: 'Chat lead — details left in chat',
+      city: '',
+      zip: '',
+      message: triggerText || '',
+      timeline: '',
+      sms_permission: 'No',
+      source: 'website-chat',
+      page_url: typeof window !== 'undefined' ? window.location.href : '',
+      transcript: condenseTranscript(messages),
+      _subject: 'New Website Chat Lead — Chat details',
+    };
+    try {
+      const res = await fetch(FORMSPREE_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      if (!res.ok) throw new Error(`Formspree ${res.status}`);
+      trackChatEvent('chat_lead_completed', { lead_type: 'chat_capture' });
+      setCapture(null);
+      push(
+        makeMsg(
+          'assistant',
+          `Thanks, ${firstName} — your request is in. The team follows up ${hours.open ? 'usually within 24 hours' : 'during business hours (Mon–Fri 7–5, Sat–Sun 9–5)'}.\n\nNeed us sooner? Call or text ${CHAT_PHONE_DISPLAY}.`,
+          { links: [{ label: `Call ${CHAT_PHONE_DISPLAY}`, href: `tel:${CHAT_PHONE_RAW}` }] }
+        )
+      );
+    } catch (e) {
+      push(
+        makeMsg(
+          'assistant',
+          `Sorry — that didn't go through just now. Your details are safe here; please call or text us at ${CHAT_PHONE_DISPLAY} and we'll take it from there, or try sending again.`,
+          { choices: [{ label: 'Try sending again', value: '__submit_capture', action: 'submitCapture' }] }
+        )
+      );
+      // Keep capture so "Try sending again" retries with the same details.
+    } finally {
+      setSending(false);
+    }
+  };
+
   // ---- free-form questions -------------------------------------------------
 
   const askAI = async (history) => {
@@ -507,6 +699,11 @@ export default function ChatWidget() {
       advanceFlow(value);
       return;
     }
+    // Mid-capture: the visitor is answering the name/phone prompts.
+    if (capture) {
+      advanceCapture(value);
+      return;
+    }
     // Awaiting a Yes/No on sending free-form contact details (see below):
     // a typed yes/no counts the same as tapping the chip.
     if (pendingContact) {
@@ -536,6 +733,14 @@ export default function ChatWidget() {
       );
       return;
     }
+    // The AI offered to take the visitor's details and the visitor said
+    // yes — run the in-chat capture instead of sending the yes to the AI,
+    // which would refuse ("I'm not able to capture contact info here").
+    // A decline ("no", "not now") falls through to the AI path below.
+    if (isAffirmative(value) && lastAssistantOfferedDetails(messages)) {
+      startDetailCapture(value);
+      return;
+    }
     answerQuestion(value);
   };
 
@@ -550,6 +755,18 @@ export default function ChatWidget() {
     }
     if (choice.action === 'declineContact') {
       declineFreeformContact();
+      return;
+    }
+    if (choice.action === 'submitCapture') {
+      submitCapture();
+      return;
+    }
+    if (choice.action === 'cancelCapture') {
+      cancelDetailCapture();
+      return;
+    }
+    if (choice.action === 'resetCapture') {
+      resetDetailCapture();
       return;
     }
     if (choice.action === 'reset') {
@@ -718,7 +935,7 @@ export default function ChatWidget() {
                 type="text"
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
-                placeholder={flow ? 'Type your answer…' : 'Ask a question or get an estimate…'}
+                placeholder={flow || capture ? 'Type your answer…' : 'Ask a question or get an estimate…'}
                 autoComplete="off"
                 className="min-w-0 flex-1 rounded-full border border-[#2a2a2a] bg-[#0f0f0f] px-4 py-2.5 text-sm text-neutral-100 placeholder:text-neutral-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-green-400"
               />
@@ -745,7 +962,7 @@ export default function ChatWidget() {
               </button>
             </div>
             <p className="mt-2 px-1 text-[11px] leading-snug text-neutral-500">
-              {flow
+              {flow || capture
                 ? 'Your details go straight to the team. Type “cancel” to stop.'
                 : `Automated assistant · ${COMPANY.name} · ${CHAT_PHONE_DISPLAY} · ${CHAT_EMAIL}`}
             </p>

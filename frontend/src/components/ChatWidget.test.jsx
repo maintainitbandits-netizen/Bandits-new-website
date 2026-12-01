@@ -395,11 +395,169 @@ describe('ChatWidget', () => {
     teardown(t);
   });
 
-  test('API system prompt forbids falsely confirming received details', () => {
-    // The server prompt is the backstop: even if the widget ever sends a
-    // phone-bearing message to /api/chat, the AI must not claim it was saved.
+  // The AI offers to take details right here in chat; saying yes must run
+  // the in-chat capture — never bounce the visitor back to the AI, which
+  // used to refuse ("I'm not able to capture contact info here").
+  const OFFER_REPLY = "You can call or text us at (512) 518-1558. I'm an automated assistant, but a real person follows up on every request. If you'd like, I can take your details right now.";
+
+  async function reachOffer(t) {
+    typeAndSend(t.container, 'Do you install rain gutters on Tuesdays?');
+    await flush(5);
+    expect(panelText(t.container)).toMatch(/I can take your details right now/);
+    expect(fetchMock.mock.calls[0][0]).toBe('/api/chat');
+  }
+
+  test('AI offer + "Yes please" runs the in-chat capture and submits to Formspree', async () => {
+    fetchMock
+      .mockResolvedValueOnce({ ok: true, json: async () => ({ reply: OFFER_REPLY }) })
+      .mockResolvedValue({ ok: true, json: async () => ({}) });
+    const t = setup();
+    openChat(t.container);
+    await flush();
+    await reachOffer(t);
+
+    typeAndSend(t.container, 'Yes please');
+    await flush();
+    expect(panelText(t.container)).toMatch(/What's your name/);
+    // No new call — the yes was intercepted, not sent to the AI.
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+
+    typeAndSend(t.container, 'Jordan Lee');
+    await flush();
+    expect(panelText(t.container)).toMatch(/best number to reach you/);
+
+    typeAndSend(t.container, '512-555-0142');
+    await flush();
+    expect(panelText(t.container)).toMatch(/Here's what I'll send to the team/);
+    expect(panelText(t.container)).toMatch(/Jordan Lee/);
+    expect(panelText(t.container)).toMatch(/5125550142/);
+    expect(panelText(t.container)).toMatch(/Send my details/);
+
+    clickChoice(t.container, 'Send my details');
+    await flush();
+
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+    const [url, opts] = fetchMock.mock.calls[1];
+    expect(url).toBe(FORMSPREE_ENDPOINT);
+    expect(opts.method).toBe('POST');
+    const payload = JSON.parse(opts.body);
+    expect(payload.name).toBe('Jordan Lee');
+    expect(payload.phone).toBe('5125550142');
+    expect(payload.email).toBe('');
+    expect(payload.service).toBe('Chat lead — details left in chat');
+    expect(payload.service_needed).toBe('Chat lead — details left in chat');
+    expect(payload.city).toBe('');
+    expect(payload.message).toBe('Yes please');
+    expect(payload.timeline).toBe('');
+    expect(payload.sms_permission).toBe('No');
+    expect(payload.source).toBe('website-chat');
+    expect(payload.page_url).toBeTruthy();
+    expect(payload.transcript).toMatch(/Jordan Lee/);
+    expect(payload.transcript.length).toBeLessThanOrEqual(2000);
+    expect(payload._subject).toBe('New Website Chat Lead — Chat details');
+    expect(gtagMock).toHaveBeenCalledWith('event', 'chat_lead_completed', expect.objectContaining({ lead_type: 'chat_capture' }));
+    expect(panelText(t.container)).toMatch(/your request is in/);
+    teardown(t);
+  });
+
+  test('declining the AI offer falls through to the AI path', async () => {
+    fetchMock.mockResolvedValue({
+      ok: true,
+      json: async () => ({ reply: OFFER_REPLY }),
+    });
+    const t = setup();
+    openChat(t.container);
+    await flush();
+    await reachOffer(t);
+
+    typeAndSend(t.container, 'No thanks');
+    await flush(5);
+    // Both calls went to /api/chat — the decline itself was answered as a question.
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+    expect(fetchMock.mock.calls[1][0]).toBe('/api/chat');
+    expect(panelText(t.container)).not.toMatch(/your request is in/);
+    teardown(t);
+  });
+
+  test('cancel during capture stops it and later messages go to the AI path', async () => {
+    fetchMock
+      .mockResolvedValueOnce({ ok: true, json: async () => ({ reply: OFFER_REPLY }) })
+      .mockResolvedValue({ ok: true, json: async () => ({ reply: 'We can take a look at that gate latch.' }) });
+    const t = setup();
+    openChat(t.container);
+    await flush();
+    await reachOffer(t);
+
+    typeAndSend(t.container, 'Yes please');
+    await flush();
+    expect(panelText(t.container)).toMatch(/What's your name/);
+    typeAndSend(t.container, 'cancel');
+    await flush();
+    expect(panelText(t.container)).toMatch(/No problem/);
+    expect(panelText(t.container)).not.toMatch(/best number to reach you/);
+
+    typeAndSend(t.container, 'Can you fix my fence gate latch?');
+    await flush(5);
+    expect(fetchMock.mock.calls[fetchMock.mock.calls.length - 1][0]).toBe('/api/chat');
+    expect(panelText(t.container)).toMatch(/gate latch/);
+    expect(fetchMock.mock.calls.some((c) => c[0] === FORMSPREE_ENDPOINT)).toBe(false);
+    teardown(t);
+  });
+
+  test('a phone typed in a sentence at the phone step is accepted', async () => {
+    fetchMock
+      .mockResolvedValueOnce({ ok: true, json: async () => ({ reply: OFFER_REPLY }) })
+      .mockResolvedValue({ ok: true, json: async () => ({}) });
+    const t = setup();
+    openChat(t.container);
+    await flush();
+    await reachOffer(t);
+
+    typeAndSend(t.container, 'Yes please');
+    await flush();
+    typeAndSend(t.container, 'Alex');
+    await flush();
+    expect(panelText(t.container)).toMatch(/best number to reach you/);
+    typeAndSend(t.container, 'my number is 512-555-0177, call me after 5pm');
+    await flush();
+    expect(panelText(t.container)).toMatch(/Here's what I'll send to the team/);
+    expect(panelText(t.container)).toMatch(/Alex/);
+    expect(panelText(t.container)).toMatch(/5125550177/);
+    clickChoice(t.container, 'Send my details');
+    await flush();
+    const payload = JSON.parse(fetchMock.mock.calls[1][1].body);
+    expect(payload.phone).toBe('5125550177');
+    expect(payload.name).toBe('Alex');
+    teardown(t);
+  });
+
+  test('a non-affirmative message after the offer goes to the AI path', async () => {
+    fetchMock.mockResolvedValue({
+      ok: true,
+      json: async () => ({ reply: OFFER_REPLY }),
+    });
+    const t = setup();
+    openChat(t.container);
+    await flush();
+    await reachOffer(t);
+
+    typeAndSend(t.container, 'Can you fix my fence gate latch?');
+    await flush(5);
+    // The follow-up went to the AI — the capture never started.
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+    expect(fetchMock.mock.calls.every((c) => c[0] === '/api/chat')).toBe(true);
+    expect(panelText(t.container)).toMatch(/gate latch/);
+    teardown(t);
+  });
+
+  test('API system prompt makes the in-chat offer honestly and forbids false confirmations', () => {
+    // The server prompt is the backstop: the AI must offer the in-chat
+    // capture ("I can take them right here in chat") and never claim it
+    // cannot capture details, nor claim details were already saved.
     const chatApi = require('../../api/chat');
+    expect(chatApi.SYSTEM_PROMPT).toMatch(/I can take them right here in chat/);
+    expect(chatApi.SYSTEM_PROMPT).toMatch(/NEVER say you cannot capture contact info here/);
     expect(chatApi.SYSTEM_PROMPT).toMatch(/NEVER claim a visitor's name, phone number, email or other details were saved, recorded, sent or received/);
-    expect(chatApi.SYSTEM_PROMPT).toMatch(/only reach the team if the visitor uses the free-estimate flow/);
+    expect(chatApi.SYSTEM_PROMPT).not.toMatch(/You cannot save, record, send or receive any visitor details/);
   });
 });

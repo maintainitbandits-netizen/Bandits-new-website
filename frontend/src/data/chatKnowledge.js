@@ -360,13 +360,25 @@ const PHONE_CANDIDATE_RE = /(?<!\d)(?:\+?1[\s.\-]?)?(?:\(?\d{3}\)?[\s.\-]?)?\d{3
 const LEADING_GREETING_RE = /^(hi|hello|hey|good\s+(morning|afternoon|evening)|yo)\b[,\s]*/i;
 const NAME_WORD_RE = /^[A-Za-z][A-Za-z'’-]*$/;
 
-export function extractFreeformContact(rawText) {
+// The phone-candidate regex, on its own: finds a phone number typed
+// inside a longer sentence ("my number is 512-555-0100", "call me at …")
+// without corrupting it the way a strip-all-non-digits pass would
+// ("after 5pm" must not become part of the number). Returns the digits
+// or null. Never returns the business's own number.
+export function findPhone(rawText) {
   const text = String(rawText || '');
   const match = text.match(PHONE_CANDIDATE_RE);
   if (!match) return null;
   const phone = normalizePhone(match[0]);
-  // Never intercept the business's own number typed back at us.
   if (!phone || phone === CHAT_PHONE_RAW) return null;
+  return phone;
+}
+
+export function extractFreeformContact(rawText) {
+  const text = String(rawText || '');
+  const phone = findPhone(text);
+  if (!phone) return null;
+  const match = text.match(PHONE_CANDIDATE_RE);
   const rest = (text.slice(0, match.index) + text.slice(match.index + match[0].length))
     .replace(/[,\s]+/g, ' ')
     .replace(LEADING_GREETING_RE, '')
@@ -380,4 +392,47 @@ export function extractFreeformContact(rawText) {
     if (said) name = [said[1], said[2]].filter(Boolean).join(' ');
   }
   return { name, phone, originalText: text.trim() };
+}
+
+// ---------------------------------------------------------------------------
+// In-chat detail capture — the fix for the "offered, then refused" gap.
+//
+// The AI offers to take details right here in chat ("I can take your
+// details right now"), but the pre-fix widget sent the visitor's "Yes
+// please" back to the AI, which refused ("I'm not able to capture contact
+// info here"). These helpers spot the affirmative reply to that offer
+// BEFORE it reaches the AI so the widget can run the short name → phone →
+// confirm capture instead (see ChatWidget.jsx: capture).
+// ---------------------------------------------------------------------------
+
+// A bare affirmative, optionally with "please" / "sounds good" / "go ahead".
+// Anchored: "No thanks" and "yes, but…" do not match.
+const AFFIRMATIVE_RE = /^(yes|yeah|yep|yup|sure|ok|okay|please|sounds good|go ahead|please do|that works|absolutely|of course|let'?s do it|i'?d like that|i would like that)( please)?[.!]*$/i;
+
+export function isAffirmative(rawText) {
+  return AFFIRMATIVE_RE.test(String(rawText || '').trim());
+}
+
+// Did the most recent assistant message offer to take the visitor's
+// details, or offer the free-estimate flow as the way to leave them?
+// Checks the message text plus any quick-reply choice labels on it, so
+// the "Leave my details" fallback chip counts too. The greeting's own
+// "get a free estimate" offer counts — a "yes" right after opening the
+// chat reasonably means "yes, take my details".
+export function lastAssistantOfferedDetails(messages) {
+  const last = [...(messages || [])]
+    .reverse()
+    .find((m) => m && m.role === 'assistant' && m.text && !m.typing);
+  if (!last) return false;
+  const parts = [last.text];
+  if (Array.isArray(last.choices)) {
+    for (const c of last.choices) {
+      if (c && c.label) parts.push(c.label);
+    }
+  }
+  const t = parts.join(' ').toLowerCase();
+  if (t.includes('details') && /\b(take|leave|share)\b/.test(t)) return true;
+  if (/\bleave your name and number\b/.test(t)) return true;
+  if (/free[- ]estimate/.test(t) && /\b(get|start|use|try|begin|go)\b/.test(t)) return true;
+  return false;
 }
