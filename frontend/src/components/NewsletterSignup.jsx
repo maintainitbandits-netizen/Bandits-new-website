@@ -42,7 +42,7 @@ const NewsletterSignup = () => {
         <div className="h-10 w-10 rounded-full bg-green-500/15 border border-green-500/40 grid place-items-center"><Mail className="text-green-400" size={18}/></div>
         <div>
           <h3 className="text-white font-semibold">Free Lawn Care Tips</h3>
-          <p className="text-neutral-500 text-xs mt-0.5">Seasonal Austin-specific advice. No spam.</p>
+          <p className="text-neutral-400 text-xs mt-0.5">Seasonal Austin-specific advice. No spam.</p>
         </div>
       </div>
       {done ? (

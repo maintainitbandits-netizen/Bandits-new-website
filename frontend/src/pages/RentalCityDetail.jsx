@@ -2,13 +2,13 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Check, Clock, MapPin, Phone, ShieldCheck } from 'lucide-react';
 import { SERVICES, COMPANY } from '../mock';
-import { MAKE_READY_CHECKLIST } from '../data/makeReady';
-import { SERVICE_SEO } from '../seo';
+import { MAKE_READY_CITY_CHECKLISTS } from '../data/makeReady';
+import { SERVICE_SEO, SERVICE_CITY_FAQS } from '../seo';
 import { SERVICE_CITY_NOTES, withCity } from '../data/serviceCity';
 import { SERVICE_CITY_DESCRIPTIONS } from '../data/serviceCityDescriptions';
 import { SERVICE_CITY_TITLE_OVERRIDES } from '../data/serviceCityTitleOverrides';
 import { AUSTIN_CITY_H1 } from '../data/austinCityH1';
-import { SERVICE_CITY_LONGFORM } from '../data/serviceCityLongForm';
+import { SERVICE_CITY_LONGFORM, MAKE_READY_CITY_INTRO } from '../data/serviceCityLongForm';
 import { BUSINESS_SCHEMA_ID } from '../config/site';
 import { BLOG_POSTS } from '../data/blog';
 import SEO from '../components/SEO';
@@ -46,17 +46,16 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
   // make-ready content notes in SERVICE_CITY_NOTES). Renders only when
   // present, exactly like ServiceCityDetail.
   const cityNote = SERVICE_CITY_NOTES[`${service.slug}/${citySlug}`];
-  // Shared SEO copy is swapped for this city via withCity (see data/serviceCity.js).
-  const faqs = seo.faqs && seo.faqs.length ? seo.faqs : null;
-  // Fallback questions shown when a rental service has no SEO FAQs yet.
-  // The FAQPage schema below is built from this same list, so the
-  // structured data always matches the visible page.
-  const FALLBACK_FAQS = [
-    { q: 'What information should I send?', a: 'Share the property location, type, number of units, work needed and your desired completion date. Your own checklist is welcome.' },
-    { q: 'How much will it cost?', a: 'Pricing depends on the location, condition and requested scope. Contact us to discuss a custom quote.' },
-    { q: 'How soon can you start?', a: 'Tell us your desired dates. We respond within 24 hours; the work schedule depends on scope and availability.' },
-  ];
-  const renderedFaqs = faqs || FALLBACK_FAQS;
+  // City-specific FAQs only (SERVICE_CITY_FAQS in seo.js): the generic
+  // SERVICE_SEO faqs stay on the main service page, so same-service city
+  // pages no longer share a verbatim FAQ block. No entry means no FAQ
+  // section and no FAQPage schema on that city page.
+  const renderedFaqs = SERVICE_CITY_FAQS[`${service.slug}/${citySlug}`] || null;
+  // City-specific intro + checklist for this service/city, replacing the
+  // shared paragraphs and 4-group checklist that were identical on every
+  // rental city page. The full checklist lives on the make-ready hub.
+  const cityIntro = MAKE_READY_CITY_INTRO[`${service.slug}/${citySlug}`] || null;
+  const cityChecklist = MAKE_READY_CITY_CHECKLISTS[`${service.slug}/${citySlug}`] || null;
 
   const RELATED_GUIDES = {
     'make-ready-services': ['austin-rental-make-ready-checklist-landlords', 'how-much-does-a-make-ready-cost-austin-tx', 'holiday-rental-turnover-austin-december-january'],
@@ -77,19 +76,22 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
     description,
   };
 
-  const faqSchema = {
+  // FAQPage schema built from the same city FAQs rendered below, so the
+  // structured data always matches the visible page. Null when the city
+  // has no city-specific FAQs (schema is optional).
+  const faqSchema = renderedFaqs && renderedFaqs.length ? {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
     mainEntity: renderedFaqs.map(f => ({
       '@type': 'Question',
-      name: withCity(f.q, cityMeta),
-      acceptedAnswer: { '@type': 'Answer', text: withCity(f.a, cityMeta) },
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
     })),
-  };
+  } : null;
 
   return (
     <div>
-      <SEO title={title} description={description} path={path} image={service.image} imageAlt={service.imageAlt} schema={[schema, faqSchema]} />
+      <SEO title={title} description={description} path={path} image={service.image} imageAlt={service.imageAlt} schema={[schema, faqSchema].filter(Boolean)} />
       <Breadcrumbs items={[
         { name: 'Make Readys & Turnovers', path: '/make-ready-turnovers' },
         { name: label, path: `/services/${service.slug}` },
@@ -117,8 +119,9 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
         <div className="max-w-6xl mx-auto px-5 lg:px-8">
           <div className="max-w-3xl">
             <h2 className="font-serif text-3xl md:text-4xl text-white">Plan your {cityMeta.name} rental turn</h2>
-            <p className="text-neutral-400 mt-5 leading-relaxed">Every property needs a different scope. Cleaning, paint touch-ups, minor repairs, debris haul-off and exterior work can be discussed as part of your request. Pricing and scheduling depend on the property, scope and availability.</p>
-            <p className="text-neutral-400 mt-4 leading-relaxed">For a property management request, include the number of units, access details, your checklist and any reporting requirements. If you own one rental, tell us what needs attention and when you&apos;d like the work completed.</p>
+            {/* City-specific intro (MAKE_READY_CITY_INTRO) replaces the old
+                shared paragraphs, which were identical on every rental city page. */}
+            {cityIntro && <p className="text-neutral-400 mt-5 leading-relaxed">{cityIntro}</p>}
             {cityNote && (
               <>
                 <h3 className="font-serif text-2xl md:text-3xl text-white mt-8">{cityNote.heading}</h3>
@@ -126,13 +129,18 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
               </>
             )}
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10">
-            {MAKE_READY_CHECKLIST.map(group => <div key={group.title} className="bg-[#0f0f0f] border border-[#222] rounded-2xl p-6">
-              <h3 className="text-white font-semibold">{group.title}</h3>
-              <ul className="mt-4 space-y-3">{group.items.map(item => <li key={item} className="flex gap-2 text-neutral-400 text-sm leading-relaxed"><Check size={15} className="text-green-400 mt-0.5 shrink-0" />{item}</li>)}</ul>
-            </div>)}
-          </div>
-          <p className="text-neutral-500 text-sm mt-5">The items above are examples to discuss, not a fixed package. Work is subject to the agreed scope.</p>
+          {/* City-specific checklist (MAKE_READY_CITY_CHECKLISTS) replaces the
+              shared 4-group checklist, which was identical on every rental
+              city page. The full checklist lives on the make-ready hub. */}
+          {cityChecklist && (
+            <div className="mt-10">
+              <h3 className="font-serif text-2xl md:text-3xl text-white">What a {cityMeta.name} {isTurnover ? 'turnover' : 'make-ready'} usually needs</h3>
+              <ul className="mt-5 space-y-3 max-w-3xl">
+                {cityChecklist.map(item => <li key={item} className="flex gap-3 text-neutral-300 leading-relaxed"><Check size={18} className="text-green-400 mt-1 flex-shrink-0" />{item}</li>)}
+              </ul>
+              <p className="text-neutral-500 text-sm mt-5"><Link to="/make-ready-turnovers" className="text-green-400 hover:underline">See the full make-ready checklist</Link></p>
+            </div>
+          )}
         </div>
       </section>
       {/* SEO LONG-FORM CONTENT */}
@@ -148,14 +156,17 @@ const RentalCityDetail = ({ service, cityMeta, citySlug }) => {
           </div>
         </section>
       )}
+      {/* FAQ — city-specific questions only (see SERVICE_CITY_FAQS) */}
+      {renderedFaqs && (
       <section className="py-16 bg-[#080808] border-y border-[#161616]">
         <div className="max-w-4xl mx-auto px-5 lg:px-8">
           <h2 className="font-serif text-3xl md:text-4xl text-white">Questions about a {cityMeta.name} make-ready?</h2>
           <div className="space-y-3 mt-8">
-            {renderedFaqs.map(f => <details key={f.q} className="bg-[#0f0f0f] border border-[#222] rounded-2xl p-6 group"><summary className="text-white font-semibold cursor-pointer flex justify-between gap-4 list-none">{withCity(f.q, cityMeta)}<span className="text-green-400 text-xl group-open:rotate-45">+</span></summary><p className="text-neutral-400 mt-4 leading-relaxed">{withCity(f.a, cityMeta)}</p></details>)}
+            {renderedFaqs.map(f => <details key={f.q} className="bg-[#0f0f0f] border border-[#222] rounded-2xl p-6 group"><summary className="text-white font-semibold cursor-pointer flex justify-between gap-4 list-none">{f.q}<span className="text-green-400 text-xl group-open:rotate-45">+</span></summary><p className="text-neutral-400 mt-4 leading-relaxed">{f.a}</p></details>)}
           </div>
         </div>
       </section>
+      )}
       {/* RELATED GUIDES */}
       {relatedGuides.length > 0 && (
         <section className="py-16 bg-[#080808]">

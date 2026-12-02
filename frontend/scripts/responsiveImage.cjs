@@ -24,7 +24,11 @@ function srcsetFor(src, fullWidth) {
   const query = m[3] || '';
   const parts = [];
   if (fs.existsSync(path.join(GALLERY_DIR, `${m[1]}-400.webp`))) parts.push(`/gallery/${m[1]}-400.webp${query} 400w`);
-  if (fs.existsSync(path.join(GALLERY_DIR, `${m[1]}-800.webp`))) parts.push(`/gallery/${m[1]}-800.webp${query} 800w`);
+  // -800 only when the full file is wider than 800px (mirrors the ESM lib):
+  // without this guard an 800px-wide original would emit two 800w
+  // candidates (the "-800" variant and the full file), which is an invalid
+  // srcset. (Phase 10: the four downscaled originals are exactly 800px.)
+  if (fullWidth > 800 && fs.existsSync(path.join(GALLERY_DIR, `${m[1]}-800.webp`))) parts.push(`/gallery/${m[1]}-800.webp${query} 800w`);
   if (!parts.length) return '';
   parts.push(`${src} ${fullWidth}w`);
   return parts.join(', ');

@@ -22,7 +22,7 @@ const LeadMagnet = () => (
               Read Online <ArrowRight size={16}/>
             </a>
           </div>
-          <p className="text-neutral-500 text-xs mt-3">Instant PDF download. No email address required.</p>
+          <p className="text-neutral-400 text-xs mt-3">Instant PDF download. No email address required.</p>
         </div>
         <div className="lg:col-span-2 flex justify-center">
           <div className="relative w-full max-w-[16rem]">

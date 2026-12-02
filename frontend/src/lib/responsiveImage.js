@@ -6,6 +6,10 @@
 // the attribute when no smaller variant exists — a srcset is never emitted
 // for a file that does not exist. Widths are the real pixel widths measured
 // from the files on disk; every "-800" variant is exactly 800px wide.
+// (Phase 10: mulch-before/mulch-after/service-junk-haul-off/
+// service-shrub-trimming were downscaled to 800px wide originals, so their
+// widths here are 800 and srcSetFor() no longer emits an "-800" candidate
+// for them — the "-800" files stay on disk, unreferenced, until cleanup.)
 // A "?v=..." cache-buster on the source URL is carried onto the variant URL.
 
 const RESPONSIVE_WIDTHS = {
@@ -24,6 +28,7 @@ const RESPONSIVE_WIDTHS = {
   'flower-bed-planting': 1320,
   'fresh-mow-stripes-after': 1200,
   'garage-cleanout-junk-hauloff': 1320,
+  'hedge-row-finished': 574,
   'house-exterior-fresh-mulch-beds': 1189,
   'interior-painting-bathroom': 1320,
   'interior-painting-bedroom': 1320,
@@ -36,8 +41,8 @@ const RESPONSIVE_WIDTHS = {
   'longwood-lawn-mow-1': 960,
   'lush-lawn-after': 960,
   'mower-action': 900,
-  'mulch-after': 1080,
-  'mulch-before': 1080,
+  'mulch-after': 800,
+  'mulch-before': 800,
   'nashville-hedge-row-1': 960,
   'nashville-shrub-trimming-1': 960,
   'orlando-house-cleaning-1': 960,
@@ -47,10 +52,10 @@ const RESPONSIVE_WIDTHS = {
   'pressure-washing-austin-tx-what-to-know': 1063,
   'rodent-feces-cleanup-austin-tx-what-to-know': 1600,
   'service-cleaning': 1536,
-  'service-junk-haul-off': 1080,
+  'service-junk-haul-off': 800,
   'service-make-ready': 1408,
   'service-mulching-agave': 1320,
-  'service-shrub-trimming': 1200,
+  'service-shrub-trimming': 800,
   'side-yard-landscaping': 900,
   'sod-install-after': 1120,
   'sod-install-before': 1120,
@@ -60,7 +65,8 @@ const RESPONSIVE_WIDTHS = {
 // render ~368px wide on desktop, so a 400w candidate lets desktop browsers
 // pick ~400px instead of the 800w file; mobile (412px @ ~2.6 DPR) still picks
 // the 800w candidate. Only the homepage card images carry one (the services
-// grid + the two homepage feature cards).
+// grid + the two homepage feature cards), plus hedge-row-finished (Phase 10b:
+// the fall-cleanup blog post renders as a card in Blog.jsx / BlogPost.jsx).
 const SMALL_400 = new Set([
   'atlanta-lawn-striped',
   'atlanta-yard-cleanup-pines',
@@ -71,6 +77,7 @@ const SMALL_400 = new Set([
   'exterior-painting-two-story',
   'flower-bed-planting',
   'fresh-mow-stripes-after',
+  'hedge-row-finished',
   'interior-painting-kitchen-living',
   'longwood-lawn-mow-1',
   'nashville-shrub-trimming-2',

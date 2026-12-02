@@ -41,13 +41,25 @@ const Gallery = () => {
       <section className="py-16 bg-[#0a0a0a] border-b border-[#161616]">
         <div className="max-w-5xl mx-auto px-5 lg:px-8 text-center">
           <span className="chip inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs tracking-widest font-medium uppercase"><Camera size={14}/> Project Gallery</span>
-          <h1 className="font-serif text-5xl md:text-6xl text-white mt-5">See the Difference <span className="text-green-400 italic">for Yourself</span></h1>
-          <p className="text-neutral-400 mt-6 max-w-2xl mx-auto leading-relaxed">Explore before-and-after comparisons and project photos from our property services. Some comparisons have a slider you can drag to see the change.</p>
+          {/* CLS reserve (Phase 10, measured): on phones the H1 grows 96px to
+              144px when Playfair swaps in (2 lines in the fallback serif, 3 in
+              Playfair), pushing the filter bar down ~58px for a 0.149 CLS shift.
+              Reserve the 3-line height below 430px; at 430px and up the H1 renders
+              2 lines in both fonts, so the floor lifts. */}
+          <h1 className="font-serif text-5xl md:text-6xl text-white mt-5 min-h-[144px] min-[430px]:min-h-0">See the Difference <span className="text-green-400 italic">for Yourself</span></h1>
+          {/* CLS reserve: the intro paragraph grows a line when Inter swaps in
+              (the fallback renders fewer lines); reserve its 4-line phone height,
+              lifted at sm where it renders 2 lines. */}
+          <p className="text-neutral-400 mt-6 max-w-2xl mx-auto leading-relaxed min-h-[104px] sm:min-h-0">Explore before-and-after comparisons and project photos from our property services. Some comparisons have a slider you can drag to see the change.</p>
         </div>
       </section>
 
-      {/* Filter */}
-      <section className="py-8 md:sticky top-20 bg-[#0a0a0a]/90 backdrop-blur z-30 border-b border-[#161616]">
+      {/* Filter — min-height floor is the bar's single-row height (py-8 + h-9
+          buttons); it keeps the sticky bar's own box stable while fonts and
+          images settle. The 0.149 CLS shift itself came from the hero above
+          growing on the Playfair swap, fixed by the reserves on the H1 and
+          intro paragraph, not by this floor. */}
+      <section className="py-8 md:sticky top-20 bg-[#0a0a0a]/90 backdrop-blur z-30 border-b border-[#161616] min-h-[101px]">
         <div className="max-w-6xl mx-auto px-5 lg:px-8 flex flex-wrap gap-2 justify-center">
           {GALLERY_CATEGORIES.map(c => (
             <button key={c} onClick={() => setFilter(c)} aria-pressed={filter === c} className={`h-9 inline-flex items-center px-4 rounded-full text-sm transition-colors ${filter === c ? 'btn-green' : 'bg-[#111] border border-[#222] text-neutral-300 hover:text-green-400 hover:border-green-500/40'}`}>
@@ -69,7 +81,7 @@ const Gallery = () => {
                 <BeforeAfterSlider before={g.before} after={g.after} alt={g.title} beforeAlt={g.beforeAlt} afterAlt={g.afterAlt} aspectRatio={g.imageAspect} imageFit={g.imageFit} beforeWidth={g.beforeWidth} beforeHeight={g.beforeHeight} afterWidth={g.afterWidth} afterHeight={g.afterHeight} />
               )}
               <div className="p-6">
-                <div className="flex items-center gap-3 text-xs text-neutral-500 flex-wrap">
+                <div className="flex items-center gap-3 text-xs text-neutral-400 flex-wrap">
                   {g.featured && <span className="chip px-2 py-0.5 rounded-full text-green-400 font-semibold">★ Featured Project</span>}
                   <span className="chip px-2 py-0.5 rounded-full">{g.category}</span>
                   {g.location && <span className="flex items-center gap-1"><MapPin size={11}/> {g.location}</span>}

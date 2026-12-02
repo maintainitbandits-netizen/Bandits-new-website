@@ -11,12 +11,12 @@ html { scroll-behavior: smooth; }
 
 /* Typography */
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Inter', 'Inter Fallback', -apple-system, BlinkMacSystemFont, sans-serif;
   background-color: #0a0a0a;
   color: #e5e5e5;
 }
 
-.font-serif { font-family: 'Playfair Display', 'Georgia', serif; }
+.font-serif { font-family: 'Playfair Display', 'Playfair Display Fallback', 'Georgia', serif; }
 
 /* Accent green */
 :root {

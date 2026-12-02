@@ -2,6 +2,7 @@
 // The normal React app still runs from the same JS/CSS bundles on this URL.
 const fs = require('fs');
 const path = require('path');
+const { srcsetSizesAttrs, SIZES_ARTICLE } = require('./responsiveImage.cjs');
 
 const appRoot = path.resolve(__dirname, '..');
 const buildDir = path.resolve(process.env.BLOG_BUILD_DIR || path.join(appRoot, 'build'));
@@ -114,7 +115,7 @@ const article = [
   '<a href="/blog" class="text-green-400 text-sm hover:underline">Back to Blog</a>',
   `<h1 class="font-serif text-4xl md:text-5xl text-white mt-6 leading-tight">${escapeHtml(post.title)}</h1>`,
   `<p class="text-xs text-neutral-500 mt-6">${escapeHtml(post.author)} &middot; ${escapeHtml(displayDate)} &middot; ${escapeHtml(post.readTime)}</p>`,
-  `<img src="${escapeHtml(post.image)}" alt="${escapeHtml(post.imageAlt)}" width="${post.imageWidth}" height="${post.imageHeight}" class="w-full rounded-2xl border border-[#1a1a1a] mt-8 aspect-[16/9] object-cover"/>`,
+  `<img src="${escapeHtml(post.image)}"${srcsetSizesAttrs(post.image, post.imageWidth, SIZES_ARTICLE)} alt="${escapeHtml(post.imageAlt)}" width="${post.imageWidth}" height="${post.imageHeight}" class="w-full rounded-2xl border border-[#1a1a1a] mt-8 aspect-[16/9] object-cover"/>`,
   `<div class="mt-8">${post.content.map(renderBlock).join('')}</div>`,
   '</article>',
   '</main>',

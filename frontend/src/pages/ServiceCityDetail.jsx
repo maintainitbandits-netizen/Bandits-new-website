@@ -2,7 +2,7 @@ import React from 'react';
 import { Link, useParams, Navigate } from 'react-router-dom';
 import { ArrowRight, Phone, Check } from 'lucide-react';
 import { SERVICES, COMPANY } from '../mock';
-import { SERVICE_AREAS_DETAIL, SERVICE_SEO } from '../seo';
+import { SERVICE_AREAS_DETAIL, SERVICE_SEO, SERVICE_CITY_FAQS } from '../seo';
 import { serviceCityIntro, SERVICE_CITY_NOTES, withCity } from '../data/serviceCity';
 import { SERVICE_CITY_DESCRIPTIONS } from '../data/serviceCityDescriptions';
 import { SERVICE_CITY_TITLE_OVERRIDES } from '../data/serviceCityTitleOverrides';
@@ -103,15 +103,21 @@ const ServiceCityDetail = () => {
     description,
   };
 
-  // FAQPage schema built from the same city-swapped FAQs rendered below,
+  // City-specific FAQs only (SERVICE_CITY_FAQS in seo.js): the generic
+  // SERVICE_SEO faqs stay on the main service page, so same-service city
+  // pages no longer share a verbatim FAQ block. Written for the city, so
+  // rendered raw — never through withCity. No entry means no FAQ section
+  // and no FAQPage schema on that city page.
+  const cityFaqs = SERVICE_CITY_FAQS[`${slug}/${city}`] || null;
+  // FAQPage schema built from the same city FAQs rendered below,
   // so the structured data always matches the visible page.
-  const faqSchema = seo.faqs && seo.faqs.length ? {
+  const faqSchema = cityFaqs && cityFaqs.length ? {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: seo.faqs.map(f => ({
+    mainEntity: cityFaqs.map(f => ({
       '@type': 'Question',
-      name: withCity(f.q, cityMeta),
-      acceptedAnswer: { '@type': 'Answer', text: withCity(f.a, cityMeta) },
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
     })),
   } : null;
 
@@ -229,19 +235,19 @@ const ServiceCityDetail = () => {
         </div>
       </section>
 
-      {/* FAQ */}
-      {seo.faqs && (
+      {/* FAQ — city-specific questions only (see SERVICE_CITY_FAQS) */}
+      {cityFaqs && (
         <section className="py-16">
           <div className="max-w-3xl mx-auto px-5 lg:px-8">
             <h2 className="font-serif text-3xl md:text-4xl text-white text-center">FAQs about {svc.title} in {cityMeta.name}</h2>
             <div className="mt-8 space-y-3">
-              {seo.faqs.map((f, i) => (
+              {cityFaqs.map((f, i) => (
                 <details key={i} className="bg-[#0f0f0f] border border-[#1c1c1c] rounded-2xl p-5 group">
                   <summary className="cursor-pointer text-white font-medium flex justify-between items-start gap-4 list-none">
-                    <span>{withCity(f.q, cityMeta)}</span>
+                    <span>{f.q}</span>
                     <span className="text-green-400 group-open:rotate-45 transition-transform text-xl leading-none">+</span>
                   </summary>
-                  <p className="mt-3 text-neutral-300 leading-relaxed text-sm">{withCity(f.a, cityMeta)}</p>
+                  <p className="mt-3 text-neutral-300 leading-relaxed text-sm">{f.a}</p>
                 </details>
               ))}
             </div>

@@ -561,3 +561,158 @@ export const SERVICE_SEO = {
     ],
   },
 };
+
+// City-specific FAQs for service x city pages, keyed by `${serviceSlug}/${citySlug}`.
+// These are the ONLY FAQs rendered on city pages (ServiceCityDetail /
+// RentalCityDetail): the generic SERVICE_SEO faqs stay on the main service
+// page. Every entry below is written for that city from facts already
+// established in the page's long-form copy — no city-name swaps, no invented
+// claims. A city without an entry gets no FAQ section (and no FAQPage schema)
+// rather than a duplicated generic block. Rendered raw, never through
+// withCity, so city names inside the text are never swapped.
+export const SERVICE_CITY_FAQS = {
+  'lawn-mowing/austin': [
+    { q: 'What mowing height works for an Austin lawn?', a: 'It depends on the grass: St. Augustine under the old pecans in Hyde Park wants a higher cut, 2.5 to 3.5 inches, while Bermuda in a sunny Circle C yard can take a shorter cut, 1 to 2 inches. Zoysia falls in between at 1.5 to 2.5 inches. We set the deck height to the grass on each property, not to a citywide pattern.' },
+    { q: 'How do you mow older Austin neighborhoods with narrow side yards?', a: 'With walk-behind mowers that fit where a wide deck cannot. We edge along sidewalks, driveways, and curbs, trim around trees, mailboxes, fences, and beds where the mower cannot reach, and blow clippings off hard surfaces before we leave.' },
+  ],
+  'lawn-mowing/west-lake-hills': [
+    { q: 'How do you mow a steep West Lake Hills lot?', a: 'With a walk-behind mower and a steady pace, working across the grade rather than straight up and down it, so the turf is cut evenly. The grass here is usually St. Augustine or shade-tolerant Zoysia under the oaks, rather than sun-loving Bermuda.' },
+    { q: 'What happens to all the oak leaves after a mow in West Lake Hills?', a: 'Oak leaf litter is a fact of life in Rollingwood and Davenport Ranch, so every visit ends with a thorough blow-off of driveways, walks, patios, and steps, plus edging along the stone and concrete borders that frame these lots. A mow without that blow-off leaves the property looking unfinished.' },
+  ],
+  'landscaping/austin': [
+    { q: 'What plants work in a shaded Austin yard?', a: 'Shade-tolerant natives under the mature oaks in Zilker and Travis Heights, and sun-loving, drought-tolerant varieties on open south and west exposures. We plant Texas-tough natives like Salvia greggii, Mexican Feather Grass, Mountain Laurel, Yaupon Holly, and Lantana, with deep mulch to hold moisture through July and August.' },
+    { q: 'How do you handle drainage on an Austin lot?', a: 'We walk the lot first, noting shade, standing water, and soil, then build the plan around those facts. On lots with mixed soil and uneven grade we add dry creek beds where runoff cuts across the yard, set patios and walkways on a solid base, and use stone steps and edging to hold beds in place on slopes.' },
+  ],
+  'landscaping/west-lake-hills': [
+    { q: 'What can you plant under mature oaks in West Lake Hills?', a: 'Shade-tolerant natives under the canopy, with drought-tolerant varieties like Salvia greggii and Lantana saved for the open sunny spots. We refresh beds with deep mulch and crisp edging, and build stone steps and walkways that manage water on slopes.' },
+    { q: 'How do you landscape a steep West Lake Hills lot?', a: 'With structure: stone steps that make the lot walkable, retaining edges that hold beds in place, and dry creek beds that carry runoff down the grade instead of across the lawn. Walkways are set on a solid base so they stay level, and every install is graded so water moves away from the house.' },
+  ],
+  'fertilization/austin': [
+    { q: 'When should pre-emergent go down on an Austin lawn?', a: 'Late February to early March, before the soil holds around 55°F and crabgrass starts to sprout, with a second window in late September to early October as the soil cools and winter weeds get going. The exact timing shifts with the weather and the grass, so confirm the dates for your lawn before setting a plan.' },
+    { q: 'Does my Austin lawn need a soil test before fertilizing?', a: 'It helps. Austin soil changes dramatically from one neighborhood to the next, from thin limestone ground in the west to deeper clay in the east, and guessing at nutrients wastes product and money. We can test soil pH and nutrient levels so the program is tuned to what the lawn actually lacks.' },
+  ],
+  'fertilization/west-lake-hills': [
+    { q: 'When should pre-emergent go down on a West Lake Hills lawn?', a: 'The spring window is late February to early March, ahead of crabgrass germination, and the fall window runs late September to early October. Which product goes down depends on whether the lawn is St. Augustine or Zoysia, and the label decides the details — the timing follows the same Central Texas calendar as the rest of Austin.' },
+    { q: 'How do you feed a shaded West Lake Hills lawn?', a: 'With lighter, steadier nutrition: heavy feeding in low light pushes weak, leggy growth. We clear heavy oak leaf litter first so the product reaches the soil instead of sitting on a leaf layer, and we apply carefully across the grade so granules do not wash downhill or pile up under the trees.' },
+  ],
+  'sod-installation/austin': [
+    { q: 'Why does grading matter before sod goes down in Austin?', a: 'A good install is decided before the first roll is laid. We check how water moves across the lot, grade low spots that would pool after a storm, and make sure the finished grade slopes away from the house. Older lots in Hyde Park and Tarrytown often have settled ground and buried roots to work around, while newer Mueller yards need the builder grade checked.' },
+    { q: 'How do I care for new sod through an Austin summer?', a: 'After install we water the new sod in and walk you through the aftercare, because the first weeks decide whether the turf roots or dries out. New sod needs a steady watering routine while the roots reach into the soil, and the schedule shifts as the grass takes hold. We also check current watering rules with the water provider, since local restrictions change.' },
+  ],
+  'sod-installation/west-lake-hills': [
+    { q: 'What grass works under West Lake Hills oaks?', a: 'Under mature oaks, Bermuda thins out and dies back no matter how much water it gets. St. Augustine handles the filtered light under the canopy, and shade-tolerant Zoysia gives a dense turf where the light is stronger. We look at how much sun reaches the ground through the seasons before recommending a variety.' },
+    { q: 'Will new sod hold on a steep West Lake Hills slope?', a: 'It will if it is laid right. We lay the turf with care across the grade so each piece sits tight against the next, on a smooth, firm base that keeps the sod from shifting before the roots take hold. The grading underneath matters as much as the turf on top, moving water off the slope instead of letting it pool at the bottom.' },
+  ],
+  'property-maintenance/austin': [
+    { q: 'What does a maintenance plan cover for an Austin property?', a: 'Mowing, landscape care, seasonal cleanups, tree and shrub trimming, and leaf removal — one crew handling the whole property instead of several vendors working around each other. The mix changes with the property: older homes in Hyde Park and Zilker need different attention than newer builds in Mueller and Circle C.' },
+    { q: 'Do you maintain rental properties in Austin?', a: 'Yes. Rentals across Austin turn over often, and property managers need the same reliability homeowners do: a crew that shows up on schedule, keeps the yard and exterior tidy, and reports what needs attention. We work from your checklist or build the scope together, for single homes and multi-unit properties across the city.' },
+  ],
+  'property-maintenance/west-lake-hills': [
+    { q: 'What does maintenance look like on a steep, shaded West Lake Hills lot?', a: 'A plan here covers mowing on slopes, shrub and tree trimming, leaf removal, and seasonal cleanups, with crews who take extra care around stone work, steps, and natural areas. West Lake Hills lots in Rollingwood and Davenport Ranch are often steep, heavily shaded by mature oaks, and full of high-end landscape features that need careful handling.' },
+    { q: 'How do you handle oak leaves on a West Lake Hills property?', a: 'Oak leaf litter is a year-round job here, and a thorough blow-off matters as much as the cut itself. Fall cleanups remove leaves before they smother the lawn, spring visits clear winter debris from beds and edges, and we keep the same crew on the property so the slopes, shade, and plantings are handled the same way every visit.' },
+  ],
+  'cleaning/austin': [
+    { q: 'What does a move-out clean cover in an Austin home?', a: 'Kitchens and baths first, then floors, baseboards, blinds, and light fixtures, with inside cabinets and appliances included. Older homes in Hyde Park and Tarrytown often need extra attention on built-up grime and dusty ceiling fans, while newer condos in Mueller and East Austin usually need a fast turnover between tenants.' },
+    { q: 'Do you clean rentals between tenants in Austin?', a: 'Yes. Austin homes turn over constantly, from older houses in Hyde Park and Zilker to newer condos in Mueller and East Austin, and each one needs a clean matched to its condition. Rental turnovers usually need speed as much as thoroughness, so we work top to bottom and dust falls to floors that get cleaned last.' },
+  ],
+  'cleaning/west-lake-hills': [
+    { q: 'What makes a West Lake Hills deep clean different?', a: 'The homes are larger and multi-level: big kitchens, multiple baths, and mature oak shade that keeps interiors dusty. A deep clean starts where it shows most — kitchens and baths first, then bedrooms and living spaces, inside cabinets and appliances, over baseboards and blinds, and down to floors last — with extra care on stairs, landings, and upper floors.' },
+    { q: 'How long does a deep clean take in a West Lake Hills home?', a: 'It depends on the room count and the condition of the property. Large kitchens, multiple baths, and several levels take real time, and steep lots and multi-level layouts take extra care with stairs and landings. Share the room count and condition when you reach out and we will confirm the scope before work begins.' },
+  ],
+  'mulching/austin': [
+    { q: 'What mulch works for shaded Austin beds?', a: 'Hardwood or cedar mulch under the live oaks in Hyde Park, Tarrytown, and Zilker, where turf thins out and bare soil shows through. The mulch covers the ground, holds moisture, and keeps weeds from filling the gaps where grass will not grow.' },
+    { q: 'How does mulch help Austin soil?', a: 'Austin soil changes from one street to the next, with heavy clay in some yards and thin rocky ground in others, and both lose moisture fast once summer heat sets in. A thick mulch layer keeps root zones cooler through long hot afternoons and cuts down on how often beds need water.' },
+  ],
+  'mulching/west-lake-hills': [
+    { q: 'What mulch holds on a steep West Lake Hills slope?', a: 'Shredded hardwood, because the pieces knit together and hold their place instead of washing downhill in heavy rain. We shape a low edge at the bottom of each bed and keep the layer level, so coverage stays even from the top of the slope to the bottom.' },
+    { q: 'How do you mulch under mature oaks without harming them?', a: 'We rake the beds clear of packed oak leaves and twigs first, so new mulch never sits on a wet mat of old leaves. Then we spread a level layer that shades the roots and holds moisture, kept clear of the trunk and spread thin over the root zone — never piled into a volcano that holds moisture against the bark.' },
+  ],
+  'shrub-trimming/austin': [
+    { q: 'What shrubs do you trim most in Austin?', a: 'Ligustrum, Photinia, Indian Hawthorn, Boxwood, Yaupon Holly, and ornamental grasses. The timing matters: cut a flowering shrub at the wrong time and you can strip its buds for the season, so we prune spring bloomers right after they flower and shape non-flowering varieties in late winter before new growth.' },
+    { q: 'How do you keep foundation plantings from swallowing an Austin house?', a: 'We shape plantings along the foundation to a clean line, cut back growth that presses against siding and windows, and thin crowded centers so light and air reach the inner branches. The finished planting looks tidy and intentional, with room for the beds below to breathe and the house to show through.' },
+  ],
+  'shrub-trimming/west-lake-hills': [
+    { q: 'How do you trim hedges on a steep West Lake Hills lot?', a: 'We shape Ligustrum and Boxwood in Rollingwood and Davenport Ranch to a clean, level line, clear growth from stone steps, entries, and windows, and cut back overgrown plants in stages so they stay full. Clippings are hauled away on every visit, and steps and paths are blown clean.' },
+    { q: 'Why do West Lake Hills hedges thin out in the middle?', a: 'Shade keeps the hedges damp, and a crowded hedge in deep shade thins out from the inside. We thin crowded centers just enough to let air and light reach the inner branches, shaping the outside to a clean line, so the hedge stays full instead of bare in the middle.' },
+  ],
+  'flower-bed-planting/austin': [
+    { q: 'How do you design a flower bed for an Austin front yard?', a: 'We place taller plants at the back and shorter color up front, mixing perennials like Salvia, Lantana, and Black-Eyed Susan for structure that comes back every year with seasonal annuals like Vincas and Petunias for bold color. Every bed gets soil prep, crisp edging, and deep mulch so it holds moisture through July and August.' },
+    { q: 'What soil prep do Austin flower beds need?', a: 'Austin soil varies from lot to lot, and a bed planted in unamended ground struggles from the start. We work compost and quality topsoil into each bed, break up compacted clay so roots can spread, and set plants at the depth they need — that prep lets heat-tolerant perennials establish in their first season instead of sitting stalled.' },
+  ],
+  'flower-bed-planting/west-lake-hills': [
+    { q: 'What can you plant in a shaded West Lake Hills bed?', a: 'Shade-tolerant color where the sun rarely reaches, with heat-tolerant perennials like Lantana and Salvia saved for the sunny pockets where the light breaks through. We prep the soil, set plants at proper spacing for Rollingwood and Davenport Ranch lots, and finish with crisp edging and mulch to hold moisture on slopes.' },
+    { q: 'How do flower beds stay put on a steep West Lake Hills slope?', a: 'We terrace planting areas with stone edging so soil and mulch hold on the slope, and plant shade-tolerant varieties that root well under the oaks. Mulch is laid deep and held by the edging, so it stays in the bed through heavy rain instead of washing down the grade.' },
+  ],
+  'seasonal-cleanup/austin': [
+    { q: 'Why do Austin yards need a fall cleanup?', a: 'Leaves left on an Austin lawn through fall can smother the grass and invite fungal problems. Our fall cleanup removes the leaf buildup, cleans out the beds, cuts back dead perennials, and leaves the property tidy heading into the cooler months — and that clean start in fall gives the landscape a much better beginning come spring.' },
+    { q: 'What does a spring cleanup cover in Austin?', a: 'March and April are the months to get an Austin property in shape, before the heat arrives and growth takes off. We clear winter debris and dead plant material from beds, clean up overgrown edges, and leave the turf ready for the season. Starting clean means less work all summer, since weeds and dead growth never get a foothold.' },
+  ],
+  'seasonal-cleanup/west-lake-hills': [
+    { q: 'Why is leaf cleanup a bigger job in West Lake Hills?', a: 'Mature oaks over West Lake Hills lots in Rollingwood and Davenport Ranch drop leaves, twigs, and limbs through much of the year, and the fall drop is heavy. Leaves left on the lawn smother the grass, while leaves in the beds pack down into a wet mat — so we remove them from lawns and beds, clear the steps and walks, and haul everything away.' },
+    { q: 'How do you clean steep West Lake Hills lots safely?', a: 'With careful footing on slopes and around stonework. Stone steps and narrow walks get slick and cluttered when leaves pile up, which matters on steep ground, so we clear each step and walkway, blow off the grit, and cut back the growth crowding the edges, so the paths are safe to use again.' },
+  ],
+  'yard-work/austin': [
+    { q: 'What does a yard work visit cover in Austin?', a: 'Mowing, edging, string trimming around obstacles, blowing hard surfaces clean, raking, and general debris pickup — the whole yard handled in one trip instead of piecemeal. The list changes with the property, from small lots in Hyde Park and Zilker to larger properties in Circle C and Mueller.' },
+    { q: 'Do you do yard work for Austin rentals?', a: 'Yes. Rentals across Austin need the same steady care as owner-occupied homes, and landlords and property managers often book recurring visits between tenants. We work from your list of tasks, whether that is a weekly tidy or a full cleanup of a neglected property, and we leave the yard looking sharp when we finish.' },
+  ],
+  'yard-work/west-lake-hills': [
+    { q: 'What does yard work cover on a steep West Lake Hills lot?', a: 'Mowing on slopes, edging, string trimming, blowing hard surfaces clean, and raking up oak leaves, with a careful touch on steep ground. We trim around stone work and beds, clear leaves from entries and patios, and haul off what we collect — and a thorough blow-off matters as much as the cut itself when leaves pile up.' },
+    { q: 'Why does the same crew matter for a West Lake Hills yard?', a: 'Steep, shaded lots reward consistency: the same crew learns where the slopes are tricky, which corners collect leaves, and how the shade falls across the lawn. Recurring weekly or bi-weekly visits keep that knowledge working for you, and a one-time cleanup is available when the yard needs a reset.' },
+  ],
+  'mulch-rock-installation/austin': [
+    { q: 'Should I choose mulch or rock for my Austin yard?', a: 'Often both, in different places. We put hardwood or cedar mulch in planted beds where roots need moisture and soil that improves over time, and river rock or decomposed granite where the ground should stay dry and permanent. Hyde Park, Mueller, and Circle C yards each get the mix that fits how the space is used.' },
+    { q: 'How does rock help with Austin rain?', a: 'Heavy Austin rain pools fast on flat lots and runs hard down slopes, so we shape river rock swales and dry creek beds that guide water away from foundations and walkways. The rock slows the flow, keeps soil from washing out, and looks intentional even when dry.' },
+  ],
+  'mulch-rock-installation/west-lake-hills': [
+    { q: 'What ground cover works on a steep, shaded West Lake Hills lot?', a: 'One material cannot cover the whole yard. We install hardwood mulch under the oaks, keeping it clear of trunks, and use river rock and decomposed granite on slopes, steps, and drainage paths where mulch would wash downhill. Each zone gets what holds.' },
+    { q: 'How do you build paths on a steep West Lake Hills lot?', a: 'With decomposed granite, which compacts into a level surface that drains well. We lay granite on walkways and between stone steps, edging it so it does not spill onto beds or the lawn, and we set stone borders along each bed so the ground cover stays put through heavy rain.' },
+  ],
+  'junk-haul-off/austin': [
+    { q: 'What kinds of junk do you haul from Austin homes?', a: 'A garage full of boxes from the last move, a side yard stacked with broken patio furniture, and a brush pile from the spring oak trim that never got hauled. Our crew loads it all in one visit, working around narrow East Austin driveways, steep entries in Barton Hills, and tight alleys behind Hyde Park duplexes.' },
+    { q: 'Do you haul storm debris in Austin?', a: 'Yes. A strong Central Texas storm can drop limbs across a yard in Zilker, Circle C, or Mueller overnight, and the city bulk pickup will not take most of it. We cut manageable limbs down to loadable lengths, gather scattered debris from lawns and beds, and haul the whole load away the same visit where access allows.' },
+  ],
+  'junk-haul-off/west-lake-hills': [
+    { q: 'How do you handle a cleanout in a multi-level West Lake Hills home?', a: 'Carefully: steep driveways, stairs, and entries need a crew that works around them. We load furniture, appliances, and remodel debris room by room, protecting floors and door frames on the way out — a remodel or estate load here often means high-end material that takes two people to move safely through a narrow stairwell.' },
+    { q: 'What storm debris do you haul in West Lake Hills?', a: 'Mature oaks over West Lake Hills yards drop limbs in storms and shed heavy leaf loads every season, and a shaded lot can hide a brush pile under the canopy for months. We gather limbs and leaves, cut long pieces down, and haul the load away, working under the trees without damaging roots or low branches.' },
+  ],
+  'pressure-washing/austin': [
+    { q: 'What makes Austin driveways get dirty so fast?', a: 'Heat, humidity, oak pollen, and limestone dust coat driveways, patios, and siding fast. Concrete turns dark with algae, north-facing surfaces grow slippery mold, and fences collect years of grime. A spring wash clears the winter buildup before outdoor season, and shaded lots often need a second pass in fall.' },
+    { q: 'Do you soft wash siding in Austin?', a: 'Yes. Siding, wood fencing, and delicate stone need a gentler approach than concrete, so we soft wash those surfaces with lower pressure and a cleaning solution that lifts dirt, grime, algae, and mold without forcing water behind the siding or chewing up wood. Tell us which surfaces are siding, wood, or stone when you request a quote, so the method matches the material.' },
+  ],
+  'pressure-washing/west-lake-hills': [
+    { q: 'Why do West Lake Hills driveways get slippery?', a: 'The lots are steep and heavily shaded by mature oaks, so driveways, walkways, and patios grow slippery algae and collect leaf litter year-round. We wash driveways, sidewalks, patios, and stone steps, treating algae first and degreasing oil marks before the main pass. Shaded, north-facing surfaces here often need a wash twice a year, while sunnier entries do well with one spring cleaning.' },
+    { q: 'How do you wash stone steps on a steep West Lake Hills lot?', a: 'Carefully, and with a soft wash on stone and wood where high pressure would cause damage. West Lake Hills homes often have stone steps, sloped walkways, and retaining walls that collect oak pollen and algae, and we work around the landscaping on the slope. Tell us about steep areas or delicate stone when you reach out, so the access and method are planned before work starts.' },
+  ],
+  'interior-painting/austin': [
+    { q: 'How do you prep older Austin homes for interior painting?', a: 'Older homes in Hyde Park and Tarrytown often have worn plaster, layered paint, and trim that has been painted many times. We take time on sanding, patching, and caulking so the new coat sits smooth instead of showing every old edge. Tell us about peeling areas or soft spots up front so the prep is in the scope, not a surprise mid-job.' },
+    { q: 'How does Austin sun affect paint color?', a: 'Austin sun is strong, and it changes how a color reads from morning to afternoon. Rooms with big west-facing windows can make a warm color look much deeper by evening, while shaded rooms under live oaks stay cooler and darker. We can paint sample patches on the wall so you see the color in your own light before the full job starts.' },
+  ],
+  'interior-painting/west-lake-hills': [
+    { q: 'How do you paint a multi-level West Lake Hills home?', a: 'Carefully, from prep to final coat. We protect floors, built-ins, and custom finishes, repair drywall scuffs first, and keep the job site tidy each day. Multi-level layouts mean tall stairwells and vaulted ceilings, and we take the time to cut clean lines on every one.' },
+    { q: 'Can paint brighten a shaded West Lake Hills room?', a: 'Yes. Mature oaks shade many West Lake Hills lots, and that shade can leave interior rooms feeling dark even on a bright day. A lighter wall color with bright white trim opens up a shaded living room or bedroom without changing the furniture. We can paint samples on the darkest walls first, so you see the lift in your own light before committing to the whole room.' },
+  ],
+  'exterior-painting/austin': [
+    { q: 'What wears down Austin exterior paint?', a: 'Strong sun, summer storms, oak pollen, and limestone dust — and paint that was not prepped well peels early. We wash the surfaces, scrape loose paint, caulk gaps, and prime bare wood before any finish coat goes on. That prep is what makes a paint job last in Austin, and it is part of every exterior scope we agree with you.' },
+    { q: 'Do you paint older Austin bungalows?', a: 'Yes. Older bungalows in Hyde Park and Tarrytown often have wood siding, cracked trim, and worn window frames that need real prep before painting. We repair what we can, prime the bare wood, and paint siding, trim, doors, and shutters with a weather-resistant finish built for heat and humidity. Tell us about any soft or rotted wood up front so the scope covers it honestly.' },
+  ],
+  'exterior-painting/west-lake-hills': [
+    { q: 'How do you paint a steep West Lake Hills lot?', a: 'With careful access planning. We set up ladders and lifts around slopes, mature oaks, and stone walls, and we protect the landscaping below as we work. Tall walls and multi-level exteriors take more time, and the estimate should reflect the access work before painting starts.' },
+    { q: 'Why do shaded West Lake Hills walls need special prep?', a: 'Shaded, north-facing walls often collect moisture and mildew where oak cover keeps the sun away. We wash those walls thoroughly, check for peeling and soft spots, and prep them carefully before painting with a finish suited to damp, shaded conditions. A repaint that skips the shaded side will fail there first, so we give those walls the same care as the sunny front.' },
+  ],
+  'make-ready-services/austin': [
+    { q: 'How fast can an Austin rental be turned between tenants?', a: 'An Austin rental between tenants has a short window: the last tenant is out, the next showing is already on the calendar, and the unit has to look ready. We handle the interior clean, the haul-off, the touch-ups, and the exterior tidy in one coordinated visit, from East Austin duplexes to Circle C family homes and Mueller townhouses.' },
+    { q: 'What do property managers get besides a clean unit in Austin?', a: 'They get to know what was done, what was found, and what still needs a decision. We confirm the scope before we start, note condition issues we find along the way, and leave the unit ready for your walkthrough. Managers with several units turning over at once can send locations and dates together, and we line the work up in an order that keeps every unit on schedule.' },
+  ],
+  'make-ready-services/west-lake-hills': [
+    { q: 'What makes a West Lake Hills make-ready different?', a: 'The homes are high-end, in Rollingwood and Davenport Ranch, on steep lots with multi-level layouts. A make-ready here means careful, detail-oriented work: a deep clean of kitchens and baths, haul-off of what was left behind, touch-ups on scuffed walls and trim, and a yard tidy — with extra care on stairs and entries.' },
+    { q: 'What exterior work does a West Lake Hills make-ready include?', a: 'More than a mow. Steep lots shaded by mature oaks mean leaf litter on walkways, algae on shaded stone steps, and a yard that needs a careful tidy without disturbing the landscaping. We clear the entries and walkways, tidy the yard, and leave the approach to the front door clean for the first showing.' },
+  ],
+  'tenant-turnover-services/austin': [
+    { q: 'How quickly can an Austin turnover be done?', a: 'A turnover starts the day the keys come back, and every day the unit sits empty is a day without rent. We move fast without cutting corners: trash-out and debris removal first, then repairs and paint touch-ups, then a deep clean, then exterior work — and a final walkthrough with photos before the unit goes back on the market.' },
+    { q: 'What does a move-out usually leave behind in Austin?', a: 'A familiar mix: furniture the tenant did not take, bags of trash by the back door, a fridge that needs a real clean, and scuffs along every hallway wall. We clear the leftovers first, then clean top to bottom, touching up walls and trim so the next walkthrough holds up.' },
+  ],
+  'tenant-turnover-services/west-lake-hills': [
+    { q: 'How does a multi-level West Lake Hills turnover work?', a: 'Floor by floor. A West Lake Hills rental often spans several levels: stairs and landings need careful cleaning, upper floors need the same attention as the main level, and the carry route for haul-off runs through entries that show every scuff. We finish each level before moving on, and we protect stairs and door frames as we load material out.' },
+    { q: 'What does the exterior step of a West Lake Hills turnover cover?', a: 'The exterior step comes after the trash-out, the touch-ups, and the deep clean. On a steep, oak-shaded lot it means clearing leaf litter from walkways, treating algae on shaded stone steps, and tidying the yard without disturbing the landscaping, so the approach to the front door is clean for the first showing.' },
+  ],
+};
