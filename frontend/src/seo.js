@@ -579,6 +579,14 @@ export const SERVICE_CITY_FAQS = {
     { q: 'How do you mow a steep West Lake Hills lot?', a: 'With a walk-behind mower and a steady pace, working across the grade rather than straight up and down it, so the turf is cut evenly. The grass here is usually St. Augustine or shade-tolerant Zoysia under the oaks, rather than sun-loving Bermuda.' },
     { q: 'What happens to all the oak leaves after a mow in West Lake Hills?', a: 'Oak leaf litter is a fact of life in Rollingwood and Davenport Ranch, so every visit ends with a thorough blow-off of driveways, walks, patios, and steps, plus edging along the stone and concrete borders that frame these lots. A mow without that blow-off leaves the property looking unfinished.' },
   ],
+  'lawn-mowing/pflugerville': [
+    { q: 'How often should a Pflugerville lawn be mowed?', a: 'Weekly through the hot months. Bermuda and St. Augustine are the common grasses here, and both do best on a weekly schedule, with clean edging and a full blow-off on every visit. Pflugerville lawns sit on a mix of Blackland Prairie clay and sandy loam, so one street can hold water while the next dries out — we cut to the grass and the conditions on each property.' },
+    { q: 'Do you edge and blow off on every Pflugerville mow?', a: 'Yes. Every visit includes precise edging along walkways and a full blow-off of hard surfaces. A mow without edging and a blow-off leaves the yard looking unfinished, especially on the wider lots in Blackhawk, Falcon Pointe, and Avalon.' },
+  ],
+  'lawn-mowing/round-rock': [
+    { q: 'What mowing schedule works for a Round Rock lawn?', a: 'Weekly from April through September, shifting to bi-weekly in the cooler months. Most Round Rock lawns are St. Augustine or Bermuda, and they do best on that rhythm, with precise edging and a clean blow-off on every visit.' },
+    { q: 'How do you mow Round Rock clay soil?', a: 'By watching the conditions, not the calendar alone. Blackland Prairie clay holds water after rain and bakes hard in a dry summer, so mowing height and timing matter as much as the cut itself. We adjust to the property rather than running a fixed pattern.' },
+  ],
   'landscaping/austin': [
     { q: 'What plants work in a shaded Austin yard?', a: 'Shade-tolerant natives under the mature oaks in Zilker and Travis Heights, and sun-loving, drought-tolerant varieties on open south and west exposures. We plant Texas-tough natives like Salvia greggii, Mexican Feather Grass, Mountain Laurel, Yaupon Holly, and Lantana, with deep mulch to hold moisture through July and August.' },
     { q: 'How do you handle drainage on an Austin lot?', a: 'We walk the lot first, noting shade, standing water, and soil, then build the plan around those facts. On lots with mixed soil and uneven grade we add dry creek beds where runoff cuts across the yard, set patios and walkways on a solid base, and use stone steps and edging to hold beds in place on slopes.' },
@@ -586,6 +594,26 @@ export const SERVICE_CITY_FAQS = {
   'landscaping/west-lake-hills': [
     { q: 'What can you plant under mature oaks in West Lake Hills?', a: 'Shade-tolerant natives under the canopy, with drought-tolerant varieties like Salvia greggii and Lantana saved for the open sunny spots. We refresh beds with deep mulch and crisp edging, and build stone steps and walkways that manage water on slopes.' },
     { q: 'How do you landscape a steep West Lake Hills lot?', a: 'With structure: stone steps that make the lot walkable, retaining edges that hold beds in place, and dry creek beds that carry runoff down the grade instead of across the lawn. Walkways are set on a solid base so they stay level, and every install is graded so water moves away from the house.' },
+  ],
+  'landscaping/bee-cave': [
+    { q: 'What plants work on a Bee Cave estate lot?', a: 'Native and drought-tolerant plants like Mountain Laurel, Mexican Feather Grass, and Salvia greggii, chosen for sun, shade, and soil the way the lot actually falls. Bee Cave properties near Falconhead, Spanish Oaks, Ladera, and Sweetwater often have larger lots and Hill Country terrain, so the planting has to suit the ground, not fight it.' },
+    { q: 'Do you build paths and drainage into Bee Cave landscaping?', a: 'Yes. We refresh beds with deep mulch, build decomposed granite paths, stone walkways, and dry creek beds with proper drainage. Lake Travis proximity means water-wise planting matters here, and we plan every bed for the lot as it is.' },
+  ],
+  'landscaping/cedar-park': [
+    { q: 'How do you landscape a Cedar Park yard in Hill Country soil?', a: 'With native and drought-tolerant plants like Mountain Laurel, Mexican Feather Grass, and Salvia greggii, with deep mulch to hold moisture. Cedar Park soil is a limestone and clay mix that drains fast and dries out in summer, so the planting has to work with the ground — and we rebuild tired beds, add crisp edging, and install stone walkways and dry creek beds that suit the rocky terrain.' },
+    { q: 'What does a front-yard refresh include in Cedar Park?', a: 'A rebuilt bed, fresh mulch, crisp edging, and plantings chosen for the sun and soil on that lot. Homes in Buttercup Creek, Twin Creeks, and the Ranch at Brushy Creek often ask for a front-yard refresh that lasts through summer without constant watering.' },
+  ],
+  'landscaping/lakeway': [
+    { q: 'How do you landscape a Lakeway lot with oaks and Hill Country views?', a: 'With native, drought-tolerant plants like Mountain Laurel, Mexican Feather Grass, and Yaupon Holly, chosen for sun, shade, and rocky soil. Lakeway properties in Rough Hollow, Serene Hills, and Flintrock Falls often pair large lots with mature oaks, so the planting has to frame the view without constant upkeep.' },
+    { q: 'Do you add walkways and drainage to Lakeway landscaping?', a: 'Yes. We refresh beds with deep mulch and add stone walkways and dry creek beds with proper drainage. Homes backing to Lake Travis often want a clean front-yard refresh and tidy beds that frame the view, and the hardscape has to handle the slope and the soil.' },
+  ],
+  'landscaping/leander': [
+    { q: 'What grows in a Leander yard on thin, rocky soil?', a: 'St. Augustine handles the cedar shade while native grasses and drought-tolerant plants take the open sun. Leander yards sit on the Hill Country edge, where thin, rocky soil over limestone and cedar shade change what grows where, so we plant for sun and shade the way each lot actually falls.' },
+    { q: 'What does a Leander front-yard refresh include?', a: 'Fresh mulch, crisp edging, and plantings chosen for the lot, plus stone walkways and dry creek beds that suit the rocky terrain. Homes in Travisso, Crystal Falls, and Bryson often ask for a refresh that holds up through summer without constant watering.' },
+  ],
+  'landscaping/pflugerville': [
+    { q: 'How do you landscape a Pflugerville yard when the soil changes street by street?', a: 'We assess each yard before choosing plants. Pflugerville soil is a mix of Blackland Prairie clay and sandy loam, and native, drought-tolerant varieties like Lantana, Salvia greggii, and Yaupon Holly handle both extremes, with deep mulch to keep beds moist through the summer heat.' },
+    { q: 'What does a Pflugerville landscape refresh cover?', a: 'Tired beds refreshed, edging rebuilt, and stone walkways and dry creek beds added where drainage needs help. Homes in Blackhawk, Falcon Pointe, and Avalon often pair a bed refresh with a full front-yard cleanup for curb appeal.' },
   ],
   'fertilization/austin': [
     { q: 'When should pre-emergent go down on an Austin lawn?', a: 'Late February to early March, before the soil holds around 55°F and crabgrass starts to sprout, with a second window in late September to early October as the soil cools and winter weeds get going. The exact timing shifts with the weather and the grass, so confirm the dates for your lawn before setting a plan.' },
@@ -595,6 +623,18 @@ export const SERVICE_CITY_FAQS = {
     { q: 'When should pre-emergent go down on a West Lake Hills lawn?', a: 'The spring window is late February to early March, ahead of crabgrass germination, and the fall window runs late September to early October. Which product goes down depends on whether the lawn is St. Augustine or Zoysia, and the label decides the details — the timing follows the same Central Texas calendar as the rest of Austin.' },
     { q: 'How do you feed a shaded West Lake Hills lawn?', a: 'With lighter, steadier nutrition: heavy feeding in low light pushes weak, leggy growth. We clear heavy oak leaf litter first so the product reaches the soil instead of sitting on a leaf layer, and we apply carefully across the grade so granules do not wash downhill or pile up under the trees.' },
   ],
+  'fertilization/bee-cave': [
+    { q: 'How do you fertilize a Bee Cave lawn in thin limestone soil?', a: 'Feeding has to help the grass hold moisture and stay thick when water is scarce, so we time fertilizer to the grass: St. Augustine thrives in the shade of the area\'s oaks while Bermuda covers the sunny slopes. Both do best with spring and summer applications, then a fall feeding to carry the turf through the cooler months.' },
+    { q: 'When should a Bee Cave lawn be fed?', a: 'Spring and summer, with a fall application to finish the year. Larger lots here pair fertilization with a steady mowing schedule, so the feeding and the cutting work together. Share your grass type and lawn concerns and we will discuss product options.' },
+  ],
+  'fertilization/cedar-park': [
+    { q: 'What does fertilization do for a Cedar Park lawn?', a: 'Cedar Park lawns grow in a Hill Country mix of limestone and clay that drains fast and dries out in heat, so feeding has to help the grass hold moisture and stay thick. We time fertilizer to the grass — St. Augustine in the shade of the oaks, Bermuda in the full-sun spots — paired with weed control where needed.' },
+    { q: 'How often should a Cedar Park lawn be fertilized?', a: 'Lawns here do best with spring and summer applications, then a fall feeding to carry the turf through the cooler months. The exact plan depends on the grass and the lot, so share your grass type and concerns and we will discuss product options.' },
+  ],
+  'fertilization/round-rock': [
+    { q: 'How do you fertilize a Round Rock lawn on clay soil?', a: 'Round Rock lawns sit on Blackland Prairie clay that holds water after rain and bakes hard in summer, so feeding has to work with the soil, not against it. We time fertilizer to the grass — Bermuda and St. Augustine green up with spring and summer applications — paired with weed control where needed, adjusting for sun, shade, and drainage.' },
+    { q: 'When is the best time to feed a Round Rock lawn?', a: 'Spring and summer, then a fall application to carry the turf through winter. The schedule shifts with the grass and the lot, so share your grass type and past treatments and we will discuss product options.' },
+  ],
   'sod-installation/austin': [
     { q: 'Why does grading matter before sod goes down in Austin?', a: 'A good install is decided before the first roll is laid. We check how water moves across the lot, grade low spots that would pool after a storm, and make sure the finished grade slopes away from the house. Older lots in Hyde Park and Tarrytown often have settled ground and buried roots to work around, while newer Mueller yards need the builder grade checked.' },
     { q: 'How do I care for new sod through an Austin summer?', a: 'After install we water the new sod in and walk you through the aftercare, because the first weeks decide whether the turf roots or dries out. New sod needs a steady watering routine while the roots reach into the soil, and the schedule shifts as the grass takes hold. We also check current watering rules with the water provider, since local restrictions change.' },
@@ -602,6 +642,30 @@ export const SERVICE_CITY_FAQS = {
   'sod-installation/west-lake-hills': [
     { q: 'What grass works under West Lake Hills oaks?', a: 'Under mature oaks, Bermuda thins out and dies back no matter how much water it gets. St. Augustine handles the filtered light under the canopy, and shade-tolerant Zoysia gives a dense turf where the light is stronger. We look at how much sun reaches the ground through the seasons before recommending a variety.' },
     { q: 'Will new sod hold on a steep West Lake Hills slope?', a: 'It will if it is laid right. We lay the turf with care across the grade so each piece sits tight against the next, on a smooth, firm base that keeps the sod from shifting before the roots take hold. The grading underneath matters as much as the turf on top, moving water off the slope instead of letting it pool at the bottom.' },
+  ],
+  'sod-installation/bee-cave': [
+    { q: 'How do you install sod on a Bee Cave Hill Country lot?', a: 'With grading and soil prep suited to thin limestone soil. We remove worn turf, level the ground, and add topsoil where needed so the new grass roots in evenly. St. Augustine thrives in the shade of the area\'s oaks while Bermuda covers the sunny slopes, and Zoysia offers a dense, drought-tolerant turf for high-end lawns.' },
+    { q: 'What grass works on a Bee Cave estate lawn?', a: 'St. Augustine in the shade, Bermuda in the sun, and Zoysia where a dense, drought-tolerant turf fits. Bee Cave properties near Falconhead, Spanish Oaks, and Sweetwater often have larger lots and Hill Country terrain, so the grass has to match the sun and the slope on each part of the lot.' },
+  ],
+  'sod-installation/georgetown': [
+    { q: 'Can you lay sod on a new Georgetown lot?', a: 'Yes. Many lawns in Wolf Ranch, Berry Creek, and Crystal Falls are new lots that need sod from bare dirt. We grade the soil, add topsoil where needed, and lay the sod so it roots in evenly, then water it in and explain aftercare. Bermuda suits sunny new yards while St. Augustine handles shade, and Zoysia offers a dense turf for busy family lawns.' },
+    { q: 'Do you replace worn turf on older Georgetown lawns?', a: 'Yes. Older lawns near the historic downtown square can be replaced when worn turf no longer recovers. We remove the old grass, prep the soil, and lay new sod so the lawn comes back even, then walk you through the watering routine.' },
+  ],
+  'sod-installation/hutto': [
+    { q: 'Can you lay sod on a new Hutto lot from bare dirt?', a: 'Yes. Many lawns in Star Ranch, Legends of Hutto, and Riverwalk are new lots that need sod from bare dirt. We grade the soil, add topsoil where needed, and lay the sod so it roots in evenly, then water it in and walk you through aftercare. Bermuda suits sunny new yards while St. Augustine handles the shade.' },
+    { q: 'How do you care for new sod on Hutto clay?', a: 'With a steady watering routine while the roots establish. Freshly laid sod needs water to root into Williamson County clay, and Zoysia offers a dense turf for family lawns. We water in the new sod and walk you through aftercare so the lawn takes hold.' },
+  ],
+  'sod-installation/lakeway': [
+    { q: 'What grass works on a Lakeway lot under mature oaks?', a: 'Bermuda grows in the open while St. Augustine covers the ground under the trees, and Zoysia offers a dense turf for busy family lawns. Lakeway properties in Rough Hollow, Serene Hills, and Flintrock Falls often pair large lots with mature oaks and Hill Country terrain, so lawns here are a mix of sun and shade.' },
+    { q: 'How do you install sod on thin, rocky Lakeway ground?', a: 'We remove worn turf, grade the soil, and add topsoil where needed so the new sod roots in evenly on thin, rocky ground. Then we water in the new sod and walk you through aftercare, because the first weeks decide whether the turf takes hold.' },
+  ],
+  'sod-installation/pflugerville': [
+    { q: 'What grass suits a Pflugerville lawn?', a: 'Bermuda and St. Augustine are the common grasses here, with Zoysia a good fit for dense, drought-tolerant turf. Pflugerville lawns sit on a mix of Blackland Prairie clay and sandy loam, so one street can hold water while the next dries out, and new sod needs grading and soil prep matched to each lot.' },
+    { q: 'How do you install sod on Pflugerville clay and sandy loam?', a: 'We remove worn turf, level the ground, and add topsoil where needed so the new grass roots in evenly. Then we water in the new sod and walk you through aftercare, because grading and soil prep matched to the lot decide whether the turf roots in evenly.' },
+  ],
+  'sod-installation/round-rock': [
+    { q: 'What grass works on a Round Rock lawn?', a: 'Bermuda takes the full-sun spots while St. Augustine covers shaded yards in Teravista, Forest Creek, and Paloma Lake. Round Rock lawns sit on Blackland Prairie clay that holds water after rain and bakes hard in summer, so a new sod install starts with grading and soil prep, not just laying turf.' },
+    { q: 'How do you install sod on Round Rock clay?', a: 'We remove old or worn grass, level the ground, and add topsoil where needed so the new sod roots in evenly and drains properly. Then we water in the new turf and walk you through aftercare, because the grading underneath decides whether the lawn drains or pools.' },
   ],
   'property-maintenance/austin': [
     { q: 'What does a maintenance plan cover for an Austin property?', a: 'Mowing, landscape care, seasonal cleanups, tree and shrub trimming, and leaf removal — one crew handling the whole property instead of several vendors working around each other. The mix changes with the property: older homes in Hyde Park and Zilker need different attention than newer builds in Mueller and Circle C.' },
@@ -611,6 +675,26 @@ export const SERVICE_CITY_FAQS = {
     { q: 'What does maintenance look like on a steep, shaded West Lake Hills lot?', a: 'A plan here covers mowing on slopes, shrub and tree trimming, leaf removal, and seasonal cleanups, with crews who take extra care around stone work, steps, and natural areas. West Lake Hills lots in Rollingwood and Davenport Ranch are often steep, heavily shaded by mature oaks, and full of high-end landscape features that need careful handling.' },
     { q: 'How do you handle oak leaves on a West Lake Hills property?', a: 'Oak leaf litter is a year-round job here, and a thorough blow-off matters as much as the cut itself. Fall cleanups remove leaves before they smother the lawn, spring visits clear winter debris from beds and edges, and we keep the same crew on the property so the slopes, shade, and plantings are handled the same way every visit.' },
   ],
+  'property-maintenance/bee-cave': [
+    { q: 'What does property maintenance cover for a Bee Cave estate?', a: 'Mowing and edging, trimming, yard cleanup, and small repairs, keeping the property looking sharp without constant oversight. Bee Cave properties near Falconhead, Spanish Oaks, Ladera, and Sweetwater are often larger lots with Hill Country terrain and custom landscaping that need experienced, detail-oriented care.' },
+    { q: 'How do you plan maintenance for a large Bee Cave lot?', a: 'Around sun, shade, and soil. Proximity to Lake Travis means water-wise upkeep matters here, and we plan each visit around the lot as it is. Tell us what needs attention and whether you want a one-time visit or ongoing care.' },
+  ],
+  'property-maintenance/cedar-park': [
+    { q: 'What does recurring property care include in Cedar Park?', a: 'Mowing and edging, shrub trimming, bed and debris clearing, and small repairs that keep the property looking sharp. Cedar Park homes in Buttercup Creek, Twin Creeks, and the Ranch at Brushy Creek are often larger family houses with big yards, so upkeep here is a steady routine rather than a one-off job.' },
+    { q: 'How do you handle summer watering on a Cedar Park maintenance plan?', a: 'Hill Country limestone and clay soil means beds dry out fast in summer, so regular watering checks and mulch top-ups matter. We adjust the routine to how each lot actually holds water and shade, and we set up a schedule that fits.' },
+  ],
+  'property-maintenance/georgetown': [
+    { q: 'What does property maintenance cover in Georgetown?', a: 'Mowing, trimming, yard cleanup, and small repairs, keeping the property show-ready between tenants or through the seasons. Georgetown properties split two ways: new homes in Wolf Ranch and Berry Creek that need a steady routine from the start, and established homes near the historic downtown square that need beds refreshed and aging trim repaired.' },
+    { q: 'Do you handle maintenance for Sun City rentals?', a: 'Yes. Sun City residents often want reliable, low-fuss upkeep without constant scheduling. Tell us what needs attention and how often you want us out, and we will set up a routine that fits the property.' },
+  ],
+  'property-maintenance/lakeway': [
+    { q: 'What does property maintenance cover for a Lakeway home?', a: 'Mowing and edging, shrub trimming, yard debris clearing, and small repairs, keeping the property show-ready through the seasons. Lakeway homes in Rough Hollow, Serene Hills, and Flintrock Falls often pair large lots with mature oaks and Hill Country views, so curb appeal matters and upkeep has to keep pace.' },
+    { q: 'How do you keep a Lakeway lake-view property tidy?', a: 'With a clean front yard and tidy beds that frame the view without constant work. Homes backing to Lake Travis often want the approach to the house neat and the beds shaped, and we keep the same crew coming back so the property always looks cared for.' },
+  ],
+  'property-maintenance/round-rock': [
+    { q: 'What does a Round Rock maintenance plan include?', a: 'Mowing, shrub trimming, leaf removal, and seasonal cleanups on one schedule, so the property stays showing-ready between tenants without chasing several vendors. Round Rock has many family homes and rentals across Teravista, Forest Creek, Brushy Creek, and Paloma Lake, and steady turnover keeps landlords and property managers busy.' },
+    { q: 'How does clay soil change a Round Rock maintenance routine?', a: 'Blackland Prairie clay holds water after rain and bakes hard in dry summers, so mowing height and timing matter, and beds need mulch to hold moisture. We adjust the routine to the property rather than running a fixed pattern, and we keep edges, walkways, and entries clean on every visit.' },
+  ],
   'cleaning/austin': [
     { q: 'What does a move-out clean cover in an Austin home?', a: 'Kitchens and baths first, then floors, baseboards, blinds, and light fixtures, with inside cabinets and appliances included. Older homes in Hyde Park and Tarrytown often need extra attention on built-up grime and dusty ceiling fans, while newer condos in Mueller and East Austin usually need a fast turnover between tenants.' },
     { q: 'Do you clean rentals between tenants in Austin?', a: 'Yes. Austin homes turn over constantly, from older houses in Hyde Park and Zilker to newer condos in Mueller and East Austin, and each one needs a clean matched to its condition. Rental turnovers usually need speed as much as thoroughness, so we work top to bottom and dust falls to floors that get cleaned last.' },
@@ -618,6 +702,30 @@ export const SERVICE_CITY_FAQS = {
   'cleaning/west-lake-hills': [
     { q: 'What makes a West Lake Hills deep clean different?', a: 'The homes are larger and multi-level: big kitchens, multiple baths, and mature oak shade that keeps interiors dusty. A deep clean starts where it shows most — kitchens and baths first, then bedrooms and living spaces, inside cabinets and appliances, over baseboards and blinds, and down to floors last — with extra care on stairs, landings, and upper floors.' },
     { q: 'How long does a deep clean take in a West Lake Hills home?', a: 'It depends on the room count and the condition of the property. Large kitchens, multiple baths, and several levels take real time, and steep lots and multi-level layouts take extra care with stairs and landings. Share the room count and condition when you reach out and we will confirm the scope before work begins.' },
+  ],
+  'cleaning/bee-cave': [
+    { q: 'What does a deep clean cover in a Bee Cave home?', a: 'Big kitchens, multiple baths, and custom finishes first — ovens, stone counters, showers, and tile — then baseboards, blinds, and light fixtures throughout. Larger homes near Falconhead, Spanish Oaks, Ladera, and Sweetwater show dust and buildup fast, so a deep clean here means serious time on the surfaces you touch every day, with floors finished last.' },
+    { q: 'Do you handle move-out cleans for Bee Cave rentals?', a: 'Yes. Move-out cleans follow the same top-to-bottom order as a deep clean, so the final walkthrough holds up: kitchens and baths first, then bedrooms and living areas, inside cabinets and appliances, with floors last. Tell us the room count and the property condition and we will confirm the scope and availability.' },
+  ],
+  'cleaning/georgetown': [
+    { q: 'What does a move-out clean include in Georgetown?', a: 'Kitchens and baths first, then bedrooms and living spaces, working inside cabinets and appliances, over baseboards and blinds, and down to the floors last. New owners in Wolf Ranch and Berry Creek usually want a fresh start before moving in, while Sun City residents downsizing often need a thorough clean before the home goes on the market.' },
+    { q: 'How do you clean older Georgetown homes near the square?', a: 'With extra care on worn fixtures and older tile, while still delivering a full deep clean. Older homes near the historic downtown square have surfaces that need a gentler touch, so we adjust the approach room by room instead of treating every surface the same.' },
+  ],
+  'cleaning/hutto': [
+    { q: 'What does a move-out clean cover in a new Hutto home?', a: 'Kitchens and baths first, then bedrooms and living spaces, inside cabinets and appliances, over baseboards and blinds, and down to floors last. Newer builds in Star Ranch, Legends of Hutto, and Riverwalk often still carry construction dust in vents, tracks, and light fixtures, so a turnover clean here includes time on the details a quick wipe misses.' },
+    { q: 'Can you clean a Hutto rental between tenants on a tight date?', a: 'Yes. Much of our Hutto work follows a move, and newer builds usually need a fast clean between tenants. Share the room count and your target date when you reach out and we will confirm the scope and availability before the work begins.' },
+  ],
+  'cleaning/lakeway': [
+    { q: 'What does a deep clean cover in a Lakeway home?', a: 'Multiple baths, big kitchens, and outdoor living spaces that track in Hill Country dust. We clean kitchens and baths first, then bedrooms and living areas, inside cabinets and appliances, baseboards, blinds, and fixtures, with floors last. Lived-in homes get extra time on showers, ovens, and tile grout, where daily use and hard water leave their mark.' },
+    { q: 'Do you clean lake-area homes in Rough Hollow and Serene Hills?', a: 'Yes. Lakeway homes in Rough Hollow, Serene Hills, Flintrock Falls, and Lakeway Highlands are often larger properties with big living spaces, so we plan the visit around the room count and the condition. Tell us the rooms, the condition, and your target date and we will confirm the scope.' },
+  ],
+  'cleaning/pflugerville': [
+    { q: 'What does a move-out clean include in Pflugerville?', a: 'A top-to-bottom clean of kitchens, baths, bedrooms, and living areas — inside cabinets and appliances, baseboards, blinds, and light fixtures — with floors finished last so the home shows well. Families in Blackhawk, Falcon Pointe, Avalon, and Heatherwilde often book us between tenants or before listing a home.' },
+    { q: 'How do you price a Pflugerville deep clean?', a: 'By the home, not by a flat rate. Share the room count, the property condition, and your target date, and we will confirm the scope and availability before the work begins. A lived-in home with built-up grease and grime takes more time than a fresh turnover between tenants.' },
+  ],
+  'cleaning/round-rock': [
+    { q: 'What does a move-out clean cover in Round Rock?', a: 'Kitchens and bathrooms first, then bedrooms and living areas, cleaning inside cabinets and appliances, scrubbing baseboards and fixtures, and finishing floors last so the home is walk-through ready. Most move-out cleans here are booked on a tight turnover deadline, so we work room by room in the same order every time.' },
+    { q: 'Do you clean rentals in Teravista and Forest Creek?', a: 'Yes. Round Rock has a steady stream of families moving between master-planned neighborhoods like Teravista, Forest Creek, Paloma Lake, and Sonoma, and most of our cleaning work here follows a move. Deep cleans for lived-in homes follow the same room-by-room order, with extra time on high-touch surfaces and built-up grease.' },
   ],
   'mulching/austin': [
     { q: 'What mulch works for shaded Austin beds?', a: 'Hardwood or cedar mulch under the live oaks in Hyde Park, Tarrytown, and Zilker, where turf thins out and bare soil shows through. The mulch covers the ground, holds moisture, and keeps weeds from filling the gaps where grass will not grow.' },
@@ -627,6 +735,10 @@ export const SERVICE_CITY_FAQS = {
     { q: 'What mulch holds on a steep West Lake Hills slope?', a: 'Shredded hardwood, because the pieces knit together and hold their place instead of washing downhill in heavy rain. We shape a low edge at the bottom of each bed and keep the layer level, so coverage stays even from the top of the slope to the bottom.' },
     { q: 'How do you mulch under mature oaks without harming them?', a: 'We rake the beds clear of packed oak leaves and twigs first, so new mulch never sits on a wet mat of old leaves. Then we spread a level layer that shades the roots and holds moisture, kept clear of the trunk and spread thin over the root zone — never piled into a volcano that holds moisture against the bark.' },
   ],
+  'mulching/bee-cave': [
+    { q: 'Why does mulching matter for Bee Cave beds?', a: 'Bee Cave properties near Falconhead, Spanish Oaks, and Sweetwater often have larger beds, Hill Country terrain, and native plantings that need mulch to hold moisture through the dry summer. A deep mulch layer is one of the simplest ways to keep beds healthy without constant watering, and Lake Travis proximity makes water-wise planting matter here.' },
+    { q: 'How do you mulch around trees and plantings in Bee Cave?', a: 'We clean out beds, edge crisp borders, and lay fresh mulch at an even depth around trees and plantings, keeping it away from stems and trunks to prevent rot. The mulch goes where the roots are, not piled against the bark.' },
+  ],
   'shrub-trimming/austin': [
     { q: 'What shrubs do you trim most in Austin?', a: 'Ligustrum, Photinia, Indian Hawthorn, Boxwood, Yaupon Holly, and ornamental grasses. The timing matters: cut a flowering shrub at the wrong time and you can strip its buds for the season, so we prune spring bloomers right after they flower and shape non-flowering varieties in late winter before new growth.' },
     { q: 'How do you keep foundation plantings from swallowing an Austin house?', a: 'We shape plantings along the foundation to a clean line, cut back growth that presses against siding and windows, and thin crowded centers so light and air reach the inner branches. The finished planting looks tidy and intentional, with room for the beds below to breathe and the house to show through.' },
@@ -634,6 +746,22 @@ export const SERVICE_CITY_FAQS = {
   'shrub-trimming/west-lake-hills': [
     { q: 'How do you trim hedges on a steep West Lake Hills lot?', a: 'We shape Ligustrum and Boxwood in Rollingwood and Davenport Ranch to a clean, level line, clear growth from stone steps, entries, and windows, and cut back overgrown plants in stages so they stay full. Clippings are hauled away on every visit, and steps and paths are blown clean.' },
     { q: 'Why do West Lake Hills hedges thin out in the middle?', a: 'Shade keeps the hedges damp, and a crowded hedge in deep shade thins out from the inside. We thin crowded centers just enough to let air and light reach the inner branches, shaping the outside to a clean line, so the hedge stays full instead of bare in the middle.' },
+  ],
+  'shrub-trimming/cedar-park': [
+    { q: 'What shrubs do you trim in Cedar Park?', a: 'Yaupon Holly, Boxwood, and Photinia in Buttercup Creek, Twin Creeks, and the Ranch at Brushy Creek, which can quickly crowd rock borders and shade out the beds beneath them. We shape hedges to a clean, level line, clear growth from walkways and windows, and cut back overgrown plants in stages so they fill back in healthy.' },
+    { q: 'Do you haul away clippings after trimming in Cedar Park?', a: 'Yes. Every visit includes haul-away of clippings and a blow-off of paths and driveways. Cedar Park shrubs grow in Hill Country limestone and clay, so staged cutbacks matter — a hard cut all at once can leave a hedge thin for a season.' },
+  ],
+  'shrub-trimming/dripping-springs': [
+    { q: 'What shrubs do you trim on Dripping Springs lots?', a: 'Ligustrum, Yaupon Holly, and ornamental grasses in Belterra, Caliterra, and Headwaters, which can crowd driveways and block windows fast in the growing season. We shape hedges to a clean line, clear growth from entries and paths, and cut back overgrown shrubs in stages so they fill back in healthy in thin Hill Country soil.' },
+    { q: 'How do you trim shrubs on a larger Dripping Springs lot?', a: 'In stages, so the plants recover well and the property stays tidy. Larger lots mean more hedge line to shape and more clippings to haul, so every visit ends with clippings hauled away and the property left tidy.' },
+  ],
+  'shrub-trimming/georgetown': [
+    { q: 'What shrubs do you trim in Georgetown?', a: 'Established Ligustrum and Indian Hawthorn near the historic downtown square that need steady shaping, and fast-growing plantings in Wolf Ranch and Berry Creek that can crowd new walkways within a season. We shape hedges to a clean line, clear growth from entries and windows, and reduce overgrown shrubs in stages so they recover well in the clay and limestone soil.' },
+    { q: 'Do you clear growth from windows and entries in Georgetown?', a: 'Yes. Every visit includes clearing growth from entries and windows, with clippings hauled away and paths blown clean. Georgetown shrubs split two ways, so we shape the established hedges and the fast new growth differently.' },
+  ],
+  'shrub-trimming/hutto': [
+    { q: 'What shrubs do you trim in new Hutto neighborhoods?', a: 'Ligustrum, Photinia, and Boxwood in Star Ranch, Legends of Hutto, and Riverwalk, which can crowd fresh sidewalks and block front windows within a season of planting. We shape hedges to a level line, clear growth from entries and paths, and cut back overgrown plants in stages so young shrubs establish well on Williamson County clay.' },
+    { q: 'How often should young Hutto shrubs be trimmed?', a: 'Often enough that they never crowd the walk or block a window. Hutto shrubs grow fast in new neighborhoods, so a regular trim keeps the hedge line clean and lets young shrubs establish instead of growing wild in their first seasons.' },
   ],
   'flower-bed-planting/austin': [
     { q: 'How do you design a flower bed for an Austin front yard?', a: 'We place taller plants at the back and shorter color up front, mixing perennials like Salvia, Lantana, and Black-Eyed Susan for structure that comes back every year with seasonal annuals like Vincas and Petunias for bold color. Every bed gets soil prep, crisp edging, and deep mulch so it holds moisture through July and August.' },
@@ -643,6 +771,18 @@ export const SERVICE_CITY_FAQS = {
     { q: 'What can you plant in a shaded West Lake Hills bed?', a: 'Shade-tolerant color where the sun rarely reaches, with heat-tolerant perennials like Lantana and Salvia saved for the sunny pockets where the light breaks through. We prep the soil, set plants at proper spacing for Rollingwood and Davenport Ranch lots, and finish with crisp edging and mulch to hold moisture on slopes.' },
     { q: 'How do flower beds stay put on a steep West Lake Hills slope?', a: 'We terrace planting areas with stone edging so soil and mulch hold on the slope, and plant shade-tolerant varieties that root well under the oaks. Mulch is laid deep and held by the edging, so it stays in the bed through heavy rain instead of washing down the grade.' },
   ],
+  'flower-bed-planting/dripping-springs': [
+    { q: 'What plants work in a Dripping Springs flower bed?', a: 'Water-wise, heat-tolerant plants that fit the rugged Hill Country setting: perennials like Salvia, Lantana, and Black-Eyed Susan with seasonal color. Beds in Belterra, Caliterra, and Headwaters often sit on larger lots with native plantings nearby, so we design the bed to look good year-round without constant watering.' },
+    { q: 'How do you build a flower bed on thin Dripping Springs soil?', a: 'We prep the thin soil first, then plant, then finish with crisp edging and mulch to hold moisture. A front-yard bed here is planned around sun, shade, and the lot, so the planting takes hold instead of struggling through the first summer.' },
+  ],
+  'flower-bed-planting/hutto': [
+    { q: 'Can you build flower beds in a new Hutto yard?', a: 'Yes. Many Hutto beds in Star Ranch, Legends of Hutto, and Riverwalk start as bare dirt, so we begin with soil prep suited to Williamson County clay, then plant heat-tolerant perennials like Salvia, Lantana, and Black-Eyed Susan with seasonal annuals for fresh color. A new bed here is planned to root in and grow with the neighborhood.' },
+    { q: 'How do you keep a new Hutto flower bed alive through summer?', a: 'With soil prep, the right plants, and mulch. We finish every bed with crisp edging and a mulch layer to hold summer moisture, so the planting establishes instead of drying out. New beds need that first season of care to root in properly.' },
+  ],
+  'flower-bed-planting/pflugerville': [
+    { q: 'What grows well in a Pflugerville flower bed?', a: 'Heat-tolerant perennials like Lantana, Salvia, and Black-Eyed Susan give lasting color, while seasonal annuals add fresh color through the year. Pflugerville soil is a mix of clay and sandy loam that changes street by street, so we assess each bed before choosing plants and amending the soil.' },
+    { q: 'How do you finish a Pflugerville flower bed?', a: 'With crisp edging and a mulch layer to hold moisture through summer heat and keep the front yard looking polished. Beds in Blackhawk, Falcon Pointe, and Avalon get the same treatment: soil assessed first, plants chosen for the spot, then edging and mulch to finish.' },
+  ],
   'seasonal-cleanup/austin': [
     { q: 'Why do Austin yards need a fall cleanup?', a: 'Leaves left on an Austin lawn through fall can smother the grass and invite fungal problems. Our fall cleanup removes the leaf buildup, cleans out the beds, cuts back dead perennials, and leaves the property tidy heading into the cooler months — and that clean start in fall gives the landscape a much better beginning come spring.' },
     { q: 'What does a spring cleanup cover in Austin?', a: 'March and April are the months to get an Austin property in shape, before the heat arrives and growth takes off. We clear winter debris and dead plant material from beds, clean up overgrown edges, and leave the turf ready for the season. Starting clean means less work all summer, since weeds and dead growth never get a foothold.' },
@@ -650,6 +790,18 @@ export const SERVICE_CITY_FAQS = {
   'seasonal-cleanup/west-lake-hills': [
     { q: 'Why is leaf cleanup a bigger job in West Lake Hills?', a: 'Mature oaks over West Lake Hills lots in Rollingwood and Davenport Ranch drop leaves, twigs, and limbs through much of the year, and the fall drop is heavy. Leaves left on the lawn smother the grass, while leaves in the beds pack down into a wet mat — so we remove them from lawns and beds, clear the steps and walks, and haul everything away.' },
     { q: 'How do you clean steep West Lake Hills lots safely?', a: 'With careful footing on slopes and around stonework. Stone steps and narrow walks get slick and cluttered when leaves pile up, which matters on steep ground, so we clear each step and walkway, blow off the grit, and cut back the growth crowding the edges, so the paths are safe to use again.' },
+  ],
+  'seasonal-cleanup/dripping-springs': [
+    { q: 'What does a seasonal cleanup cover on a Dripping Springs lot?', a: 'Leaves, fallen limbs, and storm debris cleared from lawns, beds, and paths, with overgrown native growth cut back and everything hauled away. Properties in Belterra, Caliterra, and Headwaters often have larger lots with native plantings and natural areas, where debris collects along fence lines and in low spots.' },
+    { q: 'How often should a Dripping Springs property get a seasonal cleanup?', a: 'At least twice a year, spring and fall, so the property looks tended and stays easier to maintain through the next stretch of growth. Larger lots with natural areas collect debris faster than a suburban yard, so the cleanup keeps the lot from getting ahead of you.' },
+  ],
+  'seasonal-cleanup/hutto': [
+    { q: 'What does a seasonal cleanup include in Hutto?', a: 'Leaves and dead growth cleared from beds and lawns, overgrown shrubs and edges cut back, and branches and yard debris hauled away. Hutto homes in Star Ranch, Legends of Hutto, and Riverwalk are often newer lots where leaves, construction debris, and fast summer growth pile up between seasons.' },
+    { q: 'Do new Hutto yards need a seasonal cleanup?', a: 'Yes. For freshly established yards, the visit gives the lawn and plantings a clean start so regular mowing and care can keep up. Newer neighborhoods along SH-130 often have freshly established lawns and beds that need steady help to stay ahead of weeds and fast growth.' },
+  ],
+  'seasonal-cleanup/pflugerville': [
+    { q: 'What does a seasonal cleanup cover in Pflugerville?', a: 'Leaves and dead plant material cleared, overgrowth cut back, and branches and yard debris hauled away from the whole property. Pflugerville homes in Blackhawk, Falcon Pointe, Avalon, and Heatherwilde see leaves pile up in beds and along fences after every windy stretch, and summer growth quickly gets ahead of a busy household.' },
+    { q: 'How often should a Pflugerville yard get a seasonal cleanup?', a: 'Spring and fall work well for most yards, with a single thorough visit enough to reset a yard that has gotten ahead of its owners. Homeowners who book a spring and fall cleanup each year rarely let the yard get ahead of them again.' },
   ],
   'yard-work/austin': [
     { q: 'What does a yard work visit cover in Austin?', a: 'Mowing, edging, string trimming around obstacles, blowing hard surfaces clean, raking, and general debris pickup — the whole yard handled in one trip instead of piecemeal. The list changes with the property, from small lots in Hyde Park and Zilker to larger properties in Circle C and Mueller.' },
@@ -659,6 +811,14 @@ export const SERVICE_CITY_FAQS = {
     { q: 'What does yard work cover on a steep West Lake Hills lot?', a: 'Mowing on slopes, edging, string trimming, blowing hard surfaces clean, and raking up oak leaves, with a careful touch on steep ground. We trim around stone work and beds, clear leaves from entries and patios, and haul off what we collect — and a thorough blow-off matters as much as the cut itself when leaves pile up.' },
     { q: 'Why does the same crew matter for a West Lake Hills yard?', a: 'Steep, shaded lots reward consistency: the same crew learns where the slopes are tricky, which corners collect leaves, and how the shade falls across the lawn. Recurring weekly or bi-weekly visits keep that knowledge working for you, and a one-time cleanup is available when the yard needs a reset.' },
   ],
+  'yard-work/hutto': [
+    { q: 'What yard work do you handle in Hutto?', a: 'Clearing brush, hauling limbs, weeding beds, and tidying yards in Star Ranch, Legends of Hutto, and Riverwalk. Hutto yard work covers the outdoor jobs on new and growing lots, and newer neighborhoods along SH-130 often have freshly established lawns and beds that need steady help to stay ahead of weeds and fast growth.' },
+    { q: 'Can you clear a Hutto yard in one visit?', a: 'Yes. Tell us the tasks on your list and we will work through them and haul away the material. We work through your list in one visit so the property stays tidy, and we haul away what we clear.' },
+  ],
+  'yard-work/pflugerville': [
+    { q: 'What yard work do you handle in Pflugerville?', a: 'Weeding beds, clearing brush, hauling limbs, raking leaves, and tidying lots in Blackhawk, Falcon Pointe, Avalon, and Heatherwilde. Fast growth in the warm months can overwhelm a yard quickly, especially along fences and in side yards that are easy to overlook.' },
+    { q: 'Do you haul away what you clear in Pflugerville?', a: 'Yes. We work through your list in one visit and haul away what we clear so the property stays tidy. A yard that gets ahead of its owners usually just needs one thorough visit to get back on track.' },
+  ],
   'mulch-rock-installation/austin': [
     { q: 'Should I choose mulch or rock for my Austin yard?', a: 'Often both, in different places. We put hardwood or cedar mulch in planted beds where roots need moisture and soil that improves over time, and river rock or decomposed granite where the ground should stay dry and permanent. Hyde Park, Mueller, and Circle C yards each get the mix that fits how the space is used.' },
     { q: 'How does rock help with Austin rain?', a: 'Heavy Austin rain pools fast on flat lots and runs hard down slopes, so we shape river rock swales and dry creek beds that guide water away from foundations and walkways. The rock slows the flow, keeps soil from washing out, and looks intentional even when dry.' },
@@ -666,6 +826,18 @@ export const SERVICE_CITY_FAQS = {
   'mulch-rock-installation/west-lake-hills': [
     { q: 'What ground cover works on a steep, shaded West Lake Hills lot?', a: 'One material cannot cover the whole yard. We install hardwood mulch under the oaks, keeping it clear of trunks, and use river rock and decomposed granite on slopes, steps, and drainage paths where mulch would wash downhill. Each zone gets what holds.' },
     { q: 'How do you build paths on a steep West Lake Hills lot?', a: 'With decomposed granite, which compacts into a level surface that drains well. We lay granite on walkways and between stone steps, edging it so it does not spill onto beds or the lawn, and we set stone borders along each bed so the ground cover stays put through heavy rain.' },
+  ],
+  'mulch-rock-installation/cedar-park': [
+    { q: 'What mulch works best in Cedar Park beds?', a: 'Hardwood and cedar mulch, laid deep to hold moisture in beds that sit in a Hill Country mix of limestone and clay. We install it in beds in Buttercup Creek, Twin Creeks, and the Ranch at Brushy Creek, keeping it clear of stems and trunks, with crisp edging to separate beds from turf.' },
+    { q: 'Where does rock work better than mulch in Cedar Park?', a: 'On paths and in sunny, low-water areas, where decomposed granite and river rock hold their shape through rain and foot traffic. Rock borders hold up where mulch would wash away, and we lay both so beds drain properly.' },
+  ],
+  'mulch-rock-installation/hutto': [
+    { q: 'Can you mulch and rock a brand-new Hutto yard?', a: 'Yes. Many yards in Star Ranch, Legends of Hutto, and Riverwalk start as bare dirt that needs ground cover from the beginning. We install fresh mulch in new beds to hold moisture and keep weeds down while plantings establish, and lay decomposed granite and river rock on paths and in drainage areas where a tougher surface fits better.' },
+    { q: 'How do you finish mulch and rock in a new Hutto bed?', a: 'With clean edging and borders that give each new bed a finished shape, and we grade ground cover so rain drains away from foundations and walkways. A new bed needs that shaping from the start, or water finds its own path.' },
+  ],
+  'mulch-rock-installation/leander': [
+    { q: 'What ground cover works on a Leander Hill Country lot?', a: 'Deep mulch in beds to hold moisture around shade-tolerant plantings, and river rock and decomposed granite on slopes and paths where mulch would slide or wash away. Leander sits on the Hill Country edge, where thin, rocky soil over limestone dries fast and cedar shade changes what grows where.' },
+    { q: 'How do you handle drainage with mulch and rock in Leander?', a: 'We shape drainage areas so summer storms move water away from the house, with stone borders and crisp edging that suit the rocky terrain. Beds in Travisso, Crystal Falls, and Bryson get the same treatment: mulch where it stays put, rock where it would not.' },
   ],
   'junk-haul-off/austin': [
     { q: 'What kinds of junk do you haul from Austin homes?', a: 'A garage full of boxes from the last move, a side yard stacked with broken patio furniture, and a brush pile from the spring oak trim that never got hauled. Our crew loads it all in one visit, working around narrow East Austin driveways, steep entries in Barton Hills, and tight alleys behind Hyde Park duplexes.' },
@@ -675,6 +847,10 @@ export const SERVICE_CITY_FAQS = {
     { q: 'How do you handle a cleanout in a multi-level West Lake Hills home?', a: 'Carefully: steep driveways, stairs, and entries need a crew that works around them. We load furniture, appliances, and remodel debris room by room, protecting floors and door frames on the way out — a remodel or estate load here often means high-end material that takes two people to move safely through a narrow stairwell.' },
     { q: 'What storm debris do you haul in West Lake Hills?', a: 'Mature oaks over West Lake Hills yards drop limbs in storms and shed heavy leaf loads every season, and a shaded lot can hide a brush pile under the canopy for months. We gather limbs and leaves, cut long pieces down, and haul the load away, working under the trees without damaging roots or low branches.' },
   ],
+  'junk-haul-off/dripping-springs': [
+    { q: 'What can you haul off a Dripping Springs property?', a: 'Bulky household items, construction debris, and brush — clearing yards, garages, and storage areas in one visit where access allows. Properties in Belterra, Caliterra, and Headwaters often sit on larger lots, so a cleanout can mean brush piles, limbs, and storm debris across more ground than a suburban yard.' },
+    { q: 'How do you handle brush and storm debris in Dripping Springs?', a: 'We load it and remove it, clearing the property so it is ready for its next use. Share what needs to go and where it sits, and we will clear the space — limbs, brush piles, and debris included — and leave the lot tidy.' },
+  ],
   'pressure-washing/austin': [
     { q: 'What makes Austin driveways get dirty so fast?', a: 'Heat, humidity, oak pollen, and limestone dust coat driveways, patios, and siding fast. Concrete turns dark with algae, north-facing surfaces grow slippery mold, and fences collect years of grime. A spring wash clears the winter buildup before outdoor season, and shaded lots often need a second pass in fall.' },
     { q: 'Do you soft wash siding in Austin?', a: 'Yes. Siding, wood fencing, and delicate stone need a gentler approach than concrete, so we soft wash those surfaces with lower pressure and a cleaning solution that lifts dirt, grime, algae, and mold without forcing water behind the siding or chewing up wood. Tell us which surfaces are siding, wood, or stone when you request a quote, so the method matches the material.' },
@@ -682,6 +858,18 @@ export const SERVICE_CITY_FAQS = {
   'pressure-washing/west-lake-hills': [
     { q: 'Why do West Lake Hills driveways get slippery?', a: 'The lots are steep and heavily shaded by mature oaks, so driveways, walkways, and patios grow slippery algae and collect leaf litter year-round. We wash driveways, sidewalks, patios, and stone steps, treating algae first and degreasing oil marks before the main pass. Shaded, north-facing surfaces here often need a wash twice a year, while sunnier entries do well with one spring cleaning.' },
     { q: 'How do you wash stone steps on a steep West Lake Hills lot?', a: 'Carefully, and with a soft wash on stone and wood where high pressure would cause damage. West Lake Hills homes often have stone steps, sloped walkways, and retaining walls that collect oak pollen and algae, and we work around the landscaping on the slope. Tell us about steep areas or delicate stone when you reach out, so the access and method are planned before work starts.' },
+  ],
+  'pressure-washing/cedar-park': [
+    { q: 'What does pressure washing remove from Cedar Park concrete?', a: 'Limestone dust and oak pollen that settle into concrete pores, stone walls, and patio joints. We wash driveways, sidewalks, patios, and pool decks, treat algae on shaded or north-facing surfaces, and soft wash siding and wood fencing to avoid damage.' },
+    { q: 'How often should a Cedar Park home be pressure washed?', a: 'A spring wash clears the winter grime before outdoor season, and heavily shaded lots around the area\'s oaks often need a second cleaning in fall. Homes in Buttercup Creek, Twin Creeks, and Cypress Canyon see the most buildup where shade holds moisture.' },
+  ],
+  'pressure-washing/dripping-springs': [
+    { q: 'What surfaces do you pressure wash in Dripping Springs?', a: 'Driveways, sidewalks, patios, and pool decks, with algae treated on shaded surfaces and siding and fencing soft washed where high pressure would cause damage. Properties in Belterra, Caliterra, and Headwaters often have long driveways and big patios, so there is more surface to keep clean.' },
+    { q: 'How often should a Dripping Springs property be washed?', a: 'Most homes here do well with a spring wash and a second pass in fall for shaded or north-facing areas. Larger lots mean more surface, and native plantings shed debris onto outdoor surfaces through the year.' },
+  ],
+  'pressure-washing/georgetown': [
+    { q: 'What does pressure washing remove from a Georgetown driveway?', a: 'Oil stains, tire marks, and algae streaks, plus new construction dust that makes it worse. We wash driveways, sidewalks, patios, and garage floors, degrease oil spots first, and soft wash siding and fences where pressure alone would cause damage.' },
+    { q: 'Do Sun City homes need pressure washing more often?', a: 'Shaded patios and north-facing entries often need a second wash in fall, since algae grows fastest where the sun rarely reaches. Newer concrete in Wolf Ranch, Berry Creek, Crystal Falls, and Cimarron Hills shows every stain, so a regular wash keeps it looking new.' },
   ],
   'interior-painting/austin': [
     { q: 'How do you prep older Austin homes for interior painting?', a: 'Older homes in Hyde Park and Tarrytown often have worn plaster, layered paint, and trim that has been painted many times. We take time on sanding, patching, and caulking so the new coat sits smooth instead of showing every old edge. Tell us about peeling areas or soft spots up front so the prep is in the scope, not a surprise mid-job.' },
@@ -691,6 +879,10 @@ export const SERVICE_CITY_FAQS = {
     { q: 'How do you paint a multi-level West Lake Hills home?', a: 'Carefully, from prep to final coat. We protect floors, built-ins, and custom finishes, repair drywall scuffs first, and keep the job site tidy each day. Multi-level layouts mean tall stairwells and vaulted ceilings, and we take the time to cut clean lines on every one.' },
     { q: 'Can paint brighten a shaded West Lake Hills room?', a: 'Yes. Mature oaks shade many West Lake Hills lots, and that shade can leave interior rooms feeling dark even on a bright day. A lighter wall color with bright white trim opens up a shaded living room or bedroom without changing the furniture. We can paint samples on the darkest walls first, so you see the lift in your own light before committing to the whole room.' },
   ],
+  'interior-painting/lakeway': [
+    { q: 'What does interior painting cover in a Lakeway home?', a: 'Walls, ceilings, and trim, with drywall repaired before painting and rooms refreshed that have faded or scuffed over years of use. Lakeway homes in Rough Hollow, Serene Hills, and Flintrock Falls are often larger lake-area properties with big living spaces, multiple bedrooms, and tall ceilings.' },
+    { q: 'Can a color update change a large Lakeway home?', a: 'Yes. A color update can make a large home feel warmer and more current, especially in rooms with Hill Country views that deserve a clean backdrop. Tell us the rooms, colors, and timing and we will confirm the scope.' },
+  ],
   'exterior-painting/austin': [
     { q: 'What wears down Austin exterior paint?', a: 'Strong sun, summer storms, oak pollen, and limestone dust — and paint that was not prepped well peels early. We wash the surfaces, scrape loose paint, caulk gaps, and prime bare wood before any finish coat goes on. That prep is what makes a paint job last in Austin, and it is part of every exterior scope we agree with you.' },
     { q: 'Do you paint older Austin bungalows?', a: 'Yes. Older bungalows in Hyde Park and Tarrytown often have wood siding, cracked trim, and worn window frames that need real prep before painting. We repair what we can, prime the bare wood, and paint siding, trim, doors, and shutters with a weather-resistant finish built for heat and humidity. Tell us about any soft or rotted wood up front so the scope covers it honestly.' },
@@ -698,6 +890,10 @@ export const SERVICE_CITY_FAQS = {
   'exterior-painting/west-lake-hills': [
     { q: 'How do you paint a steep West Lake Hills lot?', a: 'With careful access planning. We set up ladders and lifts around slopes, mature oaks, and stone walls, and we protect the landscaping below as we work. Tall walls and multi-level exteriors take more time, and the estimate should reflect the access work before painting starts.' },
     { q: 'Why do shaded West Lake Hills walls need special prep?', a: 'Shaded, north-facing walls often collect moisture and mildew where oak cover keeps the sun away. We wash those walls thoroughly, check for peeling and soft spots, and prep them carefully before painting with a finish suited to damp, shaded conditions. A repaint that skips the shaded side will fail there first, so we give those walls the same care as the sunny front.' },
+  ],
+  'exterior-painting/lakeway': [
+    { q: 'How do you prep a Lakeway home for exterior paint?', a: 'We wash every surface, then scrape, caulk, and prime before any paint goes on. Lakeway homes in Rough Hollow, Serene Hills, and Flintrock Falls face strong sun and lake humidity, both of which wear paint down, so the prep decides how long the finish lasts.' },
+    { q: 'What wears exterior paint down fastest in Lakeway?', a: 'Sun and lake humidity. Homes backing to Lake Travis often need extra attention on sun-exposed walls and trim, which fade fastest. We use weather-resistant finishes made for Central Texas heat and storms, and we paint siding, trim, doors, and shutters as one job.' },
   ],
   'make-ready-services/austin': [
     { q: 'How fast can an Austin rental be turned between tenants?', a: 'An Austin rental between tenants has a short window: the last tenant is out, the next showing is already on the calendar, and the unit has to look ready. We handle the interior clean, the haul-off, the touch-ups, and the exterior tidy in one coordinated visit, from East Austin duplexes to Circle C family homes and Mueller townhouses.' },
