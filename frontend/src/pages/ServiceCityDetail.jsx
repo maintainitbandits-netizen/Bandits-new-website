@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link, useParams, Navigate } from 'react-router-dom';
-import { ArrowRight, Phone, Check } from 'lucide-react';
-import { SERVICES, COMPANY } from '../mock';
+import { ArrowRight, Phone, Check, MapPin } from 'lucide-react';
+import { SERVICES, SERVICE_AREAS, COMPANY } from '../mock';
 import { SERVICE_AREAS_DETAIL, SERVICE_SEO, SERVICE_CITY_FAQS } from '../seo';
 import { serviceCityIntro, SERVICE_CITY_NOTES, withCity } from '../data/serviceCity';
 import { SERVICE_CITY_DESCRIPTIONS } from '../data/serviceCityDescriptions';
@@ -287,6 +287,20 @@ const ServiceCityDetail = () => {
                 <h3 className="text-white font-semibold">{s.title} in {cityMeta.name}</h3>
                 <span className="mt-3 inline-flex items-center gap-2 text-green-400 text-sm">Learn More <ArrowRight size={14}/></span>
               </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* THIS SERVICE IN NEARBY CITIES — one hop from any city page to its
+          11 siblings, so a crawl of one city page discovers the rest. */}
+      <section className="py-16">
+        <div className="max-w-6xl mx-auto px-5 lg:px-8">
+          <h2 className="font-serif text-3xl md:text-4xl text-white text-center">{svc.title} in Nearby Cities</h2>
+          <p className="text-neutral-400 mt-4 max-w-2xl mx-auto text-center">We provide {svc.title.toLowerCase()} across the Austin metro area — see this service in another city:</p>
+          <div className="flex flex-wrap justify-center gap-3 mt-9">
+            {SERVICE_AREAS.filter(a => a.slug !== city).map(a => (
+              <Link key={a.slug} to={`/services/${slug}/${a.slug}`} className="px-5 py-2.5 rounded-full bg-[#0f0f0f] border border-[#1f1f1f] text-neutral-300 hover:text-green-400 hover:border-green-500/40 transition-colors text-sm inline-flex items-center gap-2"><MapPin size={14}/> {a.name}, TX</Link>
             ))}
           </div>
         </div>

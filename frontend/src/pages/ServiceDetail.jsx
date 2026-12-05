@@ -250,7 +250,8 @@ const ServiceDetail = () => {
         </section>
       )}
 
-      {/* SERVICE AREA CHIPS */}
+      {/* SERVICE AREA CHIPS — each chip goes to this service in that city
+          (blinds has no city pages, so its chips go to the area hubs). */}
       <section className="py-20">
         <div className="max-w-6xl mx-auto px-5 lg:px-8">
           <h2 className="font-serif text-3xl md:text-4xl text-white text-center">{svc.title} Across Greater Austin</h2>
@@ -258,12 +259,19 @@ const ServiceDetail = () => {
           <div className="flex flex-wrap justify-center gap-3 mt-9">
             {isRental || isPainting ? MAKE_READY_AREAS.map(a => a.hasPage ? (
               <Link key={a.slug} to={`/services/${slug}/${a.slug}`} className="px-5 py-2.5 rounded-full bg-[#0f0f0f] border border-[#1f1f1f] text-neutral-300 hover:text-green-400 hover:border-green-500/40 transition-colors text-sm inline-flex items-center gap-2"><MapPin size={14}/> {a.name}, TX</Link>
-            ) : <span key={a.slug} className="px-5 py-2.5 rounded-full bg-[#0f0f0f] border border-[#1f1f1f] text-neutral-300 text-sm inline-flex items-center gap-2"><MapPin size={14}/> {a.name}, TX</span>) : SERVICE_AREAS.map(a => (
+            ) : <span key={a.slug} className="px-5 py-2.5 rounded-full bg-[#0f0f0f] border border-[#1f1f1f] text-neutral-300 text-sm inline-flex items-center gap-2"><MapPin size={14}/> {a.name}, TX</span>) : isBlinds ? SERVICE_AREAS.map(a => (
               <Link key={a.slug} to={`/service-areas/${a.slug}`} className="px-5 py-2.5 rounded-full bg-[#0f0f0f] border border-[#1f1f1f] text-neutral-300 hover:text-green-400 hover:border-green-500/40 transition-colors text-sm inline-flex items-center gap-2">
                 <MapPin size={14}/> {a.name}
               </Link>
+            )) : SERVICE_AREAS.map(a => (
+              <Link key={a.slug} to={`/services/${slug}/${a.slug}`} className="px-5 py-2.5 rounded-full bg-[#0f0f0f] border border-[#1f1f1f] text-neutral-300 hover:text-green-400 hover:border-green-500/40 transition-colors text-sm inline-flex items-center gap-2">
+                <MapPin size={14}/> {a.name}, TX
+              </Link>
             ))}
           </div>
+          <p className="text-neutral-400 text-sm mt-7 text-center">
+            <Link to="/service-areas" className="text-green-400 hover:underline">View all services by area</Link>
+          </p>
         </div>
       </section>
 
