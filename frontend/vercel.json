@@ -38,7 +38,7 @@
     },
     {
       "source": "/services/gutter-cleaning/:city*",
-      "destination": "/services",
+      "destination": "/services/make-ready-services",
       "permanent": true
     },
     {
