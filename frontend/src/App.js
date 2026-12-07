@@ -2,6 +2,7 @@ import React, { useEffect, lazy, Suspense } from 'react';
 import './App.css';
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
+import { Analytics } from '@vercel/analytics/react';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import StickyCallButton from './components/StickyCallButton';
@@ -103,6 +104,7 @@ function App() {
           </Suspense>
           <Toaster />
         </BrowserRouter>
+        <Analytics />
       </div>
     </HelmetProvider>
   );
