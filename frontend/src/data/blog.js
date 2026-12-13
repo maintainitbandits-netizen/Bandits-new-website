@@ -165,7 +165,7 @@ export const BLOG_POSTS = [
         'Store bins, hoses, and tools out of sight.',
       ] },
       { type: 'h2', text: 'The Photo-Ready Finish' },
-      { type: 'p', text: 'Sweep the entry, wipe the front door, and check house numbers and porch lighting. Small details are what buyers remember after the showing. For help getting the outside of a listing ready — mowing, beds, washing, or haul-off — [request a quote](/contact) or call (512) 518-1558.' },
+      { type: 'p', text: 'Sweep the entry, wipe the front door, and check house numbers and porch lighting. Small details are what buyers remember after the showing. For help getting the outside of a listing ready — mowing, beds, washing, or haul-off — [request a quote](/contact) or call (512) 518-1558. Turning a rental between tenants instead? See our [make-ready services in Austin](/make-ready-turnovers).' },
     ],
   },
   roomCleanupPost,
@@ -253,7 +253,7 @@ export const BLOG_POSTS = [
       { type: 'h3', text: 'How fast can a unit be ready?' },
       { type: 'p', text: 'It depends on the scope, the condition and availability — there is no fixed number of days. Sharing your dates early is what makes a short turnaround possible.' },
       { type: 'h2', text: 'Request a Custom Quote' },
-      { type: 'p', text: 'Tell Maintain It Bandits LLC about the property and work needed. We respond within 24 hours, and pricing and scheduling depend on scope and availability. [Request a make-ready quote](/contact?service=make-ready-services) or learn more about [make-ready services](/services/make-ready-services) and [tenant turnover services](/services/tenant-turnover-services) — or call (512) 518-1558.' },
+      { type: 'p', text: 'Tell Maintain It Bandits LLC about the property and work needed. We respond within 24 hours, and pricing and scheduling depend on scope and availability. [Request a make-ready quote](/contact?service=make-ready-services) or learn more about our [make-ready services in Austin](/make-ready-turnovers) and [tenant turnover services](/services/tenant-turnover-services) — or call (512) 518-1558.' },
     ],
   },
   {
@@ -697,7 +697,7 @@ export const BLOG_POSTS = [
       { type: 'h2', text: 'DIY vs. Hiring a Professional Move-Out Cleaner' },
       { type: 'p', text: 'A professional cleaning quote depends on the property condition and the work requested. Review your lease or move-out checklist, then discuss the scope, timing and any documentation you need before booking. Cleaning alone does not guarantee the return of a deposit.' },
       { type: 'h2', text: 'Book Your Move-Out Cleaning in Austin' },
-      { type: 'p', text: 'Maintain It Bandits LLC provides thorough [move-out cleaning services](/services/cleaning) across Austin, Round Rock, Cedar Park, Pflugerville, and surrounding areas. Call (512) 518-1558 to discuss an estimate and availability.' },
+      { type: 'p', text: 'Maintain It Bandits LLC provides thorough [move-out cleaning services](/services/cleaning) across Austin, Round Rock, Cedar Park, Pflugerville, and surrounding areas. Landlords turning a unit between tenants can also hand us the whole [apartment make-ready](/make-ready-turnovers) — cleaning, touch-ups and haul-off in one visit. Call (512) 518-1558 to discuss an estimate and availability.' },
     ],
   },
   {
@@ -727,7 +727,7 @@ export const BLOG_POSTS = [
       { type: 'h2', text: 'New Construction Homes Need Cleaning Too' },
       { type: 'p', text: 'New builds aren\'t as clean as they look. Construction dust, drywall particles, adhesive residue, and paint overspray settle on every surface. Our post-construction cleaning service removes all of it before you move in, protecting your health and your new finishes.' },
       { type: 'h2', text: 'Move-In Cleaning Service in Austin TX' },
-      { type: 'p', text: 'Maintain It Bandits LLC provides professional [move-in cleaning](/services/cleaning) for homes throughout Austin, Round Rock, Cedar Park, Georgetown, Leander, and surrounding areas. Discuss supplies, timing and the work you need when requesting an estimate at (512) 518-1558.' },
+      { type: 'p', text: 'Maintain It Bandits LLC provides professional [move-in cleaning](/services/cleaning) for homes throughout Austin, Round Rock, Cedar Park, Georgetown, Leander, and surrounding areas. Property managers who need the full turn handled can see our [rental turnover crew](/make-ready-turnovers) page. Discuss supplies, timing and the work you need when requesting an estimate at (512) 518-1558.' },
     ],
   },
   {
@@ -852,7 +852,7 @@ export const BLOG_POSTS = [
       { type: 'h2', text: 'When to Book' },
       { type: 'p', text: 'Share your move-out date and target ready date as early as you know them. Crews book up, and a firm date beats a hopeful one — especially around the holidays and the summer leasing season. For the full timeline, see our [tenant turnover planning guide](/blog/tenant-turnover-timeline-austin-tx) and [make-ready checklist](/blog/austin-rental-make-ready-checklist-landlords).' },
       { type: 'h2', text: 'Get Your Rental Ready' },
-      { type: 'p', text: 'Tell Maintain It Bandits LLC about the property, the dates you need and the work involved. Explore our [make-ready services](/services/make-ready-services) and [tenant turnover services](/services/tenant-turnover-services), or [request a make-ready quote](/contact?service=make-ready-services) — call (512) 518-1558. We respond within 24 hours.' },
+      { type: 'p', text: 'Tell Maintain It Bandits LLC about the property, the dates you need and the work involved. Explore our [make-ready services in Austin](/make-ready-turnovers) and [tenant turnover services](/services/tenant-turnover-services), or [request a make-ready quote](/contact?service=make-ready-services) — call (512) 518-1558. We respond within 24 hours.' },
     ],
   },
   {
@@ -903,7 +903,7 @@ export const BLOG_POSTS = [
       { type: 'h2', text: 'Photograph Everything' },
       { type: 'p', text: 'Take dated photos of every room and every issue you flag — wide shots for condition, close-ups for damage. Keep them with the move-out report and the lease file. If the condition will be discussed with the outgoing or incoming tenant, a photo record keeps the conversation factual. Follow your lease and local rules on tenant belongings and deposit documentation; this checklist is a starting point, not legal advice.' },
       { type: 'h2', text: 'When to Call a Vendor' },
-      { type: 'p', text: 'Handle the walkthrough yourself, but send the work out when it needs a crew: deep cleaning, haul-off, paint touch-ups, yard work and anything that needs a ladder or a trade. Share your photos, checklist and target ready date when you request a quote — it is how a vendor prices accurately without a second visit. See our [make-ready services](/services/make-ready-services), [tenant turnover services](/services/tenant-turnover-services) and [cleaning services](/services/cleaning), or [request a quote](/contact?service=make-ready-services) — call (512) 518-1558.' },
+      { type: 'p', text: 'Handle the walkthrough yourself, but send the work out when it needs a crew: deep cleaning, haul-off, paint touch-ups, yard work and anything that needs a ladder or a trade. Share your photos, checklist and target ready date when you request a quote — it is how a vendor prices accurately without a second visit. See our [apartment make-ready](/make-ready-turnovers) page, [tenant turnover services](/services/tenant-turnover-services) and [cleaning services](/services/cleaning), or [request a quote](/contact?service=make-ready-services) — call (512) 518-1558.' },
     ],
   },
   {

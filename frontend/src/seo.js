@@ -225,7 +225,7 @@ export const SERVICE_SEO = {
       { heading: 'Complete Property Care \u2014 One Trusted Company', body: 'Why juggle 5 vendors when one team can keep your entire property in shape? Our property maintenance plans cover lawn care, landscape care, seasonal cleanups, tree and shrub trimming, leaf removal, and storm cleanup \u2014 with consistent crews and reliable scheduling.' },
       { heading: 'Residential Property Maintenance', body: 'Routine and seasonal maintenance for Austin homeowners who want their property looking its best without lifting a finger — lawn care, beds, trimming, leaf removal, and cleanups on a schedule that fits the season.' },
       { heading: 'Commercial Property Maintenance', body: 'HOAs, multi-family, retail, and small office properties. We offer recurring maintenance contracts with punch lists, seasonal packages, a single point of contact, and reliable invoicing — one crew for the whole property, scheduled around your tenants and your calendar.' },
-      { heading: 'For Landlords & Property Managers', body: 'Rental portfolios need a vendor who answers, shows up, and documents the work. We coordinate recurring maintenance around turnovers and lease dates, keep one point of contact for the whole portfolio, and provide photo documentation on request. Tell us how many doors you manage and we will discuss a maintenance plan.' },
+      { heading: 'For Landlords & Property Managers', body: 'Rental portfolios need a vendor who answers, shows up, and documents the work. We coordinate recurring maintenance around turnovers and lease dates, keep one point of contact for the whole portfolio, and provide photo documentation on request. Tell us how many doors you manage and we will discuss a maintenance plan. When a unit turns, our [make-ready services in Austin](/make-ready-turnovers) cover the full scope between tenants.' },
       { heading: 'Seasonal Cleanups', body: 'Spring cleanups to wake your landscape from winter, fall cleanups to prep beds for cooler months, and storm response when Mother Nature gets rough.' },
     ],
     faqs: [
@@ -241,7 +241,7 @@ export const SERVICE_SEO = {
     longContent: [
       { heading: 'Move-In & Move-Out Cleaning You Can Trust', body: 'Whether you\u2019re moving into your dream home or trying to get your deposit back, our cleaning crews do the deep work \u2014 inside cabinets, inside appliances, baseboards, blinds, light fixtures, and every corner most people forget.' },
       { heading: 'Deep Cleaning for Austin Homes', body: 'Top-to-bottom cleans that include scrubbing of kitchens, bathrooms, floors, baseboards, fixtures, and high-touch surfaces.' },
-      { heading: 'For Landlords & Airbnb Hosts', body: 'Between tenants, a move-out clean is the first step of every turn — we clean kitchens, bathrooms, floors, and fixtures so the unit is ready to show. For Airbnb and short-term rental hosts, we handle turnover cleans on your changeover schedule, with the same scope every time so guests walk into a consistently clean space.' },
+      { heading: 'For Landlords & Airbnb Hosts', body: 'Between tenants, a move-out clean is the first step of every turn — we clean kitchens, bathrooms, floors, and fixtures so the unit is ready to show. For Airbnb and short-term rental hosts, we handle turnover cleans on your changeover schedule, with the same scope every time so guests walk into a consistently clean space. Need more than the clean — touch-ups, haul-off and repairs too? That is our [apartment make-ready](/make-ready-turnovers) scope.' },
       { heading: 'Rodent Droppings and Specialty Cleanup', body: 'Rodent droppings can require special precautions. Describe the affected area and conditions when you request an estimate so safety requirements, appropriate methods and the scope of work can be discussed.' },
       { heading: 'Planning Your Cleaning Request', body: 'Tell us which rooms and surfaces need attention, your desired date and any requests for supplies or products. The work and schedule depend on the agreed scope and availability.' },
     ],
@@ -440,7 +440,7 @@ export const SERVICE_SEO = {
       },
       {
         heading: 'Great for Landlords and Property Managers',
-        body: 'Share the property location, the items or brush to be removed, and your preferred date. We can discuss a haul-off quote and availability for landlords and property managers.',
+        body: 'Share the property location, the items or brush to be removed, and your preferred date. We can discuss a haul-off quote and availability for landlords and property managers. Clearing a unit between tenants? Our [rental turnover crew](/make-ready-turnovers) handles the trash-out and the rest of the turn.',
       },
       {
         heading: 'What We Can and Cannot Haul',
