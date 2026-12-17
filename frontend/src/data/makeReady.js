@@ -17,3 +17,4 @@ export const MAKE_READY_ROOM_CHECKLIST = content.roomChecklist;
 export const TURN_TIMELINE = content.timeline;
 export const MAKE_READY_AUDIENCES = content.audiences;
 export const MAKE_READY_FAQS = content.faqs;
+export const MAKE_READY_PRICING = content.pricing;

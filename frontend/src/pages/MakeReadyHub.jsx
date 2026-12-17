@@ -8,7 +8,7 @@ import { COMPANY } from '../mock';
 import {
   MAKE_READY_META, MAKE_READY_HEADLINE, MAKE_READY_INTRO, MAKE_READY_PAINTING_CALLOUT, MAKE_READY_AREAS,
   MAKE_READY_AREA_INTRO, MAKE_READY_PACKAGES, MAKE_READY_HUB_CHECKLIST, MAKE_READY_ROOM_CHECKLIST,
-  TURN_TIMELINE, MAKE_READY_AUDIENCES, MAKE_READY_FAQS, MAKE_READY_SPOTLIGHT,
+  TURN_TIMELINE, MAKE_READY_AUDIENCES, MAKE_READY_FAQS, MAKE_READY_SPOTLIGHT, MAKE_READY_PRICING,
 } from '../data/makeReady';
 import { BUSINESS_SCHEMA_ID, SERVICE_AREA_TOWNS } from '../config/site';
 import roomCleanupPost from '../data/roomCleanupPost.json';
@@ -190,6 +190,39 @@ const MakeReadyHub = () => {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="py-20 bg-[#080808] border-y border-[#161616]" id="pricing">
+        <div className="max-w-6xl mx-auto px-5 lg:px-8">
+          <div className="max-w-2xl">
+            <Badge icon={ClipboardList}>Pricing</Badge>
+            <h2 className="font-serif text-3xl md:text-5xl text-white mt-5">{MAKE_READY_PRICING.heading}</h2>
+            <p className="text-neutral-400 mt-5 leading-relaxed">{MAKE_READY_PRICING.intro}</p>
+          </div>
+          <div className="mt-10 overflow-x-auto rounded-2xl border border-[#242a24]">
+            <table className="w-full min-w-[640px] text-left text-sm">
+              <thead><tr className="bg-[#101a12] text-white">{MAKE_READY_PRICING.columns.map(c => <th key={c} className="px-5 py-4 font-semibold">{c}</th>)}</tr></thead>
+              <tbody>{MAKE_READY_PRICING.rows.map(row => (
+                <tr key={row.service} className="border-t border-[#242a24] bg-[#0f0f0f]">
+                  <td className="px-5 py-4 text-white font-semibold">{row.service}</td>
+                  <td className="px-5 py-4 text-neutral-300">{row.oneBed}</td>
+                  <td className="px-5 py-4 text-neutral-300">{row.twoBed}</td>
+                  <td className="px-5 py-4 text-neutral-300">{row.house}</td>
+                </tr>))}
+              </tbody>
+            </table>
+          </div>
+          <div className="grid md:grid-cols-3 gap-5 mt-5">
+            {MAKE_READY_PRICING.fullTurn.map(item => (
+              <div key={item.name} className="bg-[#0f0f0f] border border-[#242a24] rounded-2xl p-6">
+                <h3 className="text-white font-semibold">{item.name}</h3>
+                <p className="text-green-400 font-serif text-2xl mt-2">{item.price}</p>
+              </div>
+            ))}
+          </div>
+          <p className="text-neutral-500 text-sm mt-6">{MAKE_READY_PRICING.note}</p>
+          <Link to={QUOTE_LINK} className="mt-6 inline-flex items-center gap-2 text-green-400 font-semibold hover:text-green-300">Get a flat quote for your property <ArrowRight size={16} /></Link>
         </div>
       </section>
 

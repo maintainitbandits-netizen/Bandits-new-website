@@ -303,7 +303,7 @@
       "Yard tidy and walkthrough, so the next lease locks in without a gap"
     ],
     "tenant-turnover-services/pflugerville": [
-      "Trash-out first, then the clean, then touch-ups — in that order, every unit",
+      "Trash-out first, then the clean, then touch-ups \u2014 in that order, every unit",
       "Condition documented as we work: what the last tenant left, what is worn",
       "Kitchens and baths deep cleaned, haul-off handled, walls touched up",
       "Units sequenced across Blackhawk, Falcon Pointe, and Avalon so showings stay on schedule"
@@ -371,7 +371,7 @@
   "faqs": [
     {
       "q": "How much does a make-ready cost in Austin, TX?",
-      "a": "There is no single price — it depends on the size of the unit, its condition after move-out, and how much of the scope you need, from a light clean and touch-ups to a full trash-out, repairs and exterior work. Send the property location, photos and your checklist and we will walk it and give you a flat quote before any work starts. Estimates are free."
+      "a": "Starting-at pricing: make-ready clean from $195 (1-bedroom), $245 (2-bedroom), or $450 (house); punch work from $175/$225/$325; full paint from $550/$750/$1,000; carpet cleaning from $125/$175/$250. A light full turn starts at $1,250 and a standard full turn at $2,000; heavy turns are quoted per property. Final price depends on size, condition, and scope, and is confirmed in a flat quote before work starts. Estimates are free."
     },
     {
       "q": "What is included in an apartment make-ready?",
@@ -379,19 +379,19 @@
     },
     {
       "q": "Do you work with property managers and landlords?",
-      "a": "Yes — most of our make-ready work is for property managers, landlords and investors turning rentals between tenants. Send your checklist once and we scope each unit from it, schedule turns as a batch, and document the finished unit with photos. One point of contact and one invoice for the portfolio."
+      "a": "Yes \u2014 most of our make-ready work is for property managers, landlords and investors turning rentals between tenants. Send your checklist once and we scope each unit from it, schedule turns as a batch, and document the finished unit with photos. One point of contact and one invoice for the portfolio."
     },
     {
       "q": "What areas do you cover for make-ready work?",
-      "a": "Austin and surrounding communities, generally within about 50 miles — including Round Rock, Pflugerville, Cedar Park, Georgetown, Leander, Hutto, Taylor, Lakeway, Bee Cave, West Lake Hills and Dripping Springs. Tell us the property location and we will confirm service and availability."
+      "a": "Austin and surrounding communities, generally within about 50 miles \u2014 including Round Rock, Pflugerville, Cedar Park, Georgetown, Leander, Hutto, Taylor, Lakeway, Bee Cave, West Lake Hills and Dripping Springs. Tell us the property location and we will confirm service and availability."
     },
     {
-      "q": "Which service fits my situation — make-ready or tenant turnover?",
+      "q": "Which service fits my situation \u2014 make-ready or tenant turnover?",
       "a": "They are two ways into the same work. Make-ready services are the scope: everything that can be included to prepare a rental, from cleaning and touch-ups to haul-off and exterior work. Tenant turnover services are the sequence: the step-by-step order a turn follows, from trash-out to the final walkthrough with photos. If you know what needs doing, start with make-ready; if you want the process laid out, start with turnover."
     },
     {
       "q": "How fast can a turn be scheduled?",
-      "a": "Tell us your target ready date when you get in touch. We respond within 24 hours, and the schedule depends on the scope and availability — a single unit usually moves faster than several turning over in the same week."
+      "a": "Tell us your target ready date when you get in touch. We respond within 24 hours, and the schedule depends on the scope and availability \u2014 a single unit usually moves faster than several turning over in the same week."
     },
     {
       "q": "What should I have ready before I ask for a quote?",
@@ -407,7 +407,7 @@
     },
     {
       "q": "What if the property needs work outside a make-ready scope?",
-      "a": "Tell us about it in your request. Some work is part of a make-ready scope, and some — such as licensed-trade work — needs a separate discussion. We confirm what is included before work starts so there are no surprises."
+      "a": "Tell us about it in your request. Some work is part of a make-ready scope, and some \u2014 such as licensed-trade work \u2014 needs a separate discussion. We confirm what is included before work starts so there are no surprises."
     }
   ],
   "roomChecklist": [
@@ -465,5 +465,56 @@
         "Final walkthrough with photos so the unit is ready to list and show"
       ]
     }
-  ]
+  ],
+  "pricing": {
+    "heading": "Make-ready pricing",
+    "intro": "Starting-at prices for Austin-area rentals. Final price depends on size, condition, and scope \u2014 confirmed in a flat quote before work starts. Estimates are free.",
+    "columns": [
+      "Service",
+      "1-bedroom",
+      "2-bedroom",
+      "House"
+    ],
+    "rows": [
+      {
+        "service": "Make-ready clean",
+        "oneBed": "from $195",
+        "twoBed": "from $245",
+        "house": "from $450"
+      },
+      {
+        "service": "Punch work",
+        "oneBed": "from $175",
+        "twoBed": "from $225",
+        "house": "from $325"
+      },
+      {
+        "service": "Full paint",
+        "oneBed": "from $550",
+        "twoBed": "from $750",
+        "house": "from $1,000"
+      },
+      {
+        "service": "Carpet cleaning",
+        "oneBed": "from $125",
+        "twoBed": "from $175",
+        "house": "from $250"
+      }
+    ],
+    "fullTurn": [
+      {
+        "name": "Light full turn",
+        "price": "from $1,250"
+      },
+      {
+        "name": "Standard full turn",
+        "price": "from $2,000"
+      },
+      {
+        "name": "Heavy full turn",
+        "price": "Quoted per property"
+      }
+    ],
+    "note": "Heavy turns, trash-outs, and repair-heavy units are quoted after we see the property and your checklist."
+  }
 }
