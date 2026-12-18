@@ -4,7 +4,7 @@ import { MapPin, ArrowRight, Phone, Check, Home as HomeIcon } from 'lucide-react
 import { SERVICES, COMPANY, SERVICE_AREAS } from '../mock';
 import { SERVICE_AREAS_DETAIL } from '../seo';
 import { withCity } from '../data/serviceCity';
-import { BUSINESS_SCHEMA_ID } from '../config/site';
+import { SITE_ORIGIN, BUSINESS_SCHEMA_ID } from '../config/site';
 import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
 import CTASection from '../components/CTASection';
@@ -25,6 +25,8 @@ const ServiceAreaDetail = () => {
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'Service',
+    '@id': `${SITE_ORIGIN}/service-areas/${slug}#service`,
+    'url': `${SITE_ORIGIN}/service-areas/${slug}`,
     'name': `Lawn care and home services in ${meta.fullName}`,
     'serviceType': 'Lawn care and home services',
     'provider': {
