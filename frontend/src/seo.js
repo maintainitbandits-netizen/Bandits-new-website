@@ -243,12 +243,30 @@ export const SERVICE_SEO = {
       { heading: 'Deep Cleaning for Austin Homes', body: 'Top-to-bottom cleans that include scrubbing of kitchens, bathrooms, floors, baseboards, fixtures, and high-touch surfaces.' },
       { heading: 'For Landlords & Airbnb Hosts', body: 'Between tenants, a move-out clean is the first step of every turn — we clean kitchens, bathrooms, floors, and fixtures so the unit is ready to show. For Airbnb and short-term rental hosts, we handle turnover cleans on your changeover schedule, with the same scope every time so guests walk into a consistently clean space. Need more than the clean — touch-ups, haul-off and repairs too? That is our [apartment make-ready](/make-ready-turnovers) scope.' },
       { heading: 'Rodent Droppings and Specialty Cleanup', body: 'Rodent droppings can require special precautions. Describe the affected area and conditions when you request an estimate so safety requirements, appropriate methods and the scope of work can be discussed.' },
+      { heading: 'Do you clean offices and commercial spaces?', body: 'Yes \u2014 recurring [commercial cleaning](/services/commercial-cleaning) for Austin-area offices, dental and medical practices runs weekly, several nights a week, or nightly, with starting-at monthly pricing published on that page and a final quote after a walkthrough.' },
       { heading: 'Planning Your Cleaning Request', body: 'Tell us which rooms and surfaces need attention, your desired date and any requests for supplies or products. The work and schedule depend on the agreed scope and availability.' },
     ],
     faqs: [
       { q: 'Do you bring your own supplies?', a: 'Mention any supply or product preferences when requesting a quote so the details can be discussed for your property.' },
       { q: 'How long does a move-out clean take?', a: 'Timing depends on the property size, condition and agreed work. Share your target date when requesting a quote.' },
       { q: 'Is rodent cleanup safe?', a: 'Do not sweep or vacuum rodent droppings. Follow current CDC guidance and discuss the conditions, precautions and appropriate scope before work begins.' },
+    ],
+  },
+  'commercial-cleaning': {
+    metaTitle: 'Commercial Cleaning Austin TX | Janitorial Service from $400/mo',
+    metaDesc: 'Recurring commercial cleaning and janitorial service in Austin TX for offices, dental and medical practices. Weekly from $400/mo, 3x/week from $1,000/mo. Walkthrough quotes: (512) 518-1558.',
+    keywords: 'commercial cleaning Austin TX, janitorial service Austin, office cleaning Austin TX, dental office cleaning Austin, medical office cleaning Austin, recurring cleaning service Austin',
+    longContent: [
+      { heading: 'What does recurring commercial cleaning include?', body: 'A recurring clean covers the areas your staff and customers use every day: restrooms cleaned and checked for restocking, trash and recycling pulled, floors swept, mopped, and vacuumed, break rooms and kitchenettes wiped down, and glass, doors, and high-touch surfaces cleaned. The exact scope is set after a walkthrough of your space, so the checklist matches your square footage, restrooms, and floor types instead of a generic template.' },
+      { heading: 'How often should an office or practice be cleaned?', body: 'Most small offices start with weekly cleaning. Dental and medical practices, and offices with steady foot traffic, usually need several nights a week so restrooms, operatories, and waiting areas reset before the next day. Nightly service fits larger spaces and high-traffic locations. We will recommend a frequency at the walkthrough based on headcount, visitors, and how the space actually gets used.' },
+      { heading: 'Who is commercial cleaning a fit for?', body: 'Offices, dental and medical practices, and other commercial spaces across Austin and Central Texas that want a local crew and one point of contact instead of a national contract. Starting-at pricing is published on this page \u2014 weekly small-office cleaning from $400/mo and weekly dental/medical cleaning from $500/mo \u2014 and your final quote is confirmed after a walkthrough. Need a one-time clean instead? See our [cleaning services](/services/cleaning) for move-in, move-out, and turnover cleans, or [make-ready turnovers](/make-ready-turnovers) for rental turns.' },
+      { heading: 'How do I get a commercial cleaning quote?', body: 'Call (512) 518-1558 or request a quote online and we will schedule a walkthrough of your space. Pricing depends on square footage, number of restrooms, floor types, and how many nights a week you need service. Nightly cleaning and larger spaces are quoted after the walkthrough rather than from a starting-at number.' },
+    ],
+    faqs: [
+      { q: 'How much does commercial cleaning cost in Austin?', a: 'Starting-at pricing: small-office weekly cleaning from $400/mo, dental/medical weekly cleaning from $500/mo, and 3x-per-week service from $1,000/mo. Nightly cleaning and larger spaces are quoted after a walkthrough based on square footage, restrooms, and scope.' },
+      { q: 'Do you clean dental and medical offices?', a: 'Yes. Dental and medical practices are a core part of our recurring commercial cleaning in the Austin area, with weekly service starting at $500/mo and multi-night schedules available. Scope is confirmed at a walkthrough.' },
+      { q: 'What areas do you serve for commercial cleaning?', a: 'Austin and Central Texas, including Round Rock, Cedar Park, Georgetown, Pflugerville, Leander, Hutto, Manor, Taylor, Buda, Kyle, Bee Cave, Lakeway, and Dripping Springs. Call (512) 518-1558 to confirm your location.' },
+      { q: 'How do I get an exact price?', a: 'Schedule a walkthrough. We look at square footage, restrooms, floor types, and frequency, then confirm a monthly price for your space. Published prices are starting-at ("from") prices.' },
     ],
   },
   'mulching': {
@@ -426,10 +444,14 @@ export const SERVICE_SEO = {
     ],
   },
   'junk-haul-off': {
-    metaTitle: 'Junk Haul-Off Austin TX | Maintain It Bandits LLC',
-    metaDesc: 'Fast junk and brush haul-off in Austin TX. Yard debris, brush piles, storm waste, and junk removed quickly. Request an estimate. Call (512) 518-1558.',
-    keywords: 'junk haul off Austin TX, brush removal Austin TX, yard debris removal Austin, storm debris cleanup Austin TX',
+    metaTitle: 'Junk Removal Austin TX | Haul-Off Pricing from $125',
+    metaDesc: 'Junk removal and haul-off in Austin TX from $125 for a single item, full loads from $750. Brush, yard debris, storm waste, and cleanout junk. Text a photo to (512) 518-1558 for a quote.',
+    keywords: 'junk removal Austin TX, junk haul off Austin TX, brush removal Austin TX, yard debris removal Austin, storm debris cleanup Austin TX, junk removal cost Austin',
     longContent: [
+      {
+        heading: 'How much does junk removal cost in Austin?',
+        body: 'Junk removal pricing starts at $125 for a single item, $250 for a quarter load, $450 for a half load, $595 for a three-quarter load, and $750 for a full load. Those are starting-at prices \u2014 your final price depends on volume, weight, and access, and is confirmed before we load anything. Text photos of what needs to go to (512) 518-1558 and we will quote it from the pictures.',
+      },
       {
         heading: 'We Handle the Stuff No One Else Wants to Deal With',
         body: 'Big brush piles from a tree trim. Storm debris scattered across the yard. A garage full of junk you have been meaning to clear out for two years. Old patio furniture, broken equipment, wood scraps, and landscaping waste. Our crew loads it all up and hauls it away, leaving your property completely clear. No mess left behind.',
@@ -449,7 +471,8 @@ export const SERVICE_SEO = {
     ],
     faqs: [
       { q: 'How quickly can you do a haul-off?', a: 'Tell us what needs to be removed and your preferred date so we can discuss availability.' },
-      { q: 'How is haul-off priced?', a: 'Pricing depends on the type and amount of material, access and agreed work. Request a custom quote for your property.' },
+      { q: 'How much does junk removal cost in Austin?', a: 'Starting-at pricing by load size: single item from $125, quarter load from $250, half load from $450, three-quarter load from $595, full load from $750. Final price depends on volume, weight, and access and is confirmed from your photos before work starts.' },
+      { q: 'Can I get a junk removal quote from a photo?', a: 'Yes \u2014 text photos of what needs to go to (512) 518-1558 and we will confirm your price before scheduling. Photos of the pile and the access path (driveway, gate, stairs) make the quote exact.' },
       { q: 'Do you do storm debris cleanup?', a: 'Storm debris cleanup and haul-off can be discussed for your property. Share your location, the material and your preferred date to confirm scope and availability.' },
       { q: 'Can you clear a whole lot or overgrown property?', a: 'Yes. Full lot clearing and heavily overgrown property cleanups are jobs we handle regularly. Contact us for a custom quote.' },
     ],

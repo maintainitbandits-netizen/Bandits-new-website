@@ -91,6 +91,7 @@ const ROUTES = new Set([
   "/services/cleaning/round-rock",
   "/services/cleaning/taylor",
   "/services/cleaning/west-lake-hills",
+  "/services/commercial-cleaning",
   "/services/exterior-painting",
   "/services/exterior-painting/austin",
   "/services/exterior-painting/bee-cave",

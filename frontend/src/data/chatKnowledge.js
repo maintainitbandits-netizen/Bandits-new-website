@@ -60,7 +60,7 @@ export const PICKER_CATEGORIES = [
     id: 'make-ready',
     label: 'Rental make-ready and tenant turnovers',
     note: '',
-    slugs: ['make-ready-services', 'tenant-turnover-services', 'cleaning'],
+    slugs: ['make-ready-services', 'tenant-turnover-services', 'cleaning', 'commercial-cleaning'],
   },
   {
     id: 'apartment',
@@ -213,6 +213,7 @@ const SERVICE_KEYWORDS = [
   { re: /\b(make.ready|make ready|unit turn|turnover|turn over)\b/, slug: 'make-ready-services' },
   { re: /\b(tenant|move.out clean|move.in clean|move out|move in)\b/, slug: 'tenant-turnover-services' },
   { re: /\b(pressure wash|power wash|driveway clean|house wash|soft wash)\b/, slug: 'pressure-washing' },
+  { re: /\b(commercial clean|janitorial|office clean|dental.*clean|medical.*clean)\b/, slug: 'commercial-cleaning' },
   { re: /\b(cleaning|deep clean|house clean|maid)\b/, slug: 'cleaning' },
   { re: /\b(paint|painting)\b/, slug: 'interior-painting' },
   { re: /\b(mulch)\b/, slug: 'mulching' },

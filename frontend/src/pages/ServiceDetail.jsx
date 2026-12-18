@@ -31,6 +31,9 @@ const ServiceDetail = () => {
   // Blinds is a new service line: the H1 names the service directly instead
   // of the template's "{title} in Austin, TX" form.
   const isBlinds = slug === 'blinds-installation';
+  // Commercial cleaning is one Austin/Central Texas page (no city pages);
+  // its area chips go to the area hubs like blinds.
+  const hasNoCityPages = isBlinds || slug === 'commercial-cleaning';
   const paintingProjects = slug === 'interior-painting' ? interiorPaintingProjects : slug === 'exterior-painting' ? exteriorPaintingProjects : null;
   const paintingType = slug === 'interior-painting' ? 'interior' : 'exterior';
   // Every service CTA preselects that service on the contact form
@@ -101,6 +104,7 @@ const ServiceDetail = () => {
     'fertilization': ['fall-lawn-care-checklist-central-texas', 'spring-lawn-care-guide-austin-texas', 'austin-lawn-watering-schedule-monthly-guide', 'how-much-does-lawn-care-cost-austin-tx', 'when-to-plant-st-augustine-grass-austin'],
     'sod-installation': ['when-to-plant-st-augustine-grass-austin', 'bermuda-vs-st-augustine-vs-zoysia-austin'],
     'property-maintenance': ['austin-rental-make-ready-checklist-landlords', 'curb-appeal-before-listing-austin-tx'],
+    'commercial-cleaning': ['deep-cleaning-vs-regular-cleaning-austin-tx', 'how-much-does-house-cleaning-cost-austin-tx'],
     'cleaning': ['move-out-cleaning-checklist-austin-tx', 'move-in-cleaning-service-austin-tx', 'deep-cleaning-vs-regular-cleaning-austin-tx', 'how-much-does-house-cleaning-cost-austin-tx'],
     'mulching': ['mulching-guide-austin-texas-when-how-much'],
     'mulch-rock-installation': ['mulching-guide-austin-texas-when-how-much', 'best-native-texas-plants-low-maintenance-landscape'],
@@ -239,6 +243,44 @@ const ServiceDetail = () => {
         </div>
       </section>
 
+            {/* STARTING-AT PRICING (services that publish prices) */}
+      {svc.pricing && (
+        <section id="pricing" className="py-20 bg-[#080808] border-y border-[#161616]">
+          <div className="max-w-4xl mx-auto px-5 lg:px-8">
+            <h2 className="font-serif text-3xl md:text-4xl text-white">{svc.pricing.heading}</h2>
+            <p className="text-neutral-300 mt-4 leading-relaxed text-lg">{svc.pricing.intro}</p>
+            <div className="mt-8 overflow-x-auto rounded-2xl border border-[#1c1c1c]">
+              <table className="w-full text-left">
+                <thead>
+                  <tr className="bg-[#0f0f0f]">
+                    {svc.pricing.columns.map(col => (
+                      <th key={col} className="px-6 py-4 text-white font-semibold">{col}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {svc.pricing.rows.map(row => (
+                    <tr key={row[0]} className="border-t border-[#1c1c1c]">
+                      <td className="px-6 py-4 text-neutral-200">{row[0]}</td>
+                      <td className="px-6 py-4 text-green-400 font-semibold whitespace-nowrap">{row[1]}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-neutral-400 text-sm mt-5 leading-relaxed">{svc.pricing.footnote}</p>
+            <div className="flex flex-col sm:flex-row gap-4 mt-8">
+              {svc.pricing.ctaHref.startsWith('sms:') || svc.pricing.ctaHref.startsWith('tel:') ? (
+                <a href={svc.pricing.ctaHref} className="btn-green inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold">{svc.pricing.ctaLabel} <ArrowRight size={18}/></a>
+              ) : (
+                <Link to={svc.pricing.ctaHref} className="btn-green inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold">{svc.pricing.ctaLabel} <ArrowRight size={18}/></Link>
+              )}
+              <a href={`tel:${COMPANY.phoneRaw}`} className="btn-dark inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold"><Phone size={18} className="text-green-400"/> {COMPANY.phone}</a>
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* SEO LONG-FORM CONTENT */}
       {seo.longContent && (
         <section className="py-20 bg-[#080808]">
@@ -262,7 +304,7 @@ const ServiceDetail = () => {
           <div className="flex flex-wrap justify-center gap-3 mt-9">
             {isRental || isPainting ? MAKE_READY_AREAS.map(a => a.hasPage ? (
               <Link key={a.slug} to={`/services/${slug}/${a.slug}`} className="px-5 py-2.5 rounded-full bg-[#0f0f0f] border border-[#1f1f1f] text-neutral-300 hover:text-green-400 hover:border-green-500/40 transition-colors text-sm inline-flex items-center gap-2"><MapPin size={14}/> {a.name}, TX</Link>
-            ) : <span key={a.slug} className="px-5 py-2.5 rounded-full bg-[#0f0f0f] border border-[#1f1f1f] text-neutral-300 text-sm inline-flex items-center gap-2"><MapPin size={14}/> {a.name}, TX</span>) : isBlinds ? SERVICE_AREAS.map(a => (
+            ) : <span key={a.slug} className="px-5 py-2.5 rounded-full bg-[#0f0f0f] border border-[#1f1f1f] text-neutral-300 text-sm inline-flex items-center gap-2"><MapPin size={14}/> {a.name}, TX</span>) : hasNoCityPages ? SERVICE_AREAS.map(a => (
               <Link key={a.slug} to={`/service-areas/${a.slug}`} className="px-5 py-2.5 rounded-full bg-[#0f0f0f] border border-[#1f1f1f] text-neutral-300 hover:text-green-400 hover:border-green-500/40 transition-colors text-sm inline-flex items-center gap-2">
                 <MapPin size={14}/> {a.name}
               </Link>
