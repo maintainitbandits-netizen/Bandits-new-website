@@ -219,17 +219,17 @@ export const SERVICE_SEO = {
   },
   'property-maintenance': {
     metaTitle: 'Property Maintenance Austin TX | Maintain It Bandits LLC',
-    metaDesc: 'Comprehensive property maintenance in Austin TX for homes and commercial properties. Seasonal cleanups, tree trimming, leaf removal & more.',
+    metaDesc: 'Comprehensive property maintenance in Austin TX for homes and commercial properties. Seasonal cleanups, shrub trimming, leaf removal & more.',
     keywords: 'property maintenance Austin TX, property management maintenance vendors Austin, landlord maintenance services Austin, rental property maintenance Austin, commercial property maintenance Austin',
     longContent: [
-      { heading: 'Complete Property Care \u2014 One Trusted Company', body: 'Why juggle 5 vendors when one team can keep your entire property in shape? Our property maintenance plans cover lawn care, landscape care, seasonal cleanups, tree and shrub trimming, leaf removal, and storm cleanup \u2014 with consistent crews and reliable scheduling.' },
+      { heading: 'Complete Property Care \u2014 One Trusted Company', body: 'Why juggle 5 vendors when one team can keep your entire property in shape? Our property maintenance plans cover lawn care, landscape care, seasonal cleanups, shrub and hedge trimming, leaf removal, and storm cleanup \u2014 with consistent crews and reliable scheduling.' },
       { heading: 'Residential Property Maintenance', body: 'Routine and seasonal maintenance for Austin homeowners who want their property looking its best without lifting a finger — lawn care, beds, trimming, leaf removal, and cleanups on a schedule that fits the season.' },
       { heading: 'Commercial Property Maintenance', body: 'HOAs, multi-family, retail, and small office properties. We offer recurring maintenance contracts with punch lists, seasonal packages, a single point of contact, and reliable invoicing — one crew for the whole property, scheduled around your tenants and your calendar.' },
       { heading: 'For Landlords & Property Managers', body: 'Rental portfolios need a vendor who answers, shows up, and documents the work. We coordinate recurring maintenance around turnovers and lease dates, keep one point of contact for the whole portfolio, and provide photo documentation on request. Tell us how many doors you manage and we will discuss a maintenance plan. When a unit turns, our [make-ready services in Austin](/make-ready-turnovers) cover the full scope between tenants.' },
       { heading: 'Seasonal Cleanups', body: 'Spring cleanups to wake your landscape from winter, fall cleanups to prep beds for cooler months, and storm response when Mother Nature gets rough.' },
     ],
     faqs: [
-      { q: 'Do you handle tree trimming?', a: 'Tell us about the trees and their approximate size so we can discuss the work. Large or hazardous trees may require a qualified arborist.' },
+      { q: 'Do you handle tree trimming or fence repairs?', a: 'Minor tree trimming and fence-board repairs are handled as part of a rental make-ready scope, not as standalone services. Shrub and hedge trimming is available on its own. Large or hazardous trees may require a qualified arborist.' },
       { q: 'Do you offer commercial contracts?', a: 'Yes \u2014 contact us for a custom maintenance proposal.' },
       { q: 'Is leaf removal included?', a: 'Yes, during fall and winter we provide leaf cleanup as part of our maintenance plans or as a one-time service.' },
     ],
@@ -668,11 +668,11 @@ export const SERVICE_CITY_FAQS = {
     { q: 'How do you install sod on Round Rock clay?', a: 'We remove old or worn grass, level the ground, and add topsoil where needed so the new sod roots in evenly and drains properly. Then we water in the new turf and walk you through aftercare, because the grading underneath decides whether the lawn drains or pools.' },
   ],
   'property-maintenance/austin': [
-    { q: 'What does a maintenance plan cover for an Austin property?', a: 'Mowing, landscape care, seasonal cleanups, tree and shrub trimming, and leaf removal — one crew handling the whole property instead of several vendors working around each other. The mix changes with the property: older homes in Hyde Park and Zilker need different attention than newer builds in Mueller and Circle C.' },
+    { q: 'What does a maintenance plan cover for an Austin property?', a: 'Mowing, landscape care, seasonal cleanups, shrub and hedge trimming, and leaf removal — one crew handling the whole property instead of several vendors working around each other. The mix changes with the property: older homes in Hyde Park and Zilker need different attention than newer builds in Mueller and Circle C.' },
     { q: 'Do you maintain rental properties in Austin?', a: 'Yes. Rentals across Austin turn over often, and property managers need the same reliability homeowners do: a crew that shows up on schedule, keeps the yard and exterior tidy, and reports what needs attention. We work from your checklist or build the scope together, for single homes and multi-unit properties across the city.' },
   ],
   'property-maintenance/west-lake-hills': [
-    { q: 'What does maintenance look like on a steep, shaded West Lake Hills lot?', a: 'A plan here covers mowing on slopes, shrub and tree trimming, leaf removal, and seasonal cleanups, with crews who take extra care around stone work, steps, and natural areas. West Lake Hills lots in Rollingwood and Davenport Ranch are often steep, heavily shaded by mature oaks, and full of high-end landscape features that need careful handling.' },
+    { q: 'What does maintenance look like on a steep, shaded West Lake Hills lot?', a: 'A plan here covers mowing on slopes, shrub and hedge trimming, leaf removal, and seasonal cleanups, with crews who take extra care around stone work, steps, and natural areas. West Lake Hills lots in Rollingwood and Davenport Ranch are often steep, heavily shaded by mature oaks, and full of high-end landscape features that need careful handling.' },
     { q: 'How do you handle oak leaves on a West Lake Hills property?', a: 'Oak leaf litter is a year-round job here, and a thorough blow-off matters as much as the cut itself. Fall cleanups remove leaves before they smother the lawn, spring visits clear winter debris from beds and edges, and we keep the same crew on the property so the slopes, shade, and plantings are handled the same way every visit.' },
   ],
   'property-maintenance/bee-cave': [

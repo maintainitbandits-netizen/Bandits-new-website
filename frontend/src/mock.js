@@ -146,13 +146,13 @@ export const SERVICES = [
     imageAlt: 'Freshly mowed side yard with landscaped beds',
     imageWidth: 900,
     imageHeight: 1200,
-    description: 'For homeowners, we keep the whole property in shape — lawn, beds, trees, and seasonal cleanups. For landlords, property managers, and commercial properties, we offer recurring maintenance contracts, punch lists, and seasonal packages with a single point of contact and one invoice.',
+    description: 'For homeowners, we keep the whole property in shape — lawn, beds, shrubs, and seasonal cleanups. For landlords, property managers, and commercial properties, we offer recurring maintenance contracts, punch lists, and seasonal packages with a single point of contact and one invoice.',
     included: [
       'Residential maintenance',
       'Commercial property care',
       'Recurring maintenance contracts',
       'Punch lists and seasonal packages',
-      'Tree & shrub trimming',
+      'Shrub & hedge trimming',
       'Storm cleanup',
     ],
     benefits: [

@@ -15,8 +15,10 @@
 // - Anything else gets HTTP 404 with the prerendered /404.html body
 //   (emitted by scripts/prerender.js). If /404.html cannot be fetched, a
 //   minimal inline 404 page is returned instead (still status 404).
-// - Query strings and trailing slashes do not affect the match: the pathname
-//   is normalized (trailing slash stripped, except root) before lookup.
+// - /index.html 308-redirects to / and any trailing slash (except root)
+//   308-redirects to the non-slash URL, preserving the query string.
+// - Unknown *.html paths 404 (they used to soft-duplicate the homepage);
+//   only allowlisted real static .html files pass through.
 
 const ROUTES = new Set([
   "/",
@@ -318,6 +320,18 @@ const REDIRECT_SOURCE_RE = /^\/(austin|round-rock|cedar-park|georgetown|leander|
 const BLINDS_RE = /^\/blinds-installation-austin-tx$/;
 const GUTTER_RE = /^\/services\/gutter-cleaning(\/.*)?$/;
 
+// Real static .html files (public/ + build-time _prerendered/ outputs).
+// Any other .html path is unknown and 404s.
+const STATIC_HTML = new Set([
+  '/404.html',
+  '/guides/austin-lawn-care-calendar.html',
+  '/_prerendered/fall-cleanup-austin-rental-properties.html',
+  '/_prerendered/interior-painting.html',
+  '/_prerendered/exterior-painting.html',
+  '/_prerendered/make-ready-turnovers.html',
+  '/_prerendered/room-cleanup-before-after-make-ready-guide.html',
+]);
+
 function normalize(pathname) {
   if (pathname.length > 1 && pathname.endsWith('/')) return pathname.slice(0, -1);
   return pathname;
@@ -325,7 +339,8 @@ function normalize(pathname) {
 
 function isPassThrough(pathname) {
   const path = normalize(pathname);
-  if (/\.[a-z0-9]+$/i.test(path)) return true; // static asset (js/css/img/xml/txt/html/...)
+  if (/\.html$/i.test(path)) return STATIC_HTML.has(path); // real static html only
+  if (/\.[a-z0-9]+$/i.test(path)) return true; // static asset (js/css/img/xml/txt/...)
   if (path === '/api' || path.startsWith('/api/')) return true; // serverless functions
   if (path.startsWith('/_/backend/')) return true; // python backend (root config)
   if (ROUTES.has(path)) return true; // known page route
@@ -337,6 +352,12 @@ const FALLBACK_404 = '<!doctype html><html><head><title>Page Not Found | Maintai
 
 export default async function middleware(request) {
   const url = new URL(request.url);
+  // Canonical URL form: no /index.html, no trailing slash (except root).
+  if (url.pathname === '/index.html' || (url.pathname.length > 1 && url.pathname.endsWith('/'))) {
+    const target = new URL(request.url);
+    target.pathname = url.pathname === '/index.html' ? '/' : url.pathname.replace(/\/+$/, '') || '/';
+    return Response.redirect(target, 308);
+  }
   if (isPassThrough(url.pathname)) {
     return fetch(request);
   }

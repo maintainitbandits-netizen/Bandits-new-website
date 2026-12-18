@@ -13,7 +13,7 @@ import ServiceImageDisclosure from '../components/ServiceImageDisclosure';
 import { GALLERY } from '../data/gallery';
 import { BLOG_POSTS } from '../data/blog';
 import { BUNDLES } from '../data/bundles';
-import { BUSINESS_SCHEMA_ID, SERVICE_AREA_TOWNS } from '../config/site';
+import { SITE_ORIGIN, BUSINESS_SCHEMA_ID, SERVICE_AREA_TOWNS } from '../config/site';
 import paintingServices from '../data/paintingServices.json';
 import interiorPaintingProjects from '../data/paintingProjects.json';
 import exteriorPaintingProjects from '../data/exteriorPaintingProjects.json';
@@ -54,6 +54,9 @@ const ServiceDetail = () => {
   const serviceSchema = {
     '@context': 'https://schema.org',
     '@type': 'Service',
+    '@id': `${SITE_ORIGIN}/services/${slug}#service`,
+    'name': svc.title,
+    'url': `${SITE_ORIGIN}/services/${slug}`,
     'serviceType': svc.title,
     'provider': {
       '@type': 'LocalBusiness',

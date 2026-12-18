@@ -45,7 +45,7 @@ replaceMeta('name', 'twitter:image:alt', content.meta.imageAlt);
 const schemas = [
   {
     '@context': 'https://schema.org', '@type': 'Service', '@id': `${url}#service`,
-    name: 'Rental Make Ready & Tenant Turnover Services', serviceType: 'Rental Make Ready & Tenant Turnover Services',
+    name: 'Rental Make Ready & Tenant Turnover Services', url, serviceType: 'Rental Make Ready & Tenant Turnover Services',
     provider: { '@type': 'LocalBusiness', name: 'Maintain It Bandits LLC', telephone: '(512) 518-1558', email: 'maintainitbandits@gmail.com', address: { '@type': 'PostalAddress', addressLocality: 'Austin', addressRegion: 'TX', addressCountry: 'US' } },
     // Make-ready areas (14, incl. Manor + Jarrell) plus the 5 added towns
     // not already listed there: Buda, Kyle, Liberty Hill, Elgin, San Marcos.

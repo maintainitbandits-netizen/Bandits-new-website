@@ -81,10 +81,15 @@ const cases = [
   ['/faq', false, 'faq'],
   ['/reviews', false, 'reviews'],
   ['/gallery', false, 'gallery'],
-  // --- trailing slash + query variants (must pass) ---
-  ['/services/lawn-mowing/austin/', false, 'trailing slash city page'],
-  ['/about/', false, 'trailing slash static page'],
-  ['/contact/', false, 'trailing slash contact'],
+  // --- trailing slash 308s to non-slash; query variants pass ---
+  ['/services/lawn-mowing/austin/', 308, 'trailing slash city page'],
+  ['/about/', 308, 'trailing slash static page'],
+  ['/contact/', 308, 'trailing slash contact'],
+  ['/index.html', 308, 'index.html to root'],
+  ['/anything.html', true, 'unknown html 404'],
+  ['/services/lawn-mowing.html', true, 'service html soft-duplicate 404'],
+  ['/_prerendered/make-ready-turnovers.html', false, 'prerendered html allowlisted'],
+  ['/_prerendered/bogus.html', true, 'unknown prerendered html 404'],
   ['/services/lawn-mowing?city=austin', false, 'query variant'],
   ['/services?service=lawn-mowing', false, 'query variant 2'],
   // --- redirect sources (must pass so vercel.json redirects fire) ---
@@ -97,7 +102,7 @@ const cases = [
   // --- blinds service page (19th service, no city pages) ---
   ['/services/blinds-installation', false, 'blinds service page'],
   ['/blinds-installation-austin-tx', false, 'blinds vanity redirect source'],
-  ['/blinds-installation-austin-tx/', false, 'blinds vanity redirect source (trailing slash)'],
+  ['/blinds-installation-austin-tx/', 308, 'blinds vanity trailing slash 308'],
   ['/services/blinds-installation/austin', true, 'blinds city page does not exist'],
   // --- assets (must pass) ---
   ['/logo-168.webp', false, 'logo webp'],
@@ -117,12 +122,19 @@ const cases = [
   ['/_/backend/health', false, 'python backend'],
   // --- removed crm (must 404) ---
   ['/crm', true, 'crm page removed'],
-  ['/crm/', true, 'crm page removed (trailing slash)'],
+  ['/crm/', 308, 'crm trailing slash 308s then 404s'],
 ];
 
 let failures = 0;
 for (const [url, expect404, label] of cases) {
   const res = await middleware(new Request(SITE + url));
+  if (typeof expect404 === 'number') {
+    if (res.status !== expect404) {
+      console.error(`FAIL ${label}: ${url} -> status ${res.status} (expected ${expect404})`);
+      failures += 1;
+    }
+    continue;
+  }
   const is404 = res.status === 404;
   if (is404 !== expect404) {
     console.error(`FAIL ${label}: ${url} -> status ${res.status} (expected ${expect404 ? 404 : 'pass-through'})`);

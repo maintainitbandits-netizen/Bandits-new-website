@@ -23,7 +23,9 @@ const BundleDetail = () => {
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'Service',
+    '@id': `${SITE_ORIGIN}/bundles/${slug}#service`,
     name: bundle.name,
+    url: `${SITE_ORIGIN}/bundles/${slug}`,
     description: bundle.description,
     image: new URL(bundle.image, SITE_ORIGIN).href,
     provider: { '@type': 'LocalBusiness', '@id': BUSINESS_SCHEMA_ID, name: COMPANY.name, telephone: COMPANY.phone },

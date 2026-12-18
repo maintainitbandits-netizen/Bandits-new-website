@@ -30,6 +30,7 @@ const MakeReadyHub = () => {
       '@type': 'Service',
       '@id': 'https://www.maintainitbandits.com/make-ready-turnovers#service',
       name: 'Rental Make Ready & Tenant Turnover Services',
+      url: 'https://www.maintainitbandits.com/make-ready-turnovers',
       serviceType: 'Rental Make Ready & Tenant Turnover Services',
       provider: {
         '@type': 'LocalBusiness',

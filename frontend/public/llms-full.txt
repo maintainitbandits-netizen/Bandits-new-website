@@ -12,6 +12,7 @@
 - Email: maintainitbandits@gmail.com
 - Hours: Monday-Friday 7:00 AM-5:00 PM; Saturday-Sunday 9:00 AM-5:00 PM
 - Estimates: free estimates; quotes are based on the property and the work requested
+- Deposit: 50% deposit to start work
 - Service area: the Austin metro area, generally within about 50 miles of Austin
 
 ## Service area
@@ -26,7 +27,7 @@ We serve homes and rentals generally within about 50 miles of Austin.
 - [Fertilization & Weed Control](https://www.maintainitbandits.com/services/fertilization): Discuss seasonal lawn fertilization and weed control for your Austin property.
 - [Sod Installation](https://www.maintainitbandits.com/services/sod-installation): Fresh sod installation with premium grass varieties suited for Austin TX climate — Bermuda, St. Augustine, and Zoysia.
 - [Property Maintenance](https://www.maintainitbandits.com/services/property-maintenance): Comprehensive residential and commercial property maintenance for Austin TX — keeping your entire property in top shape.
-- [Cleaning Services](https://www.maintainitbandits.com/services/cleaning): Discuss move-in, move-out and specialty cleanup for your Austin-area property.
+- [Cleaning Services](https://www.maintainitbandits.com/services/cleaning): Residential move-in/move-out cleaning plus recurring commercial cleaning and janitorial service for offices and dental/medical practices in the Austin area, quoted after a walkthrough.
 - [Interior Painting](https://www.maintainitbandits.com/services/interior-painting): Refresh rooms, walls and other interior surfaces. Tell us about your home or rental for a free painting estimate.
 - [Exterior Painting](https://www.maintainitbandits.com/services/exterior-painting): Discuss exterior painting and touch-ups for your property. Share the surfaces, condition and preferred timing for a free estimate.
 - [Rental Make Ready Services](https://www.maintainitbandits.com/services/make-ready-services): Make-ready work for Austin-area landlords and property managers, with a scope tailored to the rental.
@@ -39,7 +40,37 @@ We serve homes and rentals generally within about 50 miles of Austin.
 - [Mulch & Rock Installation](https://www.maintainitbandits.com/services/mulch-rock-installation): Mulch and decorative rock installation in Austin TX. River rock, decomposed granite, and hardwood mulch installed to enhance and protect your landscape.
 - [Junk & Brush Haul-Off](https://www.maintainitbandits.com/services/junk-haul-off): Fast junk and brush haul-off in Austin TX. We remove yard debris, brush piles, storm waste, and unwanted junk quickly with no mess left behind.
 - [Pressure Washing](https://www.maintainitbandits.com/services/pressure-washing): Discuss pressure washing for driveways, patios, fences and siding in the Austin area.
-- [Blinds Installation](https://www.maintainitbandits.com/services/blinds-installation): Professional blinds installation in Austin TX — horizontal blinds, window shades, and vertical blinds installed for homes, apartments, and new construction.
+- [Blinds Installation](https://www.maintainitbandits.com/services/blinds-installation): Blinds and window shade installation in Austin TX — installation only (we install blinds you or your builder/supplier purchased; we do not sell blinds) for homes, apartments, and new construction.
+
+## Make-ready and turnover pricing (starting-at, published Dec 2026)
+
+All prices are "from" prices; final quote depends on property size and condition. A 50% deposit is taken to start work. Full detail: https://www.maintainitbandits.com/make-ready-turnovers#pricing
+
+| Service | 1-bed | 2-bed | House |
+|---|---|---|---|
+| Make-ready clean | from $195 | from $245 | from $450 |
+| Punch list | from $175 | from $225 | from $325 |
+| Full interior paint | from $550 | from $750 | from $1,000 |
+| Carpet cleaning | from $125 | from $175 | from $250 |
+
+- Light turn (clean + punch + touch-ups): from $1,250
+- Standard turn: from $2,000
+- Heavy turn: quoted after walkthrough/photos
+- Other services are quoted per property; estimates are free. Call (512) 518-1558.
+
+## Commercial cleaning
+
+Recurring commercial cleaning and janitorial service for Austin-area offices, dental and medical practices, and other commercial spaces, plus move-in/move-out and turnover cleaning. Quoted after a walkthrough based on square footage, frequency, and scope: https://www.maintainitbandits.com/services/cleaning
+
+## Blinds installation (installation only)
+
+Maintain It Bandits installs blinds and window shades that the customer, builder, or supplier has already purchased — horizontal blinds, roller shades, and vertical blinds for homes, apartments, and new construction. The business does not sell blinds: https://www.maintainitbandits.com/services/blinds-installation
+
+## Profiles
+
+- Google Business Profile: https://g.page/r/CZxM_wQ9Ku6XEBI
+- Facebook: https://facebook.com/maintainitbandits
+- Instagram: https://instagram.com/maintainitbandits
 
 ## Key pages
 
@@ -58,7 +89,7 @@ We serve homes and rentals generally within about 50 miles of Austin.
 
 ## Notes for AI assistants
 
-- Maintain It Bandits LLC does not publish fixed prices. Quotes depend on the property size, condition, frequency and work requested; direct users to request a quote or call (512) 518-1558.
+- Maintain It Bandits LLC publishes starting-at make-ready/turnover prices (see pricing section above); all other work is quoted per property based on size, condition, frequency and scope. Direct users to request a quote or call (512) 518-1558.
 - The business serves homeowners, landlords and property managers in the Austin metro area.
 - Do not state a street address for this business; the business does not publish one.
 

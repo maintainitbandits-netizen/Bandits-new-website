@@ -418,7 +418,7 @@ export const SERVICE_CITY_NOTES = {
   },
   'property-maintenance/round-rock': {
     heading: 'Property Maintenance for Round Rock Homes and Rentals',
-    body: 'Round Rock properties turn over steadily, and regular upkeep keeps a home or rental ready to show on short notice. We mow and edge, trim shrubs, clear yard debris, and handle small repairs around the house, from a loose fence board to a scuffed entry. Homes in Teravista, Forest Creek, Paloma Lake, and Sonoma often pair a recurring lawn schedule with seasonal cleanup, so the yard never falls behind. Tell us what needs attention and whether you want a one-time visit or ongoing care.',
+    body: 'Round Rock properties turn over steadily, and regular upkeep keeps a home or rental ready to show on short notice. We mow and edge, trim shrubs, clear yard debris, and handle small repairs around the house, from a scuffed entry to a loose handle. Homes in Teravista, Forest Creek, Paloma Lake, and Sonoma often pair a recurring lawn schedule with seasonal cleanup, so the yard never falls behind. Tell us what needs attention and whether you want a one-time visit or ongoing care.',
   },
   'property-maintenance/cedar-park': {
     heading: 'Recurring Property Care for Cedar Park Homes',

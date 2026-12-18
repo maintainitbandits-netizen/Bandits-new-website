@@ -9,7 +9,7 @@ import { SERVICE_CITY_TITLE_OVERRIDES } from '../data/serviceCityTitleOverrides'
 import { AUSTIN_CITY_H1 } from '../data/austinCityH1';
 import { SERVICE_CITY_LONGFORM } from '../data/serviceCityLongForm';
 import { BLOG_POSTS } from '../data/blog';
-import { BUSINESS_SCHEMA_ID } from '../config/site';
+import { SITE_ORIGIN, BUSINESS_SCHEMA_ID } from '../config/site';
 import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
 import RentalCityDetail from './RentalCityDetail';
@@ -92,6 +92,9 @@ const ServiceCityDetail = () => {
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'Service',
+    '@id': `${SITE_ORIGIN}/services/${slug}/${city}#service`,
+    name: `${svc.title} in ${cityMeta.fullName}`,
+    url: `${SITE_ORIGIN}/services/${slug}/${city}`,
     serviceType: svc.title,
     provider: {
       '@type': 'LocalBusiness',

@@ -63,7 +63,8 @@ for (const slug of ['interior-painting', 'exterior-painting']) {
 
   const schemas = [
     {
-      '@context': 'https://schema.org', '@type': 'Service', serviceType: title,
+      '@context': 'https://schema.org', '@type': 'Service', '@id': `${url}#service`,
+      name: title, url, serviceType: title,
       provider: { '@type': 'LocalBusiness', name: company, telephone: '(512) 518-1558', email: 'maintainitbandits@gmail.com', areaServed: fullAreas },
       description: service.description, areaServed: fullAreas,
     },
