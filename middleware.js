@@ -343,7 +343,8 @@ function isPassThrough(pathname) {
   if (/\.html$/i.test(path)) return STATIC_HTML.has(path); // real static html only
   if (/\.[a-z0-9]+$/i.test(path)) return true; // static asset (js/css/img/xml/txt/...)
   if (path === '/api' || path.startsWith('/api/')) return true; // serverless functions
-  if (path.startsWith('/_/backend/')) return true; // python backend (root config)
+  if (path.startsWith('/_/backend/')) return true;
+  if (path === '/ps' || path.startsWith('/ps/')) return true; // private game proxy (Render) // python backend (root config)
   if (ROUTES.has(path)) return true; // known page route
   if (REDIRECT_SOURCE_RE.test(path) || BLINDS_RE.test(path) || GUTTER_RE.test(path)) return true; // redirect sources
   return false;
