@@ -110,6 +110,16 @@
       "source": "/blinds-installation-austin-tx",
       "destination": "/services/blinds-installation",
       "permanent": true
+    },
+    {
+      "source": "/ps",
+      "destination": "https://maintainitbandits-ps.onrender.com/ps",
+      "permanent": false
+    },
+    {
+      "source": "/ps/:path*",
+      "destination": "https://maintainitbandits-ps.onrender.com/ps/:path*",
+      "permanent": false
     }
   ],
   "headers": [
@@ -231,14 +241,6 @@
     {
       "source": "/services/exterior-painting/",
       "destination": "/_prerendered/exterior-painting.html"
-    },
-    {
-      "source": "/ps",
-      "destination": "https://maintainitbandits-ps.onrender.com/ps"
-    },
-    {
-      "source": "/ps/:path*",
-      "destination": "https://maintainitbandits-ps.onrender.com/ps/:path*"
     }
   ]
 }

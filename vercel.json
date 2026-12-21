@@ -118,6 +118,16 @@
       "source": "/:city(pflugerville|round-rock|cedar-park|georgetown|leander|austin|taylor|hutto)-turnover-cleaning",
       "destination": "/services/tenant-turnover-services/:city",
       "permanent": true
+    },
+    {
+      "source": "/ps",
+      "destination": "https://maintainitbandits-ps.onrender.com/ps",
+      "permanent": false
+    },
+    {
+      "source": "/ps/:path*",
+      "destination": "https://maintainitbandits-ps.onrender.com/ps/:path*",
+      "permanent": false
     }
   ],
   "headers": [
@@ -199,14 +209,6 @@
     {
       "source": "/_/backend/(.*)",
       "destination": "/backend/server.py"
-    },
-    {
-      "source": "/ps",
-      "destination": "https://maintainitbandits-ps.onrender.com/ps"
-    },
-    {
-      "source": "/ps/:path*",
-      "destination": "https://maintainitbandits-ps.onrender.com/ps/:path*"
     }
   ]
 }
