@@ -37,6 +37,7 @@ const ROUTES = new Set([
   "/blog/how-much-does-a-make-ready-cost-austin-tx",
   "/blog/how-much-does-house-cleaning-cost-austin-tx",
   "/blog/how-much-does-lawn-care-cost-austin-tx",
+  "/blog/how-to-clean-up-overgrown-rental-property",
   "/blog/how-to-prepare-rental-property-for-new-tenants",
   "/blog/move-in-cleaning-service-austin-tx",
   "/blog/move-out-cleaning-checklist-austin-tx",
