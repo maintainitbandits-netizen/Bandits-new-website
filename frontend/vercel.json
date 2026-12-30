@@ -2,6 +2,11 @@
   "buildCommand": "npm run build && node scripts/prerender-fall-cleanup.cjs && node scripts/prerender-make-ready.cjs && node scripts/prerender-room-cleanup.cjs && node scripts/prerender-painting.cjs && node scripts/inline-critical-css.cjs",
   "redirects": [
     {
+      "source": "/make-ready-services",
+      "destination": "/services/make-ready-services",
+      "permanent": true
+    },
+    {
       "source": "/:city(pflugerville|round-rock|cedar-park|georgetown|leander|austin|taylor|hutto)-lawn-care",
       "destination": "/services/lawn-mowing/:city",
       "permanent": true

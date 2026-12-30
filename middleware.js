@@ -319,6 +319,7 @@ const ROUTES = new Set([
 // Vanity-URL redirect sources from vercel.json (must pass through so the
 // redirects still fire — middleware runs before redirects).
 const REDIRECT_SOURCE_RE = /^\/(austin|round-rock|cedar-park|georgetown|leander|pflugerville|taylor|hutto)-(lawn-care|landscaping|sod-installation|weed-control|pressure-washing|gutter-cleaning|junk-removal|mulching|yard-cleanup|shrub-trimming|flower-bed-planting|yard-work|house-cleaning|make-ready-services|make-ready|make-ready-cleaning|tenant-turnover-services|turnover-services|turnover-cleaning)$/;
+const MAKE_READY_RE = /^\/make-ready-services$/;
 const BLINDS_RE = /^\/blinds-installation-austin-tx$/;
 const GUTTER_RE = /^\/services\/gutter-cleaning(\/.*)?$/;
 
@@ -347,7 +348,7 @@ function isPassThrough(pathname) {
   if (path.startsWith('/_/backend/')) return true;
   if (path === '/ps' || path.startsWith('/ps/')) return true; // private game proxy (Render) // python backend (root config)
   if (ROUTES.has(path)) return true; // known page route
-  if (REDIRECT_SOURCE_RE.test(path) || BLINDS_RE.test(path) || GUTTER_RE.test(path)) return true; // redirect sources
+  if (REDIRECT_SOURCE_RE.test(path) || MAKE_READY_RE.test(path) || BLINDS_RE.test(path) || GUTTER_RE.test(path)) return true; // redirect sources
   return false;
 }
 
