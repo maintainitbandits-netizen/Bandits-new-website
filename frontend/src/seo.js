@@ -160,7 +160,8 @@ export const SERVICE_SEO = {
       { q: 'What mowing height do you use for St. Augustine?', a: 'St. Augustine is cut at 2.5–3.5 inches, taller in shade and summer heat. Bermuda is cut at 1–2 inches and Zoysia at 1.5–2.5 inches.' },
       { q: 'Do you bag the clippings or mulch them?', a: 'We typically mulch clippings to return nutrients to your lawn, but we can bag if you prefer or if growth is excessive.' },
       { q: 'Are you licensed and insured?', a: 'Yes \u2014 Maintain It Bandits LLC is fully licensed and insured to protect your property and our crew.' },
-      { q: 'How much does lawn mowing cost in Austin?', a: 'Pricing depends on the property size, condition, frequency and work requested. Contact us to discuss a quote.' },
+      { q: 'How much does lawn mowing cost in Austin?', a: 'There is no flat rate — price depends on turf size (not lot size), grass height and condition, slopes and gate access, what is included in the visit, and frequency. Weekly service is the best value per cut; bi-weekly costs more per visit because of two weeks of growth. Share your address and a yard photo for a quote: (512) 518-1558.' },
+      { q: 'Do you offer one-time mowing for overgrown yards?', a: 'Yes. One-time cuts for overgrown yards, pre-listing cleanups, and first cuts after a vacancy are priced on the condition of the property when we see it. Tall growth is cut down in passes, not scalped in one pass.' },
     ],
   },
   'landscaping': {
@@ -230,6 +231,8 @@ export const SERVICE_SEO = {
     ],
     faqs: [
       { q: 'Do you handle tree trimming or fence repairs?', a: 'Minor tree trimming and fence-board repairs are handled as part of a rental make-ready scope, not as standalone services. Shrub and hedge trimming is available on its own. Large or hazardous trees may require a qualified arborist.' },
+      { q: 'How much does property maintenance cost in Austin?', a: 'It is quoted per property after a walkthrough — turf and bed size, visit frequency, and scope (mowing, beds, trimming, leaf removal, cleanups) set the price. Estimates are free; call (512) 518-1558.' },
+      { q: 'What areas do you serve?', a: 'Austin and surrounding communities, generally within about 50 miles — including Round Rock, Cedar Park, Georgetown, Pflugerville, Leander, Hutto, Taylor, Manor, Buda, and Kyle.' },
       { q: 'Do you offer commercial contracts?', a: 'Yes \u2014 contact us for a custom maintenance proposal.' },
       { q: 'Is leaf removal included?', a: 'Yes, during fall and winter we provide leaf cleanup as part of our maintenance plans or as a one-time service.' },
     ],
@@ -247,6 +250,8 @@ export const SERVICE_SEO = {
       { heading: 'Planning Your Cleaning Request', body: 'Tell us which rooms and surfaces need attention, your desired date and any requests for supplies or products. The work and schedule depend on the agreed scope and availability.' },
     ],
     faqs: [
+      { q: 'How much does move-out cleaning cost in Austin?', a: 'Vacant move-out and make-ready cleaning starts at $195 for a 1-bedroom, $245 for a 2-bedroom, and $450 for a house. Final price depends on size and condition and is confirmed before work starts. Call (512) 518-1558 or request a free estimate.' },
+      { q: 'Do you clean occupied homes?', a: 'No. We specialize in vacant move-out, make-ready, turnover, and commercial cleaning, so the home needs to be empty for a move-out clean. Recurring cleaning is available for offices and commercial spaces.' },
       { q: 'Do you bring your own supplies?', a: 'Mention any supply or product preferences when requesting a quote so the details can be discussed for your property.' },
       { q: 'How long does a move-out clean take?', a: 'Timing depends on the property size, condition and agreed work. Share your target date when requesting a quote.' },
       { q: 'Is rodent cleanup safe?', a: 'Do not sweep or vacuum rodent droppings. Follow current CDC guidance and discuss the conditions, precautions and appropriate scope before work begins.' },
@@ -474,6 +479,7 @@ export const SERVICE_SEO = {
       { q: 'How much does junk removal cost in Austin?', a: 'Starting-at pricing by load size: single item from $125, quarter load from $250, half load from $450, three-quarter load from $595, full load from $750. Final price depends on volume, weight, and access and is confirmed from your photos before work starts.' },
       { q: 'Can I get a junk removal quote from a photo?', a: 'Yes \u2014 text photos of what needs to go to (512) 518-1558 and we will confirm your price before scheduling. Photos of the pile and the access path (driveway, gate, stairs) make the quote exact.' },
       { q: 'Do you do storm debris cleanup?', a: 'Storm debris cleanup and haul-off can be discussed for your property. Share your location, the material and your preferred date to confirm scope and availability.' },
+      { q: 'Do you do rental cleanouts and trash-outs?', a: 'Yes — tenant-left furniture, mattresses, bagged trash, brush, and debris hauled as part of a cleanout or a full make-ready turn, with before-and-after photos. Load pricing starts at $125 for a single item and $750 for a full load.' },
       { q: 'Can you clear a whole lot or overgrown property?', a: 'Yes. Full lot clearing and heavily overgrown property cleanups are jobs we handle regularly. Contact us for a custom quote.' },
     ],
   },
@@ -527,7 +533,8 @@ export const SERVICE_SEO = {
     ],
     faqs: [
       { q: 'What is a make-ready?', a: 'Make-ready work helps prepare a rental for its next tenant. Depending on the project, the scope can include cleaning, touch-ups, haul-off and exterior work.' },
-      { q: 'How much does a make-ready cost?', a: 'The quote depends on the property and the work requested. Send us the location, property type, scope and desired date to discuss pricing.' },
+      { q: 'How much does make-ready cleaning cost in Austin?', a: 'Make-ready cleaning starts at $195 for a 1-bedroom, $245 for a 2-bedroom, and $450 for a house. Punch work starts at $175/$225/$325, full paint at $550/$750/$1,000, and carpet cleaning at $125/$175/$250. A light full turn starts at $1,250 and a standard full turn at $2,000; heavy turns are quoted per property. Final price depends on size, condition, and scope and is confirmed in a flat quote before work starts. Estimates are free — call (512) 518-1558.' },
+      { q: 'How fast can a make-ready be finished?', a: 'Most single-unit turns are scheduled within days of scope confirmation and finished in one coordinated visit sequence — trash-out, repairs and paint touch-ups, deep clean, exterior work, then a final walkthrough with photos. Send your checklist, location, and target ready date and we respond within 24 hours.' },
       { q: 'How soon can the work be done?', a: 'We respond within 24 hours. The work schedule depends on the requested scope and availability.' },
       { q: 'Can I send my property manager checklist?', a: 'Yes. Share your checklist, property location, number of units and desired dates when requesting a quote.' },
       { q: 'Are you licensed and insured?', a: 'Yes. Maintain It Bandits LLC is fully licensed and insured.' },
